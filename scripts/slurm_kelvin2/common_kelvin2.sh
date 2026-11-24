@@ -1,8 +1,14 @@
 #!/bin/bash
 # Common environment setup for Kelvin2 (NI-HPC) Slurm jobs.
-# Supports either a virtualenv (OSCC_VENV, default ~/oscc_env) or a conda env (OSCC_CONDA_ENV).
+# Uses an isolated Conda prefix (default ~/sharedscratch/conda_envs/oscc_q1) with
+# PYTHONNOUSERSITE=1 so it never interferes with UDMI or other environments.
 set -euo pipefail
 cd "${SLURM_SUBMIT_DIR:?Submit with sbatch from the project directory}"
+
+DEFAULT_CONDA_PREFIX="${HOME}/sharedscratch/conda_envs/oscc_q1"
+if [[ -z "${OSCC_CONDA_ENV:-}" && -d "${DEFAULT_CONDA_PREFIX}" ]]; then
+  OSCC_CONDA_ENV="${DEFAULT_CONDA_PREFIX}"
+fi
 
 if [[ -n "${OSCC_CONDA_ENV:-}" ]]; then
   if command -v conda >/dev/null 2>&1; then
@@ -19,10 +25,11 @@ if [[ -n "${OSCC_CONDA_ENV:-}" ]]; then
 elif [[ -f "${OSCC_VENV:-${HOME}/oscc_env}/bin/activate" ]]; then
   source "${OSCC_VENV:-${HOME}/oscc_env}/bin/activate"
 else
-  echo "ERROR: No Python environment found. Create ~/oscc_env or export OSCC_CONDA_ENV=<name>." >&2
+  echo "ERROR: No isolated OSCC environment found. Run: bash scripts/slurm_kelvin2/setup_oscc_conda_env.sh" >&2
   exit 1
 fi
 
+export PYTHONNOUSERSITE=1
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 export OPENCV_FOR_THREADS_NUM=1 NO_ALBUMENTATIONS_UPDATE=1 PYTHONUNBUFFERED=1
 
