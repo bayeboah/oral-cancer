@@ -1,0 +1,52 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editor and machine-specific files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Dataset contents and local research artifacts
+/data/*
+!/data/README.md
+/context_study_runs_v1/
+/manuscript_mbec_*/
+/pipeline_audit/
+/logs/
+/research/*
+!/research/README.md
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.log
+*.out
+*.err
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Future experiments and temporary work
+/cv_runs*/
+/quality_*runs*/
+/q1_extension_runs_v1/
+/results*/
+/tmp/
+/tmp_*

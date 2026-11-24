@@ -1,0 +1,87 @@
+{
+  "dataset": "orchid",
+  "source_images": 10228,
+  "eligible": 8133,
+  "excluded_osmf": 2095,
+  "retained": 8055,
+  "groups": 42,
+  "grouping_evidence": {
+    "status": "archive_verified_source_patient_token_proxy",
+    "map_sha256": "ca5e711da2f63c82d91b0721c8aa6a1444181b0e048b3d1430070746afd2f717",
+    "review_note": "Within-dataset grouped cross-validation using only the public ORCHID training archive (Zenodo 12636426). Reviewed against Chaudhary et al., Data Records, https://pmc.ncbi.nlm.nih.gov/articles/PMC11436638/ and https://zenodo.org/records/12636426. The original file and folder scheme is O-class-source-patient-image. All 10,228 local files matched exactly one upstream archive path after stripping the local category/index prefix, and matched its uncompressed length and CRC32. Local source and decoded-pixel SHA-256 are recorded in each manifest. Use only normal epithelium versus WD/MD/PD OSCC. OSMF is outside this binary task. Use source plus numeric patient token across all eligible classes, ignoring class ID, to co-assign ambiguous repeated identifiers. This conservative 44-group proxy may merge different patients. It is not a clinically authenticated patient crosswalk. The external official validation/test archives are outside this run. Original folders and images are preserved.",
+    "review_note_sha256": "b243760185122f5fb1d6286119524f2ec54c190774d6c03cbcb908662863d8a0",
+    "archive_directory_sha256": "e6031bf0f9656176cf919c986b42ab755e84a5f7f42b634e3a942459021bcae4",
+    "archive_verified_files": 10228
+  },
+  "folds": [
+    {
+      "train": {
+        "counts": {
+          "Normal": 416,
+          "OSCC": 3728
+        },
+        "groups": 22
+      },
+      "val": {
+        "counts": {
+          "Normal": 250,
+          "OSCC": 1074
+        },
+        "groups": 6
+      },
+      "test": {
+        "counts": {
+          "Normal": 379,
+          "OSCC": 2208
+        },
+        "groups": 14
+      }
+    },
+    {
+      "train": {
+        "counts": {
+          "Normal": 393,
+          "OSCC": 3609
+        },
+        "groups": 23
+      },
+      "val": {
+        "counts": {
+          "Normal": 122,
+          "OSCC": 933
+        },
+        "groups": 5
+      },
+      "test": {
+        "counts": {
+          "Normal": 530,
+          "OSCC": 2468
+        },
+        "groups": 14
+      }
+    },
+    {
+      "train": {
+        "counts": {
+          "Normal": 665,
+          "OSCC": 3669
+        },
+        "groups": 23
+      },
+      "val": {
+        "counts": {
+          "Normal": 244,
+          "OSCC": 1007
+        },
+        "groups": 5
+      },
+      "test": {
+        "counts": {
+          "Normal": 136,
+          "OSCC": 2334
+        },
+        "groups": 14
+      }
+    }
+  ]
+}

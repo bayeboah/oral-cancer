@@ -1,0 +1,16 @@
+# Preserve frozen research-source bytes across Windows and Linux checkouts.
+* text=auto
+*.py -text
+*.json -text
+*.csv -text
+cv_preparation/** -text
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.pdf binary
+*.docx binary
+*.pth binary
+*.zip binary
