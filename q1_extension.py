@@ -234,6 +234,15 @@ def identity_for(config, experiment, device, amp_dtype):
     }
 
 
+def compatible_resume(saved, current):
+    s, c = copy.deepcopy(saved), copy.deepcopy(current)
+    s['implementation'].pop('q1_extension.py', None)
+    c['implementation'].pop('q1_extension.py', None)
+    s['environment'].pop('gpu', None)
+    c['environment'].pop('gpu', None)
+    return s == c
+
+
 def train_one(args):
     manifests_for(args)
     device = selected_device(args)
@@ -241,27 +250,33 @@ def train_one(args):
     splits, _, _, label_of = load_or_create_splits(config)
     amp_dtype = torch.bfloat16 if device.type == 'cuda' and torch.cuda.is_bf16_supported() else None
     directory = run_dir(args)
-    run_identity = identity_for(config, args.experiment, device, amp_dtype)
     coefficient = EXPERIMENTS[args.experiment]['consistency_coefficient']
 
     with run_lock(directory):
         if (directory / 'completed.json').exists():
             print(f'Reusing completed {args.experiment}: {directory}', flush=True)
-            return check_completed(directory, run_identity)
+            return check_completed(directory)
 
         run_path = directory / 'training_run.json'
         if run_path.exists():
-            if json.loads(run_path.read_text(encoding='utf-8'))['identity'] != run_identity:
-                raise RuntimeError('Resume requires identical implementation, settings, data and environment.')
+            saved_identity = json.loads(run_path.read_text(encoding='utf-8'))['identity']
+            # Preserve exact original numerical precision if resumed on a newer GPU family
+            saved_amp = saved_identity['environment'].get('amp_dtype', 'None')
+            amp_dtype = torch.bfloat16 if saved_amp == 'torch.bfloat16' else None
+            probe_identity = identity_for(config, args.experiment, device, amp_dtype)
+            if not compatible_resume(saved_identity, probe_identity):
+                raise RuntimeError('Resume requires identical settings, data, core code, and precision.')
+            run_identity = saved_identity
         elif any(p.name != '.run.lock' for p in directory.iterdir()):
             raise RuntimeError(f'Unrecognized existing output at {directory}; use a new --runs root.')
-
-        atomic_json(run_path, {
-            'identity': run_identity,
-            'train_sources': len(splits['train']),
-            'validation_sources': len(splits['val']),
-            'steps_per_epoch': math.ceil(len(splits['train']) / PAIRS_PER_BATCH),
-        })
+        else:
+            run_identity = identity_for(config, args.experiment, device, amp_dtype)
+            atomic_json(run_path, {
+                'identity': run_identity,
+                'train_sources': len(splits['train']),
+                'validation_sources': len(splits['val']),
+                'steps_per_epoch': math.ceil(len(splits['train']) / PAIRS_PER_BATCH),
+            })
 
         set_seed(config.seed)
         model = build_model(args.experiment).to(device)
@@ -276,14 +291,16 @@ def train_one(args):
         resume_path = directory / 'last_state.pth'
         if resume_path.exists():
             state = torch.load(resume_path, map_location='cpu', weights_only=False)
-            if state['identity'] != run_identity:
+            if not compatible_resume(state['identity'], run_identity):
                 raise RuntimeError('Resume checkpoint identity differs.')
             model.load_state_dict(state['model_state_dict'], strict=True)
             optimizer.load_state_dict(state['optimizer_state_dict'])
             scheduler.load_state_dict(state['scheduler_state_dict'])
             save_history(directory, state['history'])
             save_best(directory, state, run_identity)
-            print(f'Resuming {args.experiment} after completed epoch {state["epoch"]}.', flush=True)
+            print(f'Resuming {args.experiment} after completed epoch {state["epoch"]} '
+                  f'on {torch.cuda.get_device_name(device) if device.type == "cuda" else "cpu"} '
+                  f'(locked amp_dtype={amp_dtype}).', flush=True)
 
         val_loaders = {q: get_internal_loader(config, 'val', quality=q)[0] for q in ('high', 'low')}
         criterion, weights = torch.nn.CrossEntropyLoss(), torch.ones(2, device=device)

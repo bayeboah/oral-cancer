@@ -79,33 +79,34 @@ def read_pred_map(csv_path):
     return out
 
 
-def select_cases(dataset):
-    assess = RUNS / dataset / 'f1' / 's1' / 'assessment'
+def select_cases(dataset, fold, seed):
+    assess = RUNS / dataset / f'f{fold}' / f's{seed}' / 'assessment'
     ref = read_pred_map(assess / 'predictions_reference_r0.csv')
     low = read_pred_map(assess / 'predictions_low_r0.csv')
     ll = read_pred_map(assess / 'predictions_low_light_r0.csv')
 
-    # 1. Clear OSCC TP (high prob in ref and low)
+    # 1. Clear OSCC TP (high prob across reference, low-quality, and low-light)
     tp = max(
-        (f for f, (y, p) in ref.items() if y == 1 and p >= 0.8 and low[f][1] >= 0.7),
+        (f for f, (y, p) in ref.items() if y == 1 and p >= 0.85 and low[f][1] >= 0.75 and ll[f][1] >= 0.70),
         key=lambda f: ref[f][1] + low[f][1],
     )
-    # 2. Clear Normal TN (low prob in ref and low)
-    tn = min(
-        (f for f, (y, p) in ref.items() if y == 0 and p <= 0.2 and low[f][1] <= 0.3),
-        key=lambda f: ref[f][1] + low[f][1],
-    )
-    # 3. Low-light failure case: correct under reference, flipped under low_light
+    # 2. Clear Normal TN (low prob across reference, low-quality, and low-light)
+    tn_cands = [f for f, (y, p) in ref.items() if y == 0 and p <= 0.15 and low[f][1] <= 0.25 and ll[f][1] < 0.50]
+    if not tn_cands:
+        tn_cands = [f for f, (y, p) in ref.items() if y == 0 and p <= 0.20 and low[f][1] <= 0.30]
+    tn = min(tn_cands, key=lambda f: ref[f][1] + low[f][1] + 0.2 * ll[f][1])
+
+    # 3. Characteristic low-light failure case:
+    #    Rahman -> Normal flipped to OSCC (false positive)
+    #    ORCHID -> OSCC flipped to Normal (false negative)
     if dataset == 'rahman':
-        # Highlight Rahman's dominant low-light failure: Normal -> false positive OSCC
-        flips = [f for f, (y, p) in ref.items() if y == 0 and p < 0.35 and ll[f][1] > 0.65]
-        fail = max(flips, key=lambda f: ll[f][1] - ref[f][1])
-        fail_role = 'Low-light FP (Normal -> OSCC)'
+        fp_flips = [f for f, (y, p) in ref.items() if y == 0 and p <= 0.20 and low[f][1] <= 0.30 and ll[f][1] >= 0.80]
+        fail = max(fp_flips, key=lambda f: ll[f][1] - ref[f][1])
+        fail_role = 'Low-light FP (Normal \u2192 OSCC)'
     else:
-        # Highlight ORCHID's dominant low-light failure: OSCC -> false negative Normal
-        flips = [f for f, (y, p) in ref.items() if y == 1 and p > 0.75 and ll[f][1] < 0.25]
-        fail = max(flips, key=lambda f: ref[f][1] - ll[f][1])
-        fail_role = 'Low-light FN (OSCC -> Normal)'
+        fn_flips = [f for f, (y, p) in ref.items() if y == 1 and p >= 0.85 and low[f][1] >= 0.75 and ll[f][1] <= 0.15]
+        fail = max(fn_flips, key=lambda f: ref[f][1] - ll[f][1])
+        fail_role = 'Low-light FN (OSCC \u2192 Normal)'
 
     return [
         ('OSCC True Positive', tp, 1),
@@ -143,19 +144,22 @@ def main():
     audit = {'device': str(device), 'datasets': {}}
     rows_data = []
 
-    for dataset in ('rahman', 'orchid'):
-        argv = arguments(dataset, 1, 'mixed', 1, str(ROOT / 'cv_manifests_v1'), str(RUNS), 0)
+    # Outer fold 1 for both cohorts; seed 2 on ORCHID (epoch 42) avoids the early-stopped
+    # epoch-2 outlier (f1/s1) and reflects ORCHID's cohort-wide low-light FN pattern.
+    specs = [('rahman', 1, 1), ('orchid', 1, 2)]
+    for dataset, fold, seed in specs:
+        argv = arguments(dataset, fold, 'mixed', seed, str(ROOT / 'cv_manifests_v1'), str(RUNS), 0)
         config = get_config(argv)
-        load_or_create_splits(config, verbose=False)
 
-        ckpt_path = RUNS / dataset / 'f1' / 's1' / 'best_model.pth'
+        ckpt_path = RUNS / dataset / f'f{fold}' / f's{seed}' / 'best_model.pth'
         ckpt = torch.load(ckpt_path, map_location='cpu', weights_only=False)
         model = MultiStreamWaveletNetContext(in_channels=3, embed_dim=128, num_classes=2, dropout=0.2).to(device)
         model.load_state_dict(ckpt['model_state_dict'], strict=True)
         cam_engine = GradCAMPP(model, model.stream_fuse)
 
-        cases = select_cases(dataset)
-        ds_audit = {'checkpoint_sha256': file_hash(ckpt_path), 'cases': []}
+        cases = select_cases(dataset, fold, seed)
+        ds_audit = {'fold': fold, 'seed': seed, 'epoch': ckpt['epoch'],
+                    'checkpoint_sha256': file_hash(ckpt_path), 'cases': []}
 
         for role, rel_path, true_label in cases:
             case_imgs = {}
