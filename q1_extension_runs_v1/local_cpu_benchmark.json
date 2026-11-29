@@ -1,0 +1,222 @@
+{
+  "device": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch": "2.11.0+cu130",
+  "threads": 1,
+  "batch_size": 1,
+  "precision": "fp32",
+  "warmup_repetitions": 10,
+  "timed_repetitions": 100,
+  "models": {
+    "proposed_context_net": {
+      "parameters": 377383,
+      "state_tensor_bytes": 1531276,
+      "serialized_bytes": 1579517,
+      "serialized_mb": 1.58,
+      "macs": 4546627840,
+      "mmacs": 4546.63,
+      "timings": {
+        "rahman": {
+          "forward_ms": {
+            "median": 362.42,
+            "p95": 367.52
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 451.09,
+            "p95": 458.12
+          }
+        },
+        "orchid": {
+          "forward_ms": {
+            "median": 366.14,
+            "p95": 383.21
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 414.58,
+            "p95": 459.65
+          }
+        }
+      }
+    },
+    "shufflenetv2_x0_5": {
+      "parameters": 343842,
+      "state_tensor_bytes": 1407624,
+      "serialized_bytes": 1515419,
+      "serialized_mb": 1.52,
+      "macs": 51531776,
+      "mmacs": 51.53,
+      "timings": {
+        "rahman": {
+          "forward_ms": {
+            "median": 20.59,
+            "p95": 23.45
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 113.48,
+            "p95": 132.97
+          }
+        },
+        "orchid": {
+          "forward_ms": {
+            "median": 20.36,
+            "p95": 24.53
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 67.79,
+            "p95": 77.91
+          }
+        }
+      }
+    },
+    "mobilenetv3_small": {
+      "parameters": 1519906,
+      "state_tensor_bytes": 6128344,
+      "serialized_bytes": 6209751,
+      "serialized_mb": 6.21,
+      "macs": 72153088,
+      "mmacs": 72.15,
+      "timings": {
+        "rahman": {
+          "forward_ms": {
+            "median": 13.72,
+            "p95": 14.54
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 103.77,
+            "p95": 110.43
+          }
+        },
+        "orchid": {
+          "forward_ms": {
+            "median": 13.75,
+            "p95": 15.41
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 60.82,
+            "p95": 67.89
+          }
+        }
+      }
+    },
+    "efficientnet_b0": {
+      "parameters": 4010110,
+      "state_tensor_bytes": 16208896,
+      "serialized_bytes": 16333487,
+      "serialized_mb": 16.33,
+      "macs": 502060032,
+      "mmacs": 502.06,
+      "timings": {
+        "rahman": {
+          "forward_ms": {
+            "median": 56.3,
+            "p95": 60.22
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 147.13,
+            "p95": 155.12
+          }
+        },
+        "orchid": {
+          "forward_ms": {
+            "median": 56.14,
+            "p95": 59.51
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 103.29,
+            "p95": 117.3
+          }
+        }
+      }
+    },
+    "resnet18": {
+      "parameters": 11177538,
+      "state_tensor_bytes": 44748712,
+      "serialized_bytes": 44787339,
+      "serialized_mb": 44.79,
+      "macs": 2368734208,
+      "mmacs": 2368.73,
+      "timings": {
+        "rahman": {
+          "forward_ms": {
+            "median": 110.64,
+            "p95": 118.81
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 205.89,
+            "p95": 226.36
+          }
+        },
+        "orchid": {
+          "forward_ms": {
+            "median": 109.62,
+            "p95": 116.22
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 158.05,
+            "p95": 202.38
+          }
+        }
+      }
+    },
+    "ablation_no_context": {
+      "parameters": 341670,
+      "state_tensor_bytes": 1385840,
+      "serialized_bytes": 1426791,
+      "serialized_mb": 1.43,
+      "macs": 4402972928,
+      "mmacs": 4402.97,
+      "timings": {
+        "rahman": {
+          "forward_ms": {
+            "median": 315.22,
+            "p95": 326.01
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 406.98,
+            "p95": 418.47
+          }
+        },
+        "orchid": {
+          "forward_ms": {
+            "median": 314.86,
+            "p95": 321.84
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 365.31,
+            "p95": 392.63
+          }
+        }
+      }
+    },
+    "ablation_no_wavelet": {
+      "parameters": 359171,
+      "state_tensor_bytes": 1457292,
+      "serialized_bytes": 1501781,
+      "serialized_mb": 1.5,
+      "macs": 4252043520,
+      "mmacs": 4252.04,
+      "timings": {
+        "rahman": {
+          "forward_ms": {
+            "median": 345.94,
+            "p95": 359.35
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 435.01,
+            "p95": 447.0
+          }
+        },
+        "orchid": {
+          "forward_ms": {
+            "median": 346.18,
+            "p95": 356.5
+          },
+          "decode_preprocess_forward_ms": {
+            "median": 393.05,
+            "p95": 411.7
+          }
+        }
+      }
+    }
+  }
+}

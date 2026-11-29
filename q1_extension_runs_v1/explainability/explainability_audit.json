@@ -1,0 +1,81 @@
+{
+  "device": "cuda",
+  "datasets": {
+    "rahman": {
+      "fold": 1,
+      "seed": 1,
+      "epoch": 85,
+      "checkpoint_sha256": "a6832cfe51de16b42f63899c4cee10f72fd420afcdfa4fcb5dfc85091a95c879",
+      "cases": [
+        {
+          "role": "OSCC True Positive",
+          "file": "OSCC/First_Set_OSCC_100x_260.jpg",
+          "y_true": 1,
+          "p_oscc": {
+            "reference": 1.0,
+            "low": 1.0,
+            "low_light": 0.9998
+          }
+        },
+        {
+          "role": "Normal True Negative",
+          "file": "Normal/Second_Set_Normal_400x_156.jpg",
+          "y_true": 0,
+          "p_oscc": {
+            "reference": 0.0013,
+            "low": 0.0018,
+            "low_light": 0.1759
+          }
+        },
+        {
+          "role": "Low-light FP (Normal \u2192 OSCC)",
+          "file": "Normal/Second_Set_Normal_400x_99.jpg",
+          "y_true": 0,
+          "p_oscc": {
+            "reference": 0.0008,
+            "low": 0.0008,
+            "low_light": 0.9773
+          }
+        }
+      ]
+    },
+    "orchid": {
+      "fold": 1,
+      "seed": 2,
+      "epoch": 42,
+      "checkpoint_sha256": "5ff23a343a5548521dadb6358cf6a58fdb1f98fec4a1682eb67b816faea487cc",
+      "cases": [
+        {
+          "role": "OSCC True Positive",
+          "file": "OSCC/mdoscc_1184_o-3-00-18-003.png",
+          "y_true": 1,
+          "p_oscc": {
+            "reference": 1.0,
+            "low": 1.0,
+            "low_light": 0.9945
+          }
+        },
+        {
+          "role": "Normal True Negative",
+          "file": "Normal/normal_886_o-0-00-12-036.png",
+          "y_true": 0,
+          "p_oscc": {
+            "reference": 0.0,
+            "low": 0.0,
+            "low_light": 0.0011
+          }
+        },
+        {
+          "role": "Low-light FN (OSCC \u2192 Normal)",
+          "file": "OSCC/wdoscc_1857_o-2-00-29-024.png",
+          "y_true": 1,
+          "p_oscc": {
+            "reference": 1.0,
+            "low": 1.0,
+            "low_light": 0.0591
+          }
+        }
+      ]
+    }
+  }
+}
