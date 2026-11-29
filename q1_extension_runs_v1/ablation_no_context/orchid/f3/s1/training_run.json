@@ -1,0 +1,82 @@
+{
+  "identity": {
+    "settings": {
+      "version": "q1_extension_study_v1",
+      "experiment": "ablation_no_context",
+      "architecture": "MultiStreamWaveletNet_Base",
+      "initialization": "random",
+      "trainable_scope": "all parameters",
+      "dataset": "orchid",
+      "fold": 3,
+      "seed": 1,
+      "consistency_coefficient": 0.1,
+      "max_epochs": 150,
+      "patience": 20,
+      "min_delta": 0.0,
+      "selection": "mean_reference_low_validation_auc",
+      "early_stopping": true,
+      "pairs_per_batch": 8,
+      "images_per_pair": 2,
+      "samples_per_epoch": "N source pairs = 2N image views",
+      "sampling": "equal class then group within class then source, with replacement",
+      "optimizer": "adamw",
+      "learning_rate": 0.0003,
+      "weight_decay": 0.0001,
+      "cosine_horizon": 150,
+      "min_lr": 3e-06,
+      "class_weighting": "none",
+      "label_smoothing": 0,
+      "image_size": 256,
+      "interpolation": "area",
+      "quality_profile": "scanner_simulation_v1",
+      "geometry": "shared flips and right-angle rotation",
+      "validation_seed": 2026,
+      "workers": 4,
+      "evaluation_scope": "inner_validation_only",
+      "device_precision": "bf16_if_supported_else_fp32",
+      "embed_dim": 128,
+      "dropout": 0.2
+    },
+    "data": {
+      "manifest_sha256": "d81792a46492f43e911a92b99b205bba82319454c13901ce5fa76ba955e0280d",
+      "dataset_sha256": "044678aaa37984017edb0e36a68d4e3a5ce8001b02e65b0a50334a8e5ee00176",
+      "class_names": [
+        "Normal",
+        "OSCC"
+      ],
+      "cv_version": "two_dataset_cv_v1",
+      "dataset": "orchid",
+      "fold": 3
+    },
+    "implementation": {
+      "q1_extension.py": "746d78a22f05c2baba63baed8533e4217fffd8df5ee77339b6fca10a2ed206dc",
+      "quality_pairing.py": "22a6289f4044e783cdec345eb3d2b2308e4e60a0311ad561e4fc71385c14d1d7",
+      "config.py": "43b0656729c5c8769bb01d043bd74a980dfa4d844ffba8e3c23ebcf537c1a086",
+      "cv_protocol.py": "ca1c67fc881644321d5fc1e06326c92b96b71f2196a912f1d3454dc7ef3ee1af",
+      "cv_data.py": "8917e8949d14dfea44d74baa2d32445e2e0317666d22911f5ca5243b1ba89fd9",
+      "data_loader.py": "91a29b509fef4ae99cc6e68d1983a95f0c3030b613e711e8259413e52094892b",
+      "data_integrity.py": "9709afe792d33af78745b44f2f2dc2de0ae1d750699e77f2fdbda990719de5be",
+      "train.py": "ea75a1c9295ca23c5f142cf497ba40f540c40a166a00fa935d28268c82c35636",
+      "metrics.py": "90d35c9f10a43d05493c6e67dd77cdf78c4da36983e068696e9be50f9cb6e9ce",
+      "model/__init__.py": "a7daf02a970006eee2e01902c4bbce6a7d2af3c3a333bf86e2a6195281044224",
+      "model/MBC.py": "928f5e5bf881204ed9c528b76a0cf3a8cacf29bbad707e353c2ff2656c8bdd94",
+      "model/context_net.py": "b1fc7b138818d160c79e150455470af30514022f0dd9f574bc01e8fc694c9b28"
+    },
+    "environment": {
+      "python": "3.10.22",
+      "torch": "2.6.0+cu124",
+      "torchvision": "0.21.0+cu124",
+      "numpy": "2.2.6",
+      "albumentations": "2.0.8",
+      "opencv": "4.13.0",
+      "pillow": "12.1.1",
+      "sklearn": "1.7.2",
+      "device": "cuda",
+      "gpu": "Tesla V100-PCIE-32GB",
+      "amp_dtype": "torch.bfloat16"
+    }
+  },
+  "train_sources": 4334,
+  "validation_sources": 1251,
+  "steps_per_epoch": 542
+}
