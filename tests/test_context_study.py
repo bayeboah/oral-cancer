@@ -39,7 +39,7 @@ class ContextStudyTests(unittest.TestCase):
         self.root = Path(self.tmp.name)
         for fold, payload in enumerate(self.fixture.folds, 1):
             atomic_json(self.root / 'manifests' / 'rahman' / f'fold{fold}.json', payload)
-        self.args = study.parse_args(['train', '--allow-cpu', '--data-root', str(self.fixture.root),
+        self.args = study.parse_args(['train', '--dataset', 'rahman', '--allow-cpu', '--data-root', str(self.fixture.root),
                                      '--manifests', str(self.root / 'manifests'),
                                      '--runs', str(self.root / 'runs'), '--benchmark-repeats', '2',
                                      '--bootstraps', '20'])
@@ -75,11 +75,11 @@ class ContextStudyTests(unittest.TestCase):
 
     def test_single_recipe_cli_and_all_jobs(self):
         self.assertEqual(len({study.job(i) for i in range(1, 19)}), 18)
-        self.assertEqual(study.job(1), ('rahman', 1, 1))
+        self.assertEqual(study.job(1), ('alexandria', 1, 1))
         self.assertEqual(study.job(18), ('orchid', 3, 3))
         with self.assertRaises(ValueError):
             study.job(19)
-        self.assertEqual(study.parse_args(['all']).dataset, 'rahman')
+        self.assertEqual(study.parse_args(['all']).dataset, 'alexandria')
         with self.assertRaises(SystemExit):
             study.parse_args(['all', '--fold', '1'])
         config = study.config_for(self.args)

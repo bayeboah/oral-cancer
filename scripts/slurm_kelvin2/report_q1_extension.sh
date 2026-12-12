@@ -12,7 +12,7 @@ set -euo pipefail
 REQUIRE_CUDA=0 source "${SLURM_SUBMIT_DIR:?}/scripts/slurm_kelvin2/common_kelvin2.sh"
 
 EXPERIMENT="${Q1_EXPERIMENT:?Set Q1_EXPERIMENT}"
-DATASET="${Q1_DATASET:?Set Q1_DATASET (rahman | orchid)}"
+DATASET="${Q1_DATASET:?Set Q1_DATASET (alexandria | orchid)}"
 RUNS="${Q1_RUNS:-q1_extension_runs_v1}"
 
 python -u q1_extension.py report \

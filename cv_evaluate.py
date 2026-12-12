@@ -98,8 +98,9 @@ def read_predictions(path, expected_paths=None, expected_labels=None, expected_g
 
 def subgroup_metrics(paths, y, p, dataset):
     from data_loader import magnification_of
-    if dataset == 'rahman':
-        categories = [magnification_of(path) for path in paths]
+    if dataset in ('rahman', 'alexandria'):
+        categories = ([Path(path).parent.name.split()[0].lower() for path in paths]
+                      if dataset == 'alexandria' else [magnification_of(path) for path in paths])
         return {mag: binary_metrics(y[np.array(categories) == mag], p[np.array(categories) == mag])
                 for mag in sorted(set(categories))}
     result = {}

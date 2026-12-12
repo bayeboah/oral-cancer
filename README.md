@@ -11,14 +11,10 @@ context branch. Each fitted model accepts both image-quality conditions.
 
 ## Study status
 
-The local Rahman and ORCHID studies are complete: three grouped folds and three
-initialization seeds per dataset. These are separate within-dataset evaluations;
-they are not cross-dataset external validation. Earlier findings informed model
-development. Synthetic corruptions do not establish real-scanner performance.
-
-The final models have not yet undergone the planned post-hoc explanation analysis.
-`explain.py` is an existing utility that still needs adaptation and validation for
-these checkpoints. Earlier explanation figures are not results for this version.
+Use [Alexandria on Kelvin2](ALEXANDRIA.md) for the new training run.
+Alexandria replaces Rahman in the active arrays. ORCHID is evaluated separately.
+The earlier Rahman and ORCHID results belong to their original code revision.
+The new partitions use proxy groups. Patient independence remains unverified.
 
 ## Repository layout
 
@@ -85,7 +81,7 @@ the manifests. Default locations are:
 
 | Dataset | Local directory |
 |---|---|
-| Rahman | `data/processed_eval/Rahman_Full/` |
+| Alexandria | `data/alexandria/` |
 | ORCHID | `data/processed_train/` |
 
 See [dataset instructions](docs/datasets.md) for scope and grouping information.
@@ -96,14 +92,14 @@ Do not regenerate partitions to resume an existing run.
 Run commands from the repository root. Inspect the recipe without training:
 
 ```bash
-python context_study.py show --dataset rahman
+python context_study.py show --dataset alexandria
 python context_study.py show --dataset orchid
 ```
 
 Train, evaluate, summarize, and benchmark a dataset:
 
 ```bash
-python context_study.py all --dataset rahman --workers 0
+python context_study.py all --dataset alexandria --workers 0
 python context_study.py all --dataset orchid --workers 0
 ```
 
@@ -114,9 +110,9 @@ CPU execution. Do not launch concurrent jobs for the same fold and seed.
 Individual stages:
 
 ```bash
-python context_study.py evaluate --dataset rahman --fold 1 --seed 1 --workers 0
-python context_study.py report --dataset rahman
-python context_study.py benchmark --dataset rahman --fold 1 --seed 1
+python context_study.py evaluate --dataset alexandria --fold 1 --seed 1 --workers 0
+python context_study.py report --dataset alexandria
+python context_study.py benchmark --dataset alexandria --fold 1 --seed 1
 ```
 
 Substitute `orchid` to use that dataset. Local final summaries are in
@@ -132,10 +128,10 @@ Tests use synthetic inputs and do not require the research datasets or a GPU:
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-Check the completed local run identities without retraining:
+After all nine proposed fits, verify the new run identities with
 
 ```bash
-python scripts/verify_runs.py
+python scripts/verify_runs.py --dataset alexandria --runs results_alexandria_v1/context
 ```
 
 ## Documentation and reuse

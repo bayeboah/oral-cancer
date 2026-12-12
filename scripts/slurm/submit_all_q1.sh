@@ -5,25 +5,25 @@
 #
 # Usage (from the project root on the cluster):
 #   bash scripts/slurm/submit_all_q1.sh                        # Default: baselines on both; ablations on ORCHID (8,055 images)
-#   ABLATION_SCOPE=both bash scripts/slurm/submit_all_q1.sh    # Baselines + ablations on BOTH Rahman & ORCHID
-#   ABLATION_SCOPE=rahman bash scripts/slurm/submit_all_q1.sh  # Baselines on both; ablations on Rahman only
+#   ABLATION_SCOPE=both bash scripts/slurm/submit_all_q1.sh    # Baselines + ablations on BOTH Alexandria & ORCHID
+#   ABLATION_SCOPE=alexandria bash scripts/slurm/submit_all_q1.sh  # Baselines on both; ablations on Alexandria only
 
 set -euo pipefail
 
 MAIL_USER="${MAIL_USER:-nanaqwekuyeboah@gmail.com}"
-ABLATION_SCOPE="${ABLATION_SCOPE:-orchid}"  # "orchid" (10-18), "both" (1-18), or "rahman" (1-9)
+ABLATION_SCOPE="${ABLATION_SCOPE:-orchid}"  # "orchid" (10-18), "both" (1-18), or "alexandria" (1-9)
 
 if [[ "${ABLATION_SCOPE}" == "orchid" ]]; then
   ABLATION_ARRAY="10-18"
   ABLATION_DATASETS=("orchid")
 elif [[ "${ABLATION_SCOPE}" == "both" ]]; then
   ABLATION_ARRAY="1-18"
-  ABLATION_DATASETS=("rahman" "orchid")
-elif [[ "${ABLATION_SCOPE}" == "rahman" ]]; then
+  ABLATION_DATASETS=("alexandria" "orchid")
+elif [[ "${ABLATION_SCOPE}" == "alexandria" ]]; then
   ABLATION_ARRAY="1-9"
-  ABLATION_DATASETS=("rahman")
+  ABLATION_DATASETS=("alexandria")
 else
-  echo "Invalid ABLATION_SCOPE='${ABLATION_SCOPE}'. Use 'orchid', 'both', or 'rahman'." >&2
+  echo "Invalid ABLATION_SCOPE='${ABLATION_SCOPE}'. Use 'orchid', 'both', or 'alexandria'." >&2
   exit 1
 fi
 
@@ -60,26 +60,18 @@ submit_experiment() {
   done
 }
 
-# 1. Four matched baselines spanning the parameter spectrum on BOTH Rahman (1-9) and ORCHID (10-18)
-submit_experiment "shufflenetv2_x0_5" "1-18" "rahman" "orchid"
-submit_experiment "mobilenetv3_small" "1-18" "rahman" "orchid"
-submit_experiment "efficientnet_b0"   "1-18" "rahman" "orchid"
-submit_experiment "resnet18"          "1-18" "rahman" "orchid"
+# 1. Four matched baselines spanning the parameter spectrum on BOTH Alexandria (1-9) and ORCHID (10-18)
+submit_experiment "shufflenetv2_x0_5" "1-18" "alexandria" "orchid"
+submit_experiment "mobilenetv3_small" "1-18" "alexandria" "orchid"
+submit_experiment "efficientnet_b0"   "1-18" "alexandria" "orchid"
+submit_experiment "resnet18"          "1-18" "alexandria" "orchid"
 
 # 2. Three surgical component ablations
 submit_experiment "ablation_no_consistency" "${ABLATION_ARRAY}" "${ABLATION_DATASETS[@]}"
 submit_experiment "ablation_no_context"     "${ABLATION_ARRAY}" "${ABLATION_DATASETS[@]}"
 submit_experiment "ablation_no_wavelet"     "${ABLATION_ARRAY}" "${ABLATION_DATASETS[@]}"
 
-# 3. Final-checkpoint Grad-CAM++ Fig. 3 on frozen context_study_runs_v1 checkpoints
-EXPLAIN_ID=$(sbatch --parsable \
-  --mail-user="${MAIL_USER}" \
-  --mail-type=END,FAIL \
-  scripts/slurm/run_q1_explain.sh)
-echo "Submitted Grad-CAM++ explainability job: ${EXPLAIN_ID}"
-ALL_FINAL_IDS+=("${EXPLAIN_ID}")
-
-# 4. Final summary notification job (fires once every report + explainability job has finished)
+# Archived explanation scripts select Rahman cases and are excluded from new runs.
 DEP_LIST=$(IFS=:; echo "${ALL_FINAL_IDS[*]}")
 NOTIFY_ID=$(sbatch --parsable \
   --account=def-uanazodo-ab \
@@ -91,7 +83,7 @@ NOTIFY_ID=$(sbatch --parsable \
   --dependency="afterany:${DEP_LIST}" \
   --mail-user="${MAIL_USER}" \
   --mail-type=END,FAIL \
-  --wrap="echo 'All Q1 extension experiments, bootstrap reports, CPU benchmarks, and Grad-CAM++ Fig. 3 have finished.'; ls -lh q1_extension_runs_v1/*/*/summary/statistics.json q1_extension_runs_v1/*/*/f1/s1/assessment/cpu_benchmark.json q1_extension_runs_v1/explainability/explainability_audit.json 2>/dev/null || true")
+  --wrap="echo 'All Q1 extension experiments, bootstrap reports, and CPU benchmarks have finished.'; ls -lh q1_extension_runs_v1/*/*/summary/statistics.json q1_extension_runs_v1/*/*/f1/s1/assessment/cpu_benchmark.json 2>/dev/null || true")
 
 echo ""
 echo "All jobs submitted! Final completion email will be sent to ${MAIL_USER} when job ${NOTIFY_ID} finishes."

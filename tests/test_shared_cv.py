@@ -66,7 +66,7 @@ class SharedCVTests(unittest.TestCase):
 
     def test_all_jobs_and_frozen_configuration(self):
         self.assertEqual(len({job(i) for i in range(1, 37)}), 36)
-        self.assertEqual(job(1), ('rahman', 'reference', 1, 1))
+        self.assertEqual(job(1), ('alexandria', 'reference', 1, 1))
         self.assertEqual(job(36), ('orchid', 'mixed', 3, 3))
         for dataset, arm, fold, seed in (job(i) for i in range(1, 37)):
             c = get_config(arguments(dataset, fold, arm, seed))

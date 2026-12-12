@@ -316,7 +316,7 @@ def report(args):
 def parse_args(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=['run', 'report', 'show'])
-    parser.add_argument('--dataset', choices=DATASETS, default='rahman')
+    parser.add_argument('--dataset', choices=DATASETS, default='alexandria')
     parser.add_argument('--variant', choices=['both', *COEFFICIENTS], default='both')
     parser.add_argument('--fold', type=int, choices=(1, 2, 3), default=1)
     parser.add_argument('--seed', type=int, choices=(1, 2, 3), default=1)

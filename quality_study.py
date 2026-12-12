@@ -195,7 +195,7 @@ def parse_args(argv=None):
     else:
         if args.action in ('all', 'report') and (args.fold is not None or args.seed is not None):
             parser.error('all/report always include all three folds and all three seeds.')
-        args.dataset = args.dataset or 'rahman'
+        args.dataset = args.dataset or 'alexandria'
         args.fold, args.seed = args.fold or 1, args.seed or 1
     if args.workers < 0 or args.bootstraps < 2 or args.benchmark_repeats < 1:
         parser.error('workers >= 0, bootstraps >= 2, benchmark-repeats >= 1 are required.')

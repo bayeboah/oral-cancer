@@ -177,7 +177,7 @@ def run_all(args):
 def parse_args(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=['all', 'train', 'evaluate', 'report', 'benchmark', 'show'])
-    parser.add_argument('--dataset', choices=DATASETS)
+    parser.add_argument('--dataset', choices=[*DATASETS, 'rahman'])
     parser.add_argument('--task', type=int, choices=range(1, 19))
     parser.add_argument('--fold', type=int, choices=FOLDS)
     parser.add_argument('--seed', type=int, choices=SEEDS)
@@ -198,7 +198,7 @@ def parse_args(argv=None):
     else:
         if args.action in ('all', 'report') and (args.fold is not None or args.seed is not None):
             parser.error('all/report always include all three folds and all three seeds.')
-        args.dataset = args.dataset or 'rahman'
+        args.dataset = args.dataset or 'alexandria'
         args.fold, args.seed = args.fold or 1, args.seed or 1
     if args.workers < 0 or args.bootstraps < 2 or args.benchmark_repeats < 1:
         parser.error('workers >= 0, bootstraps >= 2, benchmark-repeats >= 1 are required.')

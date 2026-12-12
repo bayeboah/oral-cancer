@@ -1,4 +1,8 @@
-# Current Rahman and ORCHID pipeline
+# Current Alexandria and ORCHID pipeline
+
+Use [the Alexandria guide](../ALEXANDRIA.md) for new runs. The following record describes the previous code revision.
+
+## Historical Rahman and ORCHID pipeline
 
 The active model is `model.context_net.MultiStreamWaveletNetContext` with 377,383
 trainable parameters. `context_study.py` is the entry point for both datasets.

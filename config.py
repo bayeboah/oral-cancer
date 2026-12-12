@@ -43,7 +43,7 @@ def get_config(argv=None):
     parser.add_argument('--val_frac', type=float, default=0.2)
     parser.add_argument('--test_frac', type=float, default=0.1)
     parser.add_argument('--group_split', type=str, default='block',
-                        choices=['block', 'none'],
+                        choices=['block', 'none', 'case_overlap'],
                         help="'block': split at the level of contiguous runs of consecutively "
                              "numbered acquisitions within each (set, class, magnification) "
                              "group, so near-duplicate fields cannot straddle splits. "
@@ -199,7 +199,7 @@ def get_config(argv=None):
 
     # ------------------------------------------------------- reproducibility
     parser.add_argument('--seed', type=int, default=64)
-    parser.add_argument('--cv_dataset', choices=['', 'rahman', 'orchid'], default='')
+    parser.add_argument('--cv_dataset', choices=['', 'alexandria', 'orchid', 'rahman'], default='')
     parser.add_argument('--cv_fold', type=int, default=0)
     parser.add_argument('--cv_arm', choices=['', 'reference', 'mixed'], default='')
 

@@ -138,9 +138,9 @@ def build_model(experiment):
 
 
 def task_to_spec(task):
-    """Map Slurm array task ID 1..18 -> (dataset, fold, seed): 1-9 Rahman, 10-18 ORCHID."""
+    """Map Slurm array task ID 1..18 -> (dataset, fold, seed): 1-9 Alexandria, 10-18 ORCHID."""
     if task not in range(1, 19):
-        raise ValueError('Task ID must be in 1..18 (1-9: rahman, 10-18: orchid).')
+        raise ValueError('Task ID must be in 1..18 (1-9: alexandria, 10-18: orchid).')
     i = task - 1
     return tuple(DATASETS)[i // 9], (i % 9) // 3 + 1, i % 3 + 1
 
@@ -212,7 +212,7 @@ def settings_for(config, experiment):
 
 def identity_for(config, experiment, device, amp_dtype):
     files = ('q1_extension.py', 'quality_pairing.py', 'config.py', 'cv_protocol.py',
-             'cv_data.py', 'data_loader.py', 'data_integrity.py', 'train.py', 'metrics.py',
+             'cv_data.py', 'alexandria.py', 'data_loader.py', 'data_integrity.py', 'train.py', 'metrics.py',
              'model/__init__.py', 'model/MBC.py', 'model/context_net.py')
     return {
         'settings': settings_for(config, experiment),
@@ -637,7 +637,7 @@ def parse_args(argv=None):
     p.add_argument('--fold', type=int, default=1, choices=list(FOLDS))
     p.add_argument('--seed', type=int, default=1, choices=list(SEEDS))
     p.add_argument('--task', type=int, default=None,
-                   help='Slurm array task ID 1..18 (1-9: rahman, 10-18: orchid). Overrides dataset/fold/seed.')
+                   help='Slurm array task ID 1..18 (1-9: alexandria, 10-18: orchid). Overrides dataset/fold/seed.')
     p.add_argument('--runs', default=str(ROOT / 'q1_extension_runs_v1'))
     p.add_argument('--manifests', default=str(ROOT / 'cv_manifests_v1'))
     p.add_argument('--data-root', default='')

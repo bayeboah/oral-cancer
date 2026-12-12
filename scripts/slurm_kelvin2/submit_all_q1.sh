@@ -5,7 +5,6 @@
 #   - GPU_PARTITION = k2-gpu-v100,k2-gpu-a100,k2-gpu-h100 (uses whichever NVIDIA GPU node is free first!)
 #   - ABLATION_SCOPE = orchid (10-18)
 #   - MAIL_USER = nanaqwekuyeboah@gmail.com
-#   - RUN_EXPLAIN = 0 (skip on cluster if context_study_runs_v1 is only on your local machine; set RUN_EXPLAIN=1 if uploaded)
 #
 # Usage (from ~/sharedscratch/oral-cancer on Kelvin2):
 #   OSCC_CONDA_ENV=<your_env> bash scripts/slurm_kelvin2/submit_all_q1.sh
@@ -18,19 +17,18 @@ MAIL_USER="${MAIL_USER:-nanaqwekuyeboah@gmail.com}"
 GPU_PARTITION="${GPU_PARTITION:-k2-gpu-v100,k2-gpu-a100,k2-gpu-h100}"
 CPU_PARTITION="${CPU_PARTITION:-k2-hipri}"
 ABLATION_SCOPE="${ABLATION_SCOPE:-orchid}"
-RUN_EXPLAIN="${RUN_EXPLAIN:-0}"
 
 if [[ "${ABLATION_SCOPE}" == "orchid" ]]; then
   ABLATION_ARRAY="10-18"
   ABLATION_DATASETS=("orchid")
 elif [[ "${ABLATION_SCOPE}" == "both" ]]; then
   ABLATION_ARRAY="1-18"
-  ABLATION_DATASETS=("rahman" "orchid")
-elif [[ "${ABLATION_SCOPE}" == "rahman" ]]; then
+  ABLATION_DATASETS=("alexandria" "orchid")
+elif [[ "${ABLATION_SCOPE}" == "alexandria" ]]; then
   ABLATION_ARRAY="1-9"
-  ABLATION_DATASETS=("rahman")
+  ABLATION_DATASETS=("alexandria")
 else
-  echo "Invalid ABLATION_SCOPE='${ABLATION_SCOPE}'. Use 'orchid', 'both', or 'rahman'." >&2
+  echo "Invalid ABLATION_SCOPE='${ABLATION_SCOPE}'. Use 'orchid', 'both', or 'alexandria'." >&2
   exit 1
 fi
 
@@ -69,29 +67,18 @@ submit_experiment() {
   done
 }
 
-# 1. Four matched baselines spanning 344k -> 11.2M params on BOTH Rahman (1-9) and ORCHID (10-18)
-submit_experiment "shufflenetv2_x0_5" "1-18" "rahman" "orchid"
-submit_experiment "mobilenetv3_small" "1-18" "rahman" "orchid"
-submit_experiment "efficientnet_b0"   "1-18" "rahman" "orchid"
-submit_experiment "resnet18"          "1-18" "rahman" "orchid"
+# 1. Four matched baselines spanning 344k -> 11.2M params on BOTH Alexandria (1-9) and ORCHID (10-18)
+submit_experiment "shufflenetv2_x0_5" "1-18" "alexandria" "orchid"
+submit_experiment "mobilenetv3_small" "1-18" "alexandria" "orchid"
+submit_experiment "efficientnet_b0"   "1-18" "alexandria" "orchid"
+submit_experiment "resnet18"          "1-18" "alexandria" "orchid"
 
 # 2. Three surgical component ablations (ORCHID by default)
 submit_experiment "ablation_no_consistency" "${ABLATION_ARRAY}" "${ABLATION_DATASETS[@]}"
 submit_experiment "ablation_no_context"     "${ABLATION_ARRAY}" "${ABLATION_DATASETS[@]}"
 submit_experiment "ablation_no_wavelet"     "${ABLATION_ARRAY}" "${ABLATION_DATASETS[@]}"
 
-# 3. Optional Grad-CAM++ Fig. 3 (enable with RUN_EXPLAIN=1 if context_study_runs_v1 is on Kelvin2)
-if [[ "${RUN_EXPLAIN}" == "1" ]]; then
-  EXPLAIN_ID=$(sbatch --parsable \
-    --partition="${GPU_PARTITION}" \
-    --mail-user="${MAIL_USER}" \
-    --mail-type=END,FAIL \
-    scripts/slurm_kelvin2/run_q1_explain.sh)
-  echo "Submitted Grad-CAM++ explainability job: ${EXPLAIN_ID}"
-  ALL_FINAL_IDS+=("${EXPLAIN_ID}")
-fi
-
-# 4. Final completion email job
+# Archived explanation scripts select Rahman cases and are excluded from new runs.
 DEP_LIST=$(IFS=:; echo "${ALL_FINAL_IDS[*]}")
 NOTIFY_ID=$(sbatch --parsable \
   --partition="${CPU_PARTITION}" \

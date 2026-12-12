@@ -11,19 +11,19 @@
 #SBATCH --mail-type=END,FAIL
 
 # Usage examples:
-#   # MobileNetV3-Small on BOTH Rahman (1-9) and ORCHID (10-18):
+#   # MobileNetV3-Small on BOTH Alexandria (1-9) and ORCHID (10-18):
 #   sbatch --export=ALL,Q1_EXPERIMENT=mobilenetv3_small scripts/slurm/run_q1_extension.sh
 #
-#   # Consistency ablation (lambda=0) on Rahman only (1-9):
+#   # Consistency ablation (lambda=0) on Alexandria only (1-9):
 #   sbatch --array=1-9 --export=ALL,Q1_EXPERIMENT=ablation_no_consistency scripts/slurm/run_q1_extension.sh
 #
 #   # Optional parameter-matched ShuffleNetV2-0.5x on both datasets (1-18):
 #   sbatch --export=ALL,Q1_EXPERIMENT=shufflenetv2_x0_5 scripts/slurm/run_q1_extension.sh
 #
-#   # Deeper-context-branch ablation on Rahman (1-9) or both (1-18):
+#   # Deeper-context-branch ablation on Alexandria (1-9) or both (1-18):
 #   sbatch --array=1-9 --export=ALL,Q1_EXPERIMENT=ablation_no_context scripts/slurm/run_q1_extension.sh
 #
-#   # Haar wavelet stream ablation on Rahman (1-9) or both (1-18):
+#   # Haar wavelet stream ablation on Alexandria (1-9) or both (1-18):
 #   sbatch --array=1-9 --export=ALL,Q1_EXPERIMENT=ablation_no_wavelet scripts/slurm/run_q1_extension.sh
 
 set -euo pipefail

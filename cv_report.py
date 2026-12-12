@@ -188,7 +188,7 @@ def summarize(folds, selected_conditions, n_boot=5000, seed=2026):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--dataset', choices=['rahman', 'orchid'], required=True)
+    parser.add_argument('--dataset', choices=['alexandria', 'orchid', 'rahman'], required=True)
     parser.add_argument('--runs', type=Path, default=Path('cv_runs_v1'))
     parser.add_argument('--manifests', type=Path, default=Path('cv_manifests_v1'))
     parser.add_argument('--conditions', nargs='+', choices=CONDITIONS, default=list(CONDITIONS))

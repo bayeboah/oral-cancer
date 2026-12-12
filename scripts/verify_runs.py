@@ -12,7 +12,7 @@ os.environ.setdefault('NO_ALBUMENTATIONS_UPDATE', '1')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--dataset', choices=['rahman', 'orchid'])
+    parser.add_argument('--dataset', choices=['alexandria', 'orchid'])
     parser.add_argument('--runs', default='context_study_runs_v1')
     parser.add_argument('--manifests', default='cv_manifests_v1')
     args = parser.parse_args()
@@ -20,7 +20,7 @@ def main():
         parser.error('Run from the repository root so relative paths match the study.')
     import context_study as study
     verified = []
-    for dataset in ([args.dataset] if args.dataset else ['rahman', 'orchid']):
+    for dataset in ([args.dataset] if args.dataset else ['alexandria', 'orchid']):
         options = study.parse_args(['show', '--dataset', dataset, '--runs', args.runs,
                                     '--manifests', args.manifests])
         manifests = study.manifests_for(options)

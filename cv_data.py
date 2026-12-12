@@ -88,7 +88,7 @@ def make_folds(inventory, dataset, raw_groups, evidence, seed=2026):
 
 def validate(payload):
     meta = payload['meta']
-    if meta.get('cv_version') != VERSION or meta.get('dataset') not in ('rahman', 'orchid'):
+    if meta.get('cv_version') != VERSION or meta.get('dataset') not in ('alexandria', 'rahman', 'orchid'):
         raise ValueError('Unknown CV manifest protocol.')
     if meta.get('fold') not in (1, 2, 3) or meta.get('classes') != ['Normal', 'OSCC']:
         raise ValueError('Invalid fold or class order.')
@@ -96,15 +96,23 @@ def validate(payload):
     raw = payload['raw_groups']
     if set(raw) != set(eligible) or any(not isinstance(g, str) or not g.strip() for g in raw.values()):
         raise ValueError('Invalid source group map.')
-    if meta['dataset'] == 'rahman':
+    if meta['dataset'] == 'alexandria':
+        from alexandria import check_design
+        check_design(payload)
+    elif meta['dataset'] == 'rahman':
         from data_loader import group_key
         if raw != {p: group_key(p, 5) for p in eligible}:
             raise ValueError('Rahman acquisition grouping changed.')
     elif not all(meta.get('grouping_evidence', {}).get(k)
                  for k in ('map_sha256', 'review_note', 'review_note_sha256')):
         raise ValueError('ORCHID requires an explicit reviewed mapping and evidence note.')
-    accepted, exclusions = curate_inventory(eligible)
-    groups = linked_groups(eligible, accepted, lambda p, _: raw[p], 5)
+    if meta['dataset'] == 'alexandria':
+        from alexandria import source_map
+        _, _, groups, exclusions, _ = source_map()
+        accepted = sorted(groups)
+    else:
+        accepted, exclusions = curate_inventory(eligible)
+        groups = linked_groups(eligible, accepted, lambda p, _: raw[p], 5)
     if payload['group_ids'] != groups or payload['exclusions'] != {**omitted, **exclusions}:
         raise ValueError('Curation or content-linked grouping mismatch.')
     seen, owners = set(), {}
@@ -128,7 +136,11 @@ def validate(payload):
 
 def verify(path, root, payload):
     groups = validate(payload)
-    paths = image_paths(root)
+    if payload['meta']['dataset'] == 'alexandria':
+        from alexandria import paths_at
+        paths = paths_at(root)
+    else:
+        paths = image_paths(root)
     if set(paths) != set(payload['inventory']):
         raise ValueError('Source inventory changed since CV preparation.')
     root = Path(root)
@@ -171,6 +183,8 @@ def main():
     parser.add_argument('--candidate-template', type=Path,
                         help='Write an UNREVIEWED ORCHID map template and exit, without preparing folds.')
     args = parser.parse_args()
+    if args.dataset == 'alexandria':
+        parser.error('Use python alexandria.py prepare for the nested v1 release and audited case links.')
     root = args.root or Path(DATASETS[args.dataset])
     if args.candidate_template:
         if args.dataset != 'orchid' or args.candidate_template.exists():

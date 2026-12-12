@@ -69,7 +69,7 @@ def settings(config, variant):
 def identity(config, variant, device, amp_dtype):
     root = Path(__file__).resolve().parent
     files = ('context_training.py', 'quality_pairing.py', 'config.py', 'cv_protocol.py',
-             'cv_data.py', 'data_loader.py', 'data_integrity.py', 'train.py', 'metrics.py',
+             'cv_data.py', 'alexandria.py', 'data_loader.py', 'data_integrity.py', 'train.py', 'metrics.py',
              'spatial_protocol.py', 'detail_protocol.py', 'model/__init__.py', 'model/MBC.py', 'model/context_net.py')
     return {'settings': settings(config, variant), 'data': config.data_provenance,
             'implementation': {p: file_hash(root / p) for p in files},
