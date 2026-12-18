@@ -1,0 +1,576 @@
+file,y_true,y_prob,group
+First set/400X normal epithelium/Case 14. 1.jpg,0,6.602020675927633e-06,Normal/100x/case-14
+First set/400X normal epithelium/Case 14. 10.jpg,0,0.0001712572411634028,Normal/100x/case-14
+First set/400X normal epithelium/Case 14. 2.jpg,0,7.716826075920835e-05,Normal/100x/case-14
+First set/400X normal epithelium/Case 14. 3.jpg,0,0.001450582523830235,Normal/100x/case-14
+First set/400X normal epithelium/Case 14. 4.jpg,0,2.627688445500098e-06,Normal/100x/case-14
+First set/400X normal epithelium/Case 14. 5.jpg,0,1.1521726281382705e-11,Normal/100x/case-14
+First set/400X normal epithelium/Case 14. 6.jpg,0,1.2506162327952097e-08,Normal/100x/case-14
+First set/400X normal epithelium/Case 14. 7.jpg,0,3.858110630972078e-06,Normal/100x/case-14
+First set/400X normal epithelium/Case 14. 8.jpg,0,6.990946843643542e-08,Normal/100x/case-14
+First set/400X normal epithelium/Case 14. 9.jpg,0,0.03403235971927643,Normal/100x/case-14
+First set/400X normal epithelium/Case 15. 1.jpg,0,1.626440621294023e-06,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 10.jpg,0,1.2374833204376046e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 11.jpg,0,1.0726282653195085e-06,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 12.jpg,0,3.4191256418125704e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 13.jpg,0,0.0001025152814690955,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 14.jpg,0,2.094840965582989e-06,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 15.jpg,0,5.070547558716498e-06,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 16.jpg,0,5.0049275159835815e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 17.jpg,0,0.00013476639287546277,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 18.jpg,0,6.0059672250645235e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 19.jpg,0,1.6362904716515914e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 2.jpg,0,5.6565951922493696e-08,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 20.jpg,0,1.4970105233561015e-13,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 21.jpg,0,3.6425662983674556e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 22.jpg,0,2.200043098810056e-07,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 23.jpg,0,0.0001715455437079072,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 24.jpg,0,4.094054747838527e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 25.jpg,0,9.287107968702912e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 26.jpg,0,1.523877699582954e-06,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 3.jpg,0,0.00013122109521646053,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 4.jpg,0,5.837955008303197e-09,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 5.jpg,0,5.998319202449309e-11,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 6.jpg,0,2.4352229957003146e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 7.jpg,0,2.6424439056427218e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 8.jpg,0,0.00011157582048326731,Normal/100x/case-15
+First set/400X normal epithelium/Case 15. 9.jpg,0,2.7141730242874473e-05,Normal/100x/case-15
+First set/400X normal epithelium/Case 16. 1.jpg,0,0.5134530663490295,Normal/100x/case-16
+First set/400X normal epithelium/Case 16. 10.jpg,0,7.774696314299945e-06,Normal/100x/case-16
+First set/400X normal epithelium/Case 16. 2.jpg,0,8.850330050336197e-05,Normal/100x/case-16
+First set/400X normal epithelium/Case 16. 3.jpg,0,4.661907127001541e-08,Normal/100x/case-16
+First set/400X normal epithelium/Case 16. 4.jpg,0,1.2176848940725904e-05,Normal/100x/case-16
+First set/400X normal epithelium/Case 16. 5.jpg,0,7.781216481816955e-06,Normal/100x/case-16
+First set/400X normal epithelium/Case 16. 6.jpg,0,0.0008081509731709957,Normal/100x/case-16
+First set/400X normal epithelium/Case 16. 7.jpg,0,2.5474832000327297e-05,Normal/100x/case-16
+First set/400X normal epithelium/Case 16. 8.jpg,0,4.1664585296530277e-05,Normal/100x/case-16
+First set/400X normal epithelium/Case 16. 9.jpg,0,3.887465283014535e-08,Normal/100x/case-16
+First set/400X normal epithelium/Case 18. 1.jpg,0,1.622133277123794e-05,Normal/100x/case-16
+First set/400X normal epithelium/Case 18. 2.jpg,0,4.2459621909074485e-05,Normal/100x/case-16
+First set/400X normal epithelium/Case 18. 3.jpg,0,2.0476050849538296e-05,Normal/100x/case-16
+First set/400X normal epithelium/Case 18. 4.jpg,0,5.74678233533632e-05,Normal/100x/case-16
+First set/400X normal epithelium/Case 18. 5.jpg,0,3.74495880350878e-06,Normal/100x/case-16
+First set/400X normal epithelium/Case 18. 6.jpg,0,1.277619867323665e-05,Normal/100x/case-16
+First set/400X normal epithelium/Case 2. 1.jpg,0,0.3367913067340851,Normal/100x/case-2
+First set/400X normal epithelium/Case 2. 2.jpg,0,5.9684902225853875e-05,Normal/100x/case-2
+First set/400X normal epithelium/Case 2. 3.jpg,0,0.00014377373736351728,Normal/100x/case-2
+First set/400X normal epithelium/Case 2. 4.jpg,0,1.4325955817184877e-05,Normal/100x/case-2
+First set/400X normal epithelium/Case 2. 5.jpg,0,0.00010208761523244902,Normal/100x/case-2
+First set/400X normal epithelium/Case 2. 6.jpg,0,0.00043334465590305626,Normal/100x/case-2
+First set/400X normal epithelium/Case 2. 7.jpg,0,0.00035401334753260016,Normal/100x/case-2
+First set/400X normal epithelium/Case 20. 1.jpg,0,3.587918763514608e-05,Normal/100x/case-20
+First set/400X normal epithelium/Case 20. 2.jpg,0,3.5200519050704315e-05,Normal/100x/case-20
+First set/400X normal epithelium/Case 20. 3.jpg,0,3.375843516550958e-05,Normal/100x/case-20
+First set/400X normal epithelium/Case 20. 4.jpg,0,5.236171273281798e-05,Normal/100x/case-20
+First set/400X normal epithelium/Case 20. 5.jpg,0,7.848854875192046e-05,Normal/100x/case-20
+First set/400X normal epithelium/Case 22. 1.jpg,0,6.209352587660533e-09,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 10.jpg,0,2.9206762519606855e-06,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 11.jpg,0,8.046525181271136e-05,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 12.jpg,0,2.34552935580723e-05,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 13.jpg,0,6.627025140915066e-05,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 14.jpg,0,1.0297505468770396e-05,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 15.jpg,0,2.7957912607234903e-05,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 16.jpg,0,1.8428350813337602e-05,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 17.jpg,0,2.5463904762546008e-08,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 18.jpg,0,8.020350833248813e-06,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 2.jpg,0,2.184360164392274e-05,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 3.jpg,0,1.5947757674439345e-06,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 4.jpg,0,7.252634190990648e-07,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 5.jpg,0,1.6474043150083162e-05,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 6.jpg,0,1.0421834429523782e-13,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 7.jpg,0,1.2102806534741717e-09,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 8.jpg,0,2.4292779926327057e-05,Normal/100x/case-22
+First set/400X normal epithelium/Case 22. 9.jpg,0,8.080393854470458e-06,Normal/100x/case-22
+First set/400X normal epithelium/Case 27. 1.jpg,0,3.7827623600605875e-05,Normal/100x/case-27
+First set/400X normal epithelium/Case 27. 2.jpg,0,8.410057148466876e-07,Normal/100x/case-27
+First set/400X normal epithelium/Case 7. 1.jpg,0,7.258043478941545e-05,Normal/100x/case-2
+First set/400X normal epithelium/Case 7. 2.jpg,0,3.9382004615617916e-05,Normal/100x/case-2
+First set/400X normal epithelium/Case 7. 3.jpg,0,0.0002599841100163758,Normal/100x/case-2
+First set/400X normal epithelium/Case 7. 4.jpg,0,0.08441643416881561,Normal/100x/case-2
+First set/400X normal epithelium/Case 7. 5.jpg,0,9.725952259032056e-05,Normal/100x/case-2
+First set/400X normal epithelium/Case 7. 6.jpg,0,9.163160575553775e-05,Normal/100x/case-2
+First set/400X normal epithelium/Case 8. 1.jpg,0,9.761655746842735e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 10.jpg,0,7.050642579997657e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 11.jpg,0,9.892830803437391e-07,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 12.jpg,0,7.831755647202954e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 13.jpg,0,3.3047729175450513e-07,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 14.jpg,0,6.664639045084186e-07,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 15.jpg,0,4.557415741146542e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 16.jpg,0,2.2211065697774757e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 17.jpg,0,1.9340025403380423e-07,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 18.jpg,0,1.361146246381395e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 19.jpg,0,2.763882184808608e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 2.jpg,0,3.54103758581914e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 20.jpg,0,1.5423847798956558e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 21.jpg,0,6.093241040616704e-07,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 22.jpg,0,3.764828804264653e-08,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 23.jpg,0,6.868960917927325e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 24.jpg,0,7.5470388765097596e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 25.jpg,0,6.346321038130931e-12,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 26.jpg,0,1.3913442880458815e-12,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 27.jpg,0,1.7470256352680735e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 28.jpg,0,3.407953408895992e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 29.jpg,0,7.927384970685125e-09,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 3.jpg,0,4.410469773574732e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 30.jpg,0,0.00034047968802042305,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 32.jpg,0,4.3375916192189834e-08,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 33.jpg,0,4.086334048913898e-11,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 34.jpg,0,1.6492419945279835e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 35.jpg,0,1.1871182323375251e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 36.jpg,0,1.1537928834570721e-08,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 37.jpg,0,1.4958675365051022e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 38.jpg,0,4.717051055314059e-11,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 39.jpg,0,9.224504933689691e-21,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 4.jpg,0,1.2648589290620293e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 40.jpg,0,7.072644166328246e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 41.jpg,0,5.125344978296198e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 42.jpg,0,8.368868265051788e-09,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 43.jpg,0,9.647018117675543e-08,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 44.jpg,0,9.730202691571321e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 45.jpg,0,1.8241896881932007e-10,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 46.jpg,0,9.331894398201257e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 47.jpg,0,1.3420652367202024e-09,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 48.jpg,0,4.417028076630913e-09,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 49.jpg,0,1.5545025235041976e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 5.jpg,0,2.1311859654815635e-07,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 50.jpg,0,7.551798474210968e-15,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 51.jpg,0,1.2559079332064016e-09,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 52.jpg,0,4.1649254711728645e-08,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 53.jpg,0,5.203227848582515e-10,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 54.jpg,0,1.3383986470216769e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 55.jpg,0,1.0677559281191407e-08,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 56.jpg,0,1.6261390844984902e-10,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 57.jpg,0,6.566710197830616e-08,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 58.jpg,0,3.1881061204330763e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 59.jpg,0,4.012671524833422e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 6.jpg,0,2.6151635665883077e-06,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 60.jpg,0,4.301169269638194e-07,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 61.jpg,0,2.594818804269039e-10,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 62.jpg,0,7.45600664542323e-11,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 63.jpg,0,3.782156532405878e-10,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 64.jpg,0,2.7799368140790648e-08,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 65.jpg,0,1.1963651911587464e-13,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 66.jpg,0,4.521494059695451e-15,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 67.jpg,0,2.5166937219107954e-13,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 68.jpg,0,1.3810240488965064e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 7.jpg,0,1.2575810393045117e-09,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 8.jpg,0,2.8900552933919244e-05,Normal/100x/case-8
+First set/400X normal epithelium/Case 8. 9.jpg,0,7.059557560751273e-07,Normal/100x/case-8
+First set/400x OSCC/Case 1. 1.jpg,1,0.0200188010931015,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 10.jpg,1,0.9767211675643921,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 11.jpg,1,0.920645534992218,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 12.jpg,1,0.9243077635765076,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 13.jpg,1,0.0002422672405373305,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 14.jpg,1,0.08351420611143112,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 15.jpg,1,0.9459272623062134,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 16.jpg,1,0.3178110420703888,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 17.jpg,1,0.9971293807029724,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 18.jpg,1,0.08616860955953598,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 19.jpg,1,0.7778137922286987,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 2.jpg,1,0.012558802962303162,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 20.jpg,1,1.6773376046330668e-05,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 3.jpg,1,0.009929238818585873,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 5.jpg,1,2.5711895432323217e-05,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 6.jpg,1,0.571381151676178,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 7.jpg,1,0.9698782563209534,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 8.jpg,1,0.7558327317237854,OSCC/100x/case-1
+First set/400x OSCC/Case 1. 9.jpg,1,0.14136657118797302,OSCC/100x/case-1
+First set/400x OSCC/Case 10. 1.jpg,1,0.0006863175658509135,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 10.jpg,1,3.8332276744768023e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 11.jpg,1,3.570177432266064e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 12.jpg,1,7.228052709251642e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 13.jpg,1,3.835070310742594e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 14.jpg,1,1.7625538021093234e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 15.jpg,1,9.847035107668489e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 16.jpg,1,2.54863753070822e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 17.jpg,1,0.00020365034288261086,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 18.jpg,1,2.428907282592263e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 19.jpg,1,0.000278827064903453,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 2.jpg,1,5.949090700596571e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 3.jpg,1,9.938448783941567e-06,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 4.jpg,1,0.0010638762032613158,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 5.jpg,1,0.033954404294490814,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 6.jpg,1,1.6758665879024193e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 7.jpg,1,0.13043305277824402,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 8.jpg,1,0.36822310090065,OSCC/100x/case-10
+First set/400x OSCC/Case 10. 9.jpg,1,0.7135404944419861,OSCC/100x/case-10
+First set/400x OSCC/Case 13. 1.jpg,1,0.129617378115654,OSCC/100x/case-13
+First set/400x OSCC/Case 13. 2.jpg,1,0.009449473582208157,OSCC/100x/case-13
+First set/400x OSCC/Case 13. 3.jpg,1,0.013287846930325031,OSCC/100x/case-13
+First set/400x OSCC/Case 13. 4.jpg,1,0.25974929332733154,OSCC/100x/case-13
+First set/400x OSCC/Case 13. 5.jpg,1,0.8177330493927002,OSCC/100x/case-13
+First set/400x OSCC/Case 13. 6.jpg,1,0.9716086983680725,OSCC/100x/case-13
+First set/400x OSCC/Case 13. 7.jpg,1,0.04756196588277817,OSCC/100x/case-13
+First set/400x OSCC/Case 13. 8.jpg,1,0.009116604924201965,OSCC/100x/case-13
+First set/400x OSCC/Case 14. 1.jpg,1,0.00010681441199267283,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 10.jpg,1,8.338750922121108e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 11.jpg,1,5.5889293435029685e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 12.jpg,1,0.0002140395372407511,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 13.jpg,1,0.0004880552878603339,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 14.jpg,1,2.0155723177595064e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 15.jpg,1,2.1578891391982324e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 16.jpg,1,0.002336184959858656,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 17.jpg,1,3.8352745832526125e-06,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 18.jpg,1,0.0001556284842081368,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 19.jpg,1,0.6921073198318481,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 2.jpg,1,8.007938049559016e-06,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 20.jpg,1,6.076620047679171e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 21.jpg,1,5.713553400710225e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 22.jpg,1,0.8130231499671936,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 23.jpg,1,2.749432269411045e-06,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 24.jpg,1,8.756752504268661e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 25.jpg,1,8.19219058030285e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 26.jpg,1,2.710761509661097e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 27.jpg,1,4.991143578081392e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 28.jpg,1,8.105640154099092e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 3.jpg,1,0.00010817862494150177,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 4.jpg,1,0.0055640991777181625,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 5.jpg,1,1.1446847565821372e-05,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 6.jpg,1,0.016404524445533752,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 7.jpg,1,0.0002723269572015852,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 8.jpg,1,0.028194889426231384,OSCC/100x/case-10
+First set/400x OSCC/Case 14. 9.jpg,1,0.002119885291904211,OSCC/100x/case-10
+First set/400x OSCC/Case 21. 1.jpg,1,5.8720193010231014e-06,OSCC/100x/case-21
+First set/400x OSCC/Case 26. 1.jpg,1,0.9073256850242615,OSCC/100x/case-26
+First set/400x OSCC/Case 26. 2.jpg,1,0.9128416776657104,OSCC/100x/case-26
+First set/400x OSCC/Case 26. 3.jpg,1,0.07646188139915466,OSCC/100x/case-26
+First set/400x OSCC/Case 26. 4.jpg,1,0.017821509391069412,OSCC/100x/case-26
+First set/400x OSCC/Case 26. 5.jpg,1,0.7859055995941162,OSCC/100x/case-26
+First set/400x OSCC/Case 26. 6.jpg,1,0.9887378215789795,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 1.jpg,1,0.0021704155951738358,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 10.jpg,1,0.004072345793247223,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 11.jpg,1,6.874660903122276e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 12.jpg,1,0.001453109085559845,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 13.jpg,1,1.6980744476313703e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 14.jpg,1,0.0004324647015891969,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 15.jpg,1,0.00015441991854459047,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 16.jpg,1,2.088652763632126e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 17.jpg,1,9.587313252268359e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 18.jpg,1,0.31433436274528503,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 19.jpg,1,2.99464154522866e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 2.jpg,1,6.0913687775610015e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 20.jpg,1,5.3137162467464805e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 21.jpg,1,0.0005299669574014843,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 22.jpg,1,0.2654646337032318,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 23.jpg,1,0.0007892637513577938,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 24.jpg,1,0.02235860377550125,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 25.jpg,1,0.05775759369134903,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 26.jpg,1,2.312705692020245e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 27.jpg,1,3.506094799377024e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 28.jpg,1,0.00031363050220534205,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 29.jpg,1,6.899920845171437e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 3.jpg,1,8.615964907221496e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 30.jpg,1,4.7203389840433374e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 31.jpg,1,0.05494261160492897,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 32.jpg,1,8.12602520454675e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 33.jpg,1,0.006974906660616398,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 34.jpg,1,3.092411134275608e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 35.jpg,1,0.0008771063294261694,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 36.jpg,1,1.0674161785573233e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 37.jpg,1,0.0006291763857007027,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 4.jpg,1,6.642824882874265e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 5.jpg,1,0.00015481445007026196,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 6.jpg,1,0.00012112411059206352,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 7.jpg,1,7.367011858150363e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 8.jpg,1,1.1439601621532347e-05,OSCC/100x/case-26
+First set/400x OSCC/Case 29. 9.jpg,1,0.0007972756866365671,OSCC/100x/case-26
+First set/400x OSCC/Case 30. 1.jpg,1,0.00037187698762863874,OSCC/100x/case-30
+First set/400x OSCC/Case 30. 10.jpg,1,0.00025029556127265096,OSCC/100x/case-30
+First set/400x OSCC/Case 30. 2.jpg,1,0.004963488783687353,OSCC/100x/case-30
+First set/400x OSCC/Case 30. 3.jpg,1,4.0798564441502094e-05,OSCC/100x/case-30
+First set/400x OSCC/Case 30. 4.jpg,1,7.087799167493358e-05,OSCC/100x/case-30
+First set/400x OSCC/Case 30. 5.jpg,1,0.0009700768277980387,OSCC/100x/case-30
+First set/400x OSCC/Case 30. 6.jpg,1,0.028896935284137726,OSCC/100x/case-30
+First set/400x OSCC/Case 30. 7.jpg,1,6.929943629074842e-05,OSCC/100x/case-30
+First set/400x OSCC/Case 30. 8.jpg,1,5.744934696849668e-06,OSCC/100x/case-30
+First set/400x OSCC/Case 30. 9.jpg,1,1.313685152126709e-05,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 1.jpg,1,0.41679519414901733,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 10.jpg,1,0.000270664895651862,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 11.jpg,1,0.9780819416046143,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 12.jpg,1,7.227474270621315e-05,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 13.jpg,1,0.0007645043660886586,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 14.jpg,1,6.505054443550762e-06,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 15.jpg,1,0.06586365401744843,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 2.jpg,1,0.019979801028966904,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 3.jpg,1,0.0001280344440601766,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 4.jpg,1,1.7301621483056806e-05,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 5.jpg,1,0.0003229013236705214,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 6.jpg,1,6.673746247543022e-05,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 7.jpg,1,0.00010041682980954647,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 8.jpg,1,9.864676394499838e-05,OSCC/100x/case-30
+First set/400x OSCC/Case 31. 9.jpg,1,0.00013837660662829876,OSCC/100x/case-30
+First set/400x OSCC/Case 33. 1.jpg,1,0.00018927780911326408,OSCC/100x/case-33
+First set/400x OSCC/Case 33. 2.jpg,1,7.870163244660944e-05,OSCC/100x/case-33
+First set/400x OSCC/Case 33. 3.jpg,1,3.07342124870047e-05,OSCC/100x/case-33
+First set/400x OSCC/Case 33. 4.jpg,1,0.01758907176554203,OSCC/100x/case-33
+First set/400x OSCC/Case 33. 5.jpg,1,3.357706009410322e-05,OSCC/100x/case-33
+First set/400x OSCC/Case 8. 1.jpg,1,5.9299349231878296e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 1. 1.jpg,1,0.00026585080195218325,OSCC/100x/case-1
+Second set/100X OSCC/Case 1. 10.jpg,1,0.0001667629403527826,OSCC/100x/case-1
+Second set/100X OSCC/Case 1. 2.jpg,1,0.08363141864538193,OSCC/100x/case-1
+Second set/100X OSCC/Case 1. 3.jpg,1,4.286413241061382e-05,OSCC/100x/case-1
+Second set/100X OSCC/Case 1. 4.jpg,1,2.6290661480743438e-05,OSCC/100x/case-1
+Second set/100X OSCC/Case 1. 5.jpg,1,0.878156840801239,OSCC/100x/case-1
+Second set/100X OSCC/Case 1. 6.jpg,1,0.0002750238636508584,OSCC/100x/case-1
+Second set/100X OSCC/Case 1. 7.jpg,1,0.00017172392108477652,OSCC/100x/case-1
+Second set/100X OSCC/Case 1. 8.jpg,1,0.0043943761847913265,OSCC/100x/case-1
+Second set/100X OSCC/Case 1. 9.jpg,1,0.987147331237793,OSCC/100x/case-1
+Second set/100X OSCC/Case 10. 1.jpg,1,6.998553726589307e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 10. 2.jpg,1,0.1039266288280487,OSCC/100x/case-10
+Second set/100X OSCC/Case 10. 3.jpg,1,1.8157641534344293e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 13. 1.jpg,1,1.9622111722128466e-05,OSCC/100x/case-13
+Second set/100X OSCC/Case 13. 2.jpg,1,0.017672719433903694,OSCC/100x/case-13
+Second set/100X OSCC/Case 13. 3.jpg,1,6.597459287149832e-05,OSCC/100x/case-13
+Second set/100X OSCC/Case 13. 4.jpg,1,7.293427916010842e-05,OSCC/100x/case-13
+Second set/100X OSCC/Case 13. 5.jpg,1,2.44867642322788e-05,OSCC/100x/case-13
+Second set/100X OSCC/Case 13. 6.jpg,1,1.2723234249278903e-05,OSCC/100x/case-13
+Second set/100X OSCC/Case 13. 7.jpg,1,0.0003875950933434069,OSCC/100x/case-13
+Second set/100X OSCC/Case 13. 8.jpg,1,0.01593339629471302,OSCC/100x/case-13
+Second set/100X OSCC/Case 13. 9.jpg,1,1.8761425963020884e-05,OSCC/100x/case-13
+Second set/100X OSCC/Case 14.1.jpg,1,0.00035946801654063165,OSCC/100x/case-10
+Second set/100X OSCC/Case 21. 1.jpg,1,4.367342043565259e-09,OSCC/100x/case-21
+Second set/100X OSCC/Case 21. 2.jpg,1,0.0001034657470881939,OSCC/100x/case-21
+Second set/100X OSCC/Case 21. 3.jpg,1,0.00046621946967206895,OSCC/100x/case-21
+Second set/100X OSCC/Case 21. 4.jpg,1,1.614464599697385e-05,OSCC/100x/case-21
+Second set/100X OSCC/Case 21. 5.jpg,1,3.4314693948545028e-06,OSCC/100x/case-21
+Second set/100X OSCC/Case 21. 6.jpg,1,0.0004397779412101954,OSCC/100x/case-21
+Second set/100X OSCC/Case 21. 7.jpg,1,0.12651054561138153,OSCC/100x/case-21
+Second set/100X OSCC/Case 21. 8.jpg,1,3.526798900566064e-05,OSCC/100x/case-21
+Second set/100X OSCC/Case 26. 1.jpg,1,7.108241698006168e-05,OSCC/100x/case-26
+Second set/100X OSCC/Case 26. 2.jpg,1,0.0001298177521675825,OSCC/100x/case-26
+Second set/100X OSCC/Case 26. 3.jpg,1,5.64218362342217e-06,OSCC/100x/case-26
+Second set/100X OSCC/Case 26. 4.jpg,1,2.6990039259544574e-05,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 1.jpg,1,0.00013409050006885082,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 10.jpg,1,0.0027200975455343723,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 11.jpg,1,0.0003227699489798397,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 12.jpg,1,1.7826087059802376e-05,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 13.jpg,1,6.669142749160528e-06,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 14.jpg,1,0.7846709489822388,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 2.jpg,1,4.832527702092193e-05,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 3.jpg,1,2.330324832655606e-06,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 4.jpg,1,3.636447581811808e-05,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 5.jpg,1,1.3518574633053504e-05,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 6.jpg,1,1.6416297512478195e-05,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 7.jpg,1,0.000136337082949467,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 8.jpg,1,0.00011005021224264055,OSCC/100x/case-26
+Second set/100X OSCC/Case 29. 9.jpg,1,6.130284600658342e-05,OSCC/100x/case-26
+Second set/100X OSCC/Case 30. 1.jpg,1,6.885407492518425e-05,OSCC/100x/case-30
+Second set/100X OSCC/Case 30. 2.jpg,1,4.553205508273095e-05,OSCC/100x/case-30
+Second set/100X OSCC/Case 30. 3.jpg,1,0.0002113836962962523,OSCC/100x/case-30
+Second set/100X OSCC/Case 31. 2.jpg,1,0.0002360448706895113,OSCC/100x/case-30
+Second set/100X OSCC/Case 31. 3.jpg,1,0.0025500755291432142,OSCC/100x/case-30
+Second set/100X OSCC/Case 31. 4.jpg,1,1.559384327265434e-05,OSCC/100x/case-30
+Second set/100X OSCC/Case 31. 5.jpg,1,3.736544385901652e-05,OSCC/100x/case-30
+Second set/100X OSCC/Case 33. 1.jpg,1,0.008257126435637474,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 10.jpg,1,0.0013456259621307254,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 11.jpg,1,0.10596080124378204,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 12.jpg,1,1.7418104107491672e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 13.jpg,1,0.0001027182224788703,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 14.jpg,1,1.2592526218213607e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 15.jpg,1,0.00230991467833519,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 16.jpg,1,3.2961383112706244e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 17.jpg,1,0.00012568435340654105,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 18.jpg,1,1.0794608897413127e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 19.jpg,1,0.00010344058682676405,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 2.jpg,1,0.00019593513570725918,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 20.jpg,1,0.0069680409505963326,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 21.jpg,1,0.38855692744255066,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 22.jpg,1,2.509752448531799e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 23.jpg,1,2.7609569315245608e-06,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 24.jpg,1,6.169528933241963e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 25.jpg,1,0.027223097160458565,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 26.jpg,1,0.008738644421100616,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 27.jpg,1,0.8402645587921143,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 28.jpg,1,0.00011847236601170152,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 29.jpg,1,0.005374433472752571,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 3.jpg,1,2.8605702027562074e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 30.jpg,1,6.575330917257816e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 4.jpg,1,1.812010486901272e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 5.jpg,1,0.003872897243127227,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 6.jpg,1,1.1495989383547567e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 7.jpg,1,2.7371586838853545e-05,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 8.jpg,1,0.00014553373330272734,OSCC/100x/case-33
+Second set/100X OSCC/Case 33. 9.jpg,1,0.9665110111236572,OSCC/100x/case-33
+Second set/100X OSCC/Case 38. 1.jpg,1,1.7895208657137118e-05,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 10.jpg,1,4.837824963033199e-05,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 11.jpg,1,0.46810364723205566,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 12.jpg,1,1.5278941646101885e-05,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 13.jpg,1,9.07432877284009e-06,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 14.jpg,1,0.20459486544132233,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 15.jpg,1,2.076448618026916e-05,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 2.jpg,1,0.9939712882041931,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 3.jpg,1,0.0006449202192015946,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 4.jpg,1,0.14249151945114136,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 5.jpg,1,0.00029264818294905126,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 6.jpg,1,0.9548243284225464,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 7.jpg,1,2.522282193240244e-05,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 8.jpg,1,0.001638112822547555,OSCC/100x/case-38
+Second set/100X OSCC/Case 38. 9.jpg,1,0.0005481144762597978,OSCC/100x/case-38
+Second set/100X OSCC/Case 39. 1.jpg,1,0.007125680800527334,OSCC/100x/case-30
+Second set/100X OSCC/Case 39. 2.jpg,1,0.00010911281424341723,OSCC/100x/case-30
+Second set/100X OSCC/Case 40. 1.jpg,1,0.17134028673171997,OSCC/100x/case-30
+Second set/100X OSCC/Case 40. 2.jpg,1,0.002636787947267294,OSCC/100x/case-30
+Second set/100X OSCC/Case 40. 3.jpg,1,0.00010688521433621645,OSCC/100x/case-30
+Second set/100X OSCC/Case 40. 4.jpg,1,5.222596519161016e-05,OSCC/100x/case-30
+Second set/100X OSCC/Case 40. 5.jpg,1,0.0001142136097769253,OSCC/100x/case-30
+Second set/100X OSCC/Case 8. 1.jpg,1,0.0006021360168233514,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 10.jpg,1,4.009702388430014e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 11.jpg,1,3.481921157799661e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 12.jpg,1,0.00010663081047823653,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 13.jpg,1,7.288991764653474e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 14.jpg,1,9.782924462342635e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 15.jpg,1,0.011188813485205173,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 16.jpg,1,0.9083953499794006,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 17.jpg,1,0.008946914225816727,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 18.jpg,1,6.769300671294332e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 19.jpg,1,0.0001547408028272912,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 2.jpg,1,1.2753044757118914e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 20.jpg,1,4.449657353688963e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 3.jpg,1,0.9855158925056458,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 4.jpg,1,3.4465690987417474e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 5.jpg,1,0.04354207217693329,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 6.jpg,1,0.0006151839043013752,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 7.jpg,1,4.5232620323076844e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 8.jpg,1,1.0326494702894706e-05,OSCC/100x/case-10
+Second set/100X OSCC/Case 8. 9.jpg,1,2.5146302505163476e-05,OSCC/100x/case-10
+Second set/100x normal epithelium/Case 14.1.jpg,0,0.00013386615319177508,Normal/100x/case-14
+Second set/100x normal epithelium/Case 15. 1.jpg,0,0.00020118286192882806,Normal/100x/case-15
+Second set/100x normal epithelium/Case 15. 10.jpg,0,0.0002404889528406784,Normal/100x/case-15
+Second set/100x normal epithelium/Case 15. 11.jpg,0,0.0005944388685747981,Normal/100x/case-15
+Second set/100x normal epithelium/Case 15. 2.jpg,0,0.00014868075959384441,Normal/100x/case-15
+Second set/100x normal epithelium/Case 15. 3.jpg,0,0.001771251205354929,Normal/100x/case-15
+Second set/100x normal epithelium/Case 15. 4.jpg,0,2.2965823518461548e-05,Normal/100x/case-15
+Second set/100x normal epithelium/Case 15. 5.jpg,0,7.652462954865769e-05,Normal/100x/case-15
+Second set/100x normal epithelium/Case 15. 6.jpg,0,8.228150545619428e-05,Normal/100x/case-15
+Second set/100x normal epithelium/Case 15. 7.jpg,0,0.0002517617540434003,Normal/100x/case-15
+Second set/100x normal epithelium/Case 15. 8.jpg,0,1.471732673508086e-07,Normal/100x/case-15
+Second set/100x normal epithelium/Case 15. 9.jpg,0,6.594176375074312e-05,Normal/100x/case-15
+Second set/100x normal epithelium/Case 16. 1.jpg,0,5.749586762249237e-07,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 10.jpg,0,0.00029322991031222045,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 11.jpg,0,1.2626787793124095e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 12.jpg,0,3.882310920744203e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 13.jpg,0,0.000431965512689203,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 14.jpg,0,1.6656867956044152e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 15.jpg,0,8.663452899781987e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 16.jpg,0,0.000305856199702248,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 17.jpg,0,0.0014889735030010343,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 2.jpg,0,3.274477057857439e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 3.jpg,0,8.772341061558109e-06,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 4.jpg,0,8.500447438564152e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 5.jpg,0,9.680398704858817e-08,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 6.jpg,0,2.989635731864837e-06,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 7.jpg,0,1.795594961606639e-08,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 8.jpg,0,1.1990105974746257e-07,Normal/100x/case-16
+Second set/100x normal epithelium/Case 16. 9.jpg,0,9.109365345372211e-11,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 1.jpg,0,0.0007188671152107418,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 10.jpg,0,0.00225311191752553,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 11.jpg,0,5.179831350687891e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 12.jpg,0,0.00010527445556363091,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 13.jpg,0,0.0028228394221514463,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 14.jpg,0,1.5991336113074794e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 15.jpg,0,2.204543960715455e-07,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 16.jpg,0,5.33453821844887e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 2.jpg,0,4.0732164052315056e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 3.jpg,0,4.430015678735799e-07,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 4.jpg,0,0.0008075867081061006,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 5.jpg,0,5.608611445495626e-06,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 6.jpg,0,2.9153083232813515e-05,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 7.jpg,0,0.0007129247533157468,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 8.jpg,0,0.07699984312057495,Normal/100x/case-16
+Second set/100x normal epithelium/Case 18. 9.jpg,0,0.06961666792631149,Normal/100x/case-16
+Second set/100x normal epithelium/Case 2. 1.jpg,0,0.766248345375061,Normal/100x/case-2
+Second set/100x normal epithelium/Case 2. 2.jpg,0,0.0016587525606155396,Normal/100x/case-2
+Second set/100x normal epithelium/Case 20. 1.jpg,0,1.4367422807026742e-07,Normal/100x/case-20
+Second set/100x normal epithelium/Case 20. 2.jpg,0,8.27041658340022e-05,Normal/100x/case-20
+Second set/100x normal epithelium/Case 20. 3.jpg,0,0.007174846716225147,Normal/100x/case-20
+Second set/100x normal epithelium/Case 20. 4.jpg,0,1.1276416245209475e-08,Normal/100x/case-20
+Second set/100x normal epithelium/Case 22. 1.jpg,0,8.825367694953457e-05,Normal/100x/case-22
+Second set/100x normal epithelium/Case 27. 1.jpg,0,0.00010013999417424202,Normal/100x/case-27
+Second set/100x normal epithelium/Case 27. 2.jpg,0,0.004044197965413332,Normal/100x/case-27
+Second set/100x normal epithelium/Case 27. 3.jpg,0,1.2768819601660653e-07,Normal/100x/case-27
+Second set/100x normal epithelium/Case 27. 4.jpg,0,2.248840473839664e-06,Normal/100x/case-27
+Second set/100x normal epithelium/Case 27. 5.jpg,0,0.0001601608091732487,Normal/100x/case-27
+Second set/100x normal epithelium/Case 27. 6.jpg,0,1.5245434497046517e-06,Normal/100x/case-27
+Second set/100x normal epithelium/Case 27. 7.jpg,0,2.7421596314525232e-05,Normal/100x/case-27
+Second set/100x normal epithelium/Case 27. 8.jpg,0,3.2738647860242054e-05,Normal/100x/case-27
+Second set/100x normal epithelium/Case 31.1.jpg,0,0.000167785634403117,Normal/100x/case-31
+Second set/100x normal epithelium/Case 32. 1.jpg,0,5.007982362137398e-10,Normal/100x/case-32
+Second set/100x normal epithelium/Case 32. 10.jpg,0,2.245758917371332e-12,Normal/100x/case-32
+Second set/100x normal epithelium/Case 32. 2.jpg,0,4.6254253760480424e-08,Normal/100x/case-32
+Second set/100x normal epithelium/Case 32. 3.jpg,0,3.1634826882509515e-05,Normal/100x/case-32
+Second set/100x normal epithelium/Case 32. 4.jpg,0,4.468725455808453e-05,Normal/100x/case-32
+Second set/100x normal epithelium/Case 32. 5.jpg,0,1.2506352398133913e-08,Normal/100x/case-32
+Second set/100x normal epithelium/Case 32. 6.jpg,0,1.1572046432206662e-08,Normal/100x/case-32
+Second set/100x normal epithelium/Case 32. 7.jpg,0,1.7253441910725087e-05,Normal/100x/case-32
+Second set/100x normal epithelium/Case 32. 8.jpg,0,3.671533931992599e-06,Normal/100x/case-32
+Second set/100x normal epithelium/Case 32. 9.jpg,0,1.0411409903099411e-06,Normal/100x/case-32
+Second set/100x normal epithelium/Case 40. 1.jpg,0,3.4360677091171965e-05,Normal/100x/case-40
+Second set/100x normal epithelium/Case 40. 2.jpg,0,1.048883223120356e-05,Normal/100x/case-40
+Second set/100x normal epithelium/Case 40. 3.jpg,0,2.7999590587609606e-17,Normal/100x/case-40
+Second set/100x normal epithelium/Case 40. 4.jpg,0,1.8548844309407286e-05,Normal/100x/case-40
+Second set/100x normal epithelium/Case 40. 5.jpg,0,0.00012813531793653965,Normal/100x/case-40
+Second set/100x normal epithelium/Case 40. 6.jpg,0,3.58925353793893e-05,Normal/100x/case-40
+Second set/100x normal epithelium/Case 43. 1.jpg,0,0.0009264955879189074,Normal/100x/case-43
+Second set/100x normal epithelium/Case 43. 2.jpg,0,0.0002115746756317094,Normal/100x/case-43
+Second set/100x normal epithelium/Case 43. 3.jpg,0,0.00011816469486802816,Normal/100x/case-43
+Second set/100x normal epithelium/Case 43. 4.jpg,0,1.3584367479779758e-05,Normal/100x/case-43
+Second set/100x normal epithelium/Case 43. 5.jpg,0,0.05265186354517937,Normal/100x/case-43
+Second set/100x normal epithelium/Case 44. 1.jpg,0,0.0019721928983926773,Normal/100x/case-44
+Second set/100x normal epithelium/Case 44. 2.jpg,0,0.00012320645328145474,Normal/100x/case-44
+Second set/100x normal epithelium/Case 44. 3.jpg,0,1.0384165705090709e-07,Normal/100x/case-44
+Second set/100x normal epithelium/Case 44. 4.jpg,0,4.4143496779724956e-05,Normal/100x/case-44
+Second set/100x normal epithelium/Case 44. 5.jpg,0,2.0747942031107414e-08,Normal/100x/case-44
+Second set/100x normal epithelium/Case 44. 6.jpg,0,3.744470450328663e-05,Normal/100x/case-44
+Second set/100x normal epithelium/Case 44. 7.jpg,0,0.0002683720085769892,Normal/100x/case-44
+Second set/100x normal epithelium/Case 48. 1.jpg,0,0.0007618934032507241,Normal/100x/case-48
+Second set/100x normal epithelium/Case 48. 2.jpg,0,3.642521187430248e-05,Normal/100x/case-48
+Second set/100x normal epithelium/Case 48. 3.jpg,0,7.043834921205416e-05,Normal/100x/case-48
+Second set/100x normal epithelium/Case 49. 1.jpg,0,3.177531198161887e-06,Normal/100x/case-49
+Second set/100x normal epithelium/Case 49. 2.jpg,0,8.349761992931803e-10,Normal/100x/case-49
+Second set/100x normal epithelium/Case 51. 1.jpg,0,0.03518465533852577,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 10.jpg,0,0.01724722981452942,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 11.jpg,0,0.00026846237597055733,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 12.jpg,0,0.0008599438588134944,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 2.jpg,0,0.0012550819665193558,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 3.jpg,0,0.029826655983924866,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 4.jpg,0,0.011504601687192917,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 5.jpg,0,0.001450114999897778,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 6.jpg,0,0.0016185167478397489,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 7.jpg,0,0.0026449800934642553,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 8.jpg,0,0.005812046118080616,Normal/100x/case-51
+Second set/100x normal epithelium/Case 51. 9.jpg,0,5.8323544180893805e-06,Normal/100x/case-51
+Second set/100x normal epithelium/Case 52. 1.jpg,0,0.00011206512863282114,Normal/100x/case-52
+Second set/100x normal epithelium/Case 52. 2.jpg,0,0.003376118140295148,Normal/100x/case-52
+Second set/100x normal epithelium/Case 52. 3.jpg,0,0.00026886939303949475,Normal/100x/case-52
+Second set/100x normal epithelium/Case 53. 1.jpg,0,2.5322071451228112e-05,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 10.jpg,0,0.009340585209429264,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 11.jpg,0,3.1403262710227864e-06,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 12.jpg,0,0.0001525428524473682,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 13.jpg,0,6.684796971967444e-05,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 14.jpg,0,0.0013285630848258734,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 2.jpg,0,3.3388894280506065e-06,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 3.jpg,0,2.085070445900783e-05,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 4.jpg,0,7.375475252047181e-05,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 5.jpg,0,0.001562772667966783,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 6.jpg,0,0.0005940120900049806,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 7.jpg,0,9.567767119733617e-05,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 8.jpg,0,1.2281874184338903e-08,Normal/100x/case-53
+Second set/100x normal epithelium/Case 53. 9.jpg,0,0.003571145236492157,Normal/100x/case-53
+Second set/100x normal epithelium/Case 54. 1.jpg,0,0.00022594827169086784,Normal/100x/case-54
+Second set/100x normal epithelium/Case 54. 2.jpg,0,0.009700887836515903,Normal/100x/case-54
+Second set/100x normal epithelium/Case 54. 3.jpg,0,0.00019625897402875125,Normal/100x/case-54
+Second set/100x normal epithelium/Case 54. 4.jpg,0,0.003952571656554937,Normal/100x/case-54
+Second set/100x normal epithelium/Case 54. 5.jpg,0,0.6858506202697754,Normal/100x/case-54
+Second set/100x normal epithelium/Case 7. 1.jpg,0,7.057342372718267e-06,Normal/100x/case-2
+Second set/100x normal epithelium/Case 7. 10.jpg,0,4.077774974575732e-06,Normal/100x/case-2
+Second set/100x normal epithelium/Case 7. 11.jpg,0,4.910065740659775e-07,Normal/100x/case-2
+Second set/100x normal epithelium/Case 7. 2.jpg,0,1.968235494587134e-07,Normal/100x/case-2
+Second set/100x normal epithelium/Case 7. 3.jpg,0,1.6267146050324977e-12,Normal/100x/case-2
+Second set/100x normal epithelium/Case 7. 4.jpg,0,6.736656814609887e-07,Normal/100x/case-2
+Second set/100x normal epithelium/Case 7. 5.jpg,0,2.6505091489682377e-20,Normal/100x/case-2
+Second set/100x normal epithelium/Case 7. 6.jpg,0,3.804557081821258e-06,Normal/100x/case-2
+Second set/100x normal epithelium/Case 7. 7.jpg,0,0.0006680443184450269,Normal/100x/case-2
+Second set/100x normal epithelium/Case 7. 8.jpg,0,0.0005546981701627374,Normal/100x/case-2
+Second set/100x normal epithelium/Case 7. 9.jpg,0,2.5120109512499766e-06,Normal/100x/case-2
+Second set/100x normal epithelium/Case 8. 1.jpg,0,3.176768359480775e-08,Normal/100x/case-8
+Second set/100x normal epithelium/Case 8. 2.jpg,0,4.905385821984964e-07,Normal/100x/case-8

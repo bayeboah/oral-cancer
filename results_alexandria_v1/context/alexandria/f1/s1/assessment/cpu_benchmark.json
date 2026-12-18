@@ -1,0 +1,385 @@
+{
+  "identity": {
+    "study": {
+      "version": "single_recipe_context_study_v1",
+      "architecture": "MultiStreamWaveletNetContextV1",
+      "context": {
+        "position": "after stream fusion, before attention pooling",
+        "downsample_stride": 2,
+        "kernel_size": 3,
+        "dilation": 8,
+        "dropout": 0.1,
+        "residual_scale_init": 0.1,
+        "residual_scale_trainable": true,
+        "upsample": "bilinear to input feature size, align_corners=False"
+      },
+      "training": "all parameters, random initialization",
+      "recipe": "paired_consistency_adamw",
+      "folds": [
+        1,
+        2,
+        3
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "threshold": 0.5,
+      "conditions": [
+        [
+          "reference",
+          0
+        ],
+        [
+          "low",
+          0
+        ],
+        [
+          "low",
+          1
+        ],
+        [
+          "low",
+          2
+        ],
+        [
+          "mild",
+          0
+        ],
+        [
+          "mild",
+          1
+        ],
+        [
+          "mild",
+          2
+        ],
+        [
+          "moderate",
+          0
+        ],
+        [
+          "moderate",
+          1
+        ],
+        [
+          "moderate",
+          2
+        ],
+        [
+          "severe",
+          0
+        ],
+        [
+          "severe",
+          1
+        ],
+        [
+          "severe",
+          2
+        ],
+        [
+          "blur",
+          0
+        ],
+        [
+          "blur",
+          1
+        ],
+        [
+          "blur",
+          2
+        ],
+        [
+          "noise",
+          0
+        ],
+        [
+          "noise",
+          1
+        ],
+        [
+          "noise",
+          2
+        ],
+        [
+          "jpeg",
+          0
+        ],
+        [
+          "jpeg",
+          1
+        ],
+        [
+          "jpeg",
+          2
+        ],
+        [
+          "low_light",
+          0
+        ],
+        [
+          "low_light",
+          1
+        ],
+        [
+          "low_light",
+          2
+        ],
+        [
+          "colour",
+          0
+        ],
+        [
+          "colour",
+          1
+        ],
+        [
+          "colour",
+          2
+        ]
+      ],
+      "selection": "mean_reference_low_validation_auc",
+      "implementation": {
+        "context_study.py": "53656167c3a50589335f09a9822dde79415226d61f77f5096cd38403dd067789",
+        "context_assessment.py": "95c0d84a1923ef9b6e44b9d88b39f1e836e8888e6300709f08bc65015c344e81",
+        "context_statistics.py": "9207e258bc0ddd1f5674945c264114dc77213ccf6b3033283a6c24062841f958",
+        "cv_evaluate.py": "e8f8f513e07b8ba86d8c80d388d073ab9cd317bbae5103954f1a5338c0a197d8",
+        "cv_report.py": "8eac92e136251f2db1b25103c8c8b04640dd6b5311744ee32b2081d69cebfe34",
+        "quality_statistics.py": "a2439e1f3975d15b56ae10a4d8f57c18a543449d497f0466f22ff6dcfc7582ca",
+        "model/context_net.py": "b1fc7b138818d160c79e150455470af30514022f0dd9f574bc01e8fc694c9b28"
+      }
+    },
+    "training_identity": {
+      "settings": {
+        "version": "context_consistency_training_v1",
+        "architecture": "MultiStreamWaveletNetContextV1",
+        "context": {
+          "position": "after stream fusion, before attention pooling",
+          "downsample_stride": 2,
+          "kernel_size": 3,
+          "dilation": 8,
+          "dropout": 0.1,
+          "residual_scale_init": 0.1,
+          "residual_scale_trainable": true,
+          "upsample": "bilinear to input feature size, align_corners=False"
+        },
+        "initialization": "random",
+        "trainable_scope": "all parameters",
+        "dataset": "alexandria",
+        "fold": 1,
+        "seed": 1,
+        "variant": "consistency",
+        "consistency_coefficient": 0.1,
+        "max_epochs": 150,
+        "patience": 20,
+        "min_delta": 0.0,
+        "selection": "mean_reference_low_validation_auc",
+        "early_stopping": true,
+        "pairs_per_batch": 8,
+        "images_per_pair": 2,
+        "samples_per_epoch": "N source pairs = 2N image views",
+        "sampling": "equal class then group within class then source, with replacement",
+        "optimizer": "adamw",
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0001,
+        "cosine_horizon": 150,
+        "min_lr": 3e-06,
+        "class_weighting": "none",
+        "label_smoothing": 0,
+        "image_size": 256,
+        "interpolation": "area",
+        "embed_dim": 128,
+        "dropout": 0.2,
+        "quality_profile": "scanner_simulation_v1",
+        "geometry": "shared flips and right-angle rotation",
+        "validation_seed": 2026,
+        "workers": 4,
+        "evaluation_scope": "inner_validation_only",
+        "device_precision": "bf16_if_supported_else_fp32"
+      },
+      "data": {
+        "manifest_sha256": "04eccfea3efad55ffd133dffe8dcd621897826ed8f073b00bc7002d048ce0f1b",
+        "dataset_sha256": "d7db267aea509d502f07204365d8195e07b5c370f955304cd62273dc646f3c7f",
+        "class_names": [
+          "Normal",
+          "OSCC"
+        ],
+        "cv_version": "two_dataset_cv_v1",
+        "dataset": "alexandria",
+        "fold": 1
+      },
+      "implementation": {
+        "context_training.py": "3373962cc74dc76915a97759ddc9e8290884dcf699428de711c4dd92f48d2a71",
+        "quality_pairing.py": "22a6289f4044e783cdec345eb3d2b2308e4e60a0311ad561e4fc71385c14d1d7",
+        "config.py": "b4ff324ae4448c8d612c7172e8a8605dc91048b86a2e121f74b52a4eb1dc7d6e",
+        "cv_protocol.py": "bc8acf1ebee80cf5245aa8813fa83f4a14b4a445fc7a140775e6146a2e797a36",
+        "cv_data.py": "cd703e9da544487a7f845665ac9d76c78bc1e8daca817d4b60aa412104acb155",
+        "alexandria.py": "99723a61272ceecee5c34d9e1becbfaa1d9f709ffff0ff196f4a444ffbe5fcf5",
+        "data_loader.py": "91a29b509fef4ae99cc6e68d1983a95f0c3030b613e711e8259413e52094892b",
+        "data_integrity.py": "9709afe792d33af78745b44f2f2dc2de0ae1d750699e77f2fdbda990719de5be",
+        "train.py": "ea75a1c9295ca23c5f142cf497ba40f540c40a166a00fa935d28268c82c35636",
+        "metrics.py": "90d35c9f10a43d05493c6e67dd77cdf78c4da36983e068696e9be50f9cb6e9ce",
+        "spatial_protocol.py": "fdbdc1964a5f84531c80f73d487292242f5c0faf7952e5b987b2281525618dc2",
+        "detail_protocol.py": "c2d0a016be4c5e8e04a302b52d8c28ff23b3fb34ba09b50df1045942ffc07a7c",
+        "model/__init__.py": "a7daf02a970006eee2e01902c4bbce6a7d2af3c3a333bf86e2a6195281044224",
+        "model/MBC.py": "928f5e5bf881204ed9c528b76a0cf3a8cacf29bbad707e353c2ff2656c8bdd94",
+        "model/context_net.py": "b1fc7b138818d160c79e150455470af30514022f0dd9f574bc01e8fc694c9b28"
+      },
+      "environment": {
+        "python": "3.10.22",
+        "torch": "2.6.0+cu124",
+        "numpy": "2.2.6",
+        "albumentations": "2.0.8",
+        "opencv": "4.13.0",
+        "pillow": "12.1.1",
+        "sklearn": "1.7.2",
+        "device": "cuda",
+        "gpu": "NVIDIA A100-SXM4-80GB MIG 3g.40gb",
+        "amp_dtype": "torch.bfloat16"
+      }
+    },
+    "training_completion_sha256": "31c8d8ebbd0febb2956ff8f594f7f2cd82d03dd10ac46e988dda9ee04deb089e",
+    "checkpoint_sha256": "ec62802327894c0cf77d7fd5aa9172130087a8acb248d0da2e8e1155245327af",
+    "conditions": [
+      [
+        "reference",
+        0
+      ],
+      [
+        "low",
+        0
+      ],
+      [
+        "low",
+        1
+      ],
+      [
+        "low",
+        2
+      ],
+      [
+        "mild",
+        0
+      ],
+      [
+        "mild",
+        1
+      ],
+      [
+        "mild",
+        2
+      ],
+      [
+        "moderate",
+        0
+      ],
+      [
+        "moderate",
+        1
+      ],
+      [
+        "moderate",
+        2
+      ],
+      [
+        "severe",
+        0
+      ],
+      [
+        "severe",
+        1
+      ],
+      [
+        "severe",
+        2
+      ],
+      [
+        "blur",
+        0
+      ],
+      [
+        "blur",
+        1
+      ],
+      [
+        "blur",
+        2
+      ],
+      [
+        "noise",
+        0
+      ],
+      [
+        "noise",
+        1
+      ],
+      [
+        "noise",
+        2
+      ],
+      [
+        "jpeg",
+        0
+      ],
+      [
+        "jpeg",
+        1
+      ],
+      [
+        "jpeg",
+        2
+      ],
+      [
+        "low_light",
+        0
+      ],
+      [
+        "low_light",
+        1
+      ],
+      [
+        "low_light",
+        2
+      ],
+      [
+        "colour",
+        0
+      ],
+      [
+        "colour",
+        1
+      ],
+      [
+        "colour",
+        2
+      ]
+    ],
+    "threshold": 0.5,
+    "precision": "fp32"
+  },
+  "device": "x86_64",
+  "platform": "Linux-4.18.0-553.64.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "torch": "2.6.0+cu124",
+  "threads": 1,
+  "batch_size": 1,
+  "precision": "fp32",
+  "timed_repetitions": 100,
+  "warmup_repetitions": 10,
+  "parameters": 377383,
+  "state_tensor_bytes": 1531276,
+  "inference_file_bytes": 1875860,
+  "inference_file_sha256": "55c164d39863d9329dfb9603c736b50b4c628093b86291b54edc7af9bf6f8f46",
+  "peak_process_rss_bytes": 846221312,
+  "peak_memory_scope": "Whole process including imports/source audit, not model-only.",
+  "forward_ms": {
+    "median": 467.6008480018936,
+    "p95": 493.2364401698578
+  },
+  "decode_preprocess_forward_ms": {
+    "median": 502.7846845332533,
+    "p95": 522.9941050172783
+  },
+  "note": "Warm filesystem cache possible. Representative checkpoint, not a test-selected winner. Run on intended hardware; synthetic robustness is not real-device validation."
+}

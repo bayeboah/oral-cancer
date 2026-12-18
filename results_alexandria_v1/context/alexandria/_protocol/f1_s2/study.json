@@ -1,0 +1,151 @@
+{
+  "version": "single_recipe_context_study_v1",
+  "architecture": "MultiStreamWaveletNetContextV1",
+  "context": {
+    "position": "after stream fusion, before attention pooling",
+    "downsample_stride": 2,
+    "kernel_size": 3,
+    "dilation": 8,
+    "dropout": 0.1,
+    "residual_scale_init": 0.1,
+    "residual_scale_trainable": true,
+    "upsample": "bilinear to input feature size, align_corners=False"
+  },
+  "training": "all parameters, random initialization",
+  "recipe": "paired_consistency_adamw",
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "threshold": 0.5,
+  "conditions": [
+    [
+      "reference",
+      0
+    ],
+    [
+      "low",
+      0
+    ],
+    [
+      "low",
+      1
+    ],
+    [
+      "low",
+      2
+    ],
+    [
+      "mild",
+      0
+    ],
+    [
+      "mild",
+      1
+    ],
+    [
+      "mild",
+      2
+    ],
+    [
+      "moderate",
+      0
+    ],
+    [
+      "moderate",
+      1
+    ],
+    [
+      "moderate",
+      2
+    ],
+    [
+      "severe",
+      0
+    ],
+    [
+      "severe",
+      1
+    ],
+    [
+      "severe",
+      2
+    ],
+    [
+      "blur",
+      0
+    ],
+    [
+      "blur",
+      1
+    ],
+    [
+      "blur",
+      2
+    ],
+    [
+      "noise",
+      0
+    ],
+    [
+      "noise",
+      1
+    ],
+    [
+      "noise",
+      2
+    ],
+    [
+      "jpeg",
+      0
+    ],
+    [
+      "jpeg",
+      1
+    ],
+    [
+      "jpeg",
+      2
+    ],
+    [
+      "low_light",
+      0
+    ],
+    [
+      "low_light",
+      1
+    ],
+    [
+      "low_light",
+      2
+    ],
+    [
+      "colour",
+      0
+    ],
+    [
+      "colour",
+      1
+    ],
+    [
+      "colour",
+      2
+    ]
+  ],
+  "selection": "mean_reference_low_validation_auc",
+  "implementation": {
+    "context_study.py": "53656167c3a50589335f09a9822dde79415226d61f77f5096cd38403dd067789",
+    "context_assessment.py": "95c0d84a1923ef9b6e44b9d88b39f1e836e8888e6300709f08bc65015c344e81",
+    "context_statistics.py": "9207e258bc0ddd1f5674945c264114dc77213ccf6b3033283a6c24062841f958",
+    "cv_evaluate.py": "e8f8f513e07b8ba86d8c80d388d073ab9cd317bbae5103954f1a5338c0a197d8",
+    "cv_report.py": "8eac92e136251f2db1b25103c8c8b04640dd6b5311744ee32b2081d69cebfe34",
+    "quality_statistics.py": "a2439e1f3975d15b56ae10a4d8f57c18a543449d497f0466f22ff6dcfc7582ca",
+    "model/context_net.py": "b1fc7b138818d160c79e150455470af30514022f0dd9f574bc01e8fc694c9b28"
+  }
+}
