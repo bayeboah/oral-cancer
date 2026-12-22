@@ -14,7 +14,7 @@ from cv_evaluate import conditions
 from data_integrity import atomic_json, digest, file_hash
 from data_loader import load_or_create_splits
 
-VERSION = 'single_recipe_context_study_v1'
+VERSION = 'single_recipe_context_study_v2'
 ROOT = Path(__file__).resolve().parent
 FILES = ('context_study.py', 'context_assessment.py', 'context_statistics.py',
          'cv_evaluate.py', 'cv_report.py', 'quality_statistics.py',
@@ -183,7 +183,7 @@ def parse_args(argv=None):
     parser.add_argument('--seed', type=int, choices=SEEDS)
     parser.add_argument('--workers', type=int, default=0)
     parser.add_argument('--manifests', default='cv_manifests_v1')
-    parser.add_argument('--runs', default='context_study_runs_v1')
+    parser.add_argument('--runs', default='results_quality_v2/context')
     parser.add_argument('--data-root')
     parser.add_argument('--allow-cpu', action='store_true')
     parser.add_argument('--bootstraps', type=int, default=5000)

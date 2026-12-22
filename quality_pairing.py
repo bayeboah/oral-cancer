@@ -11,7 +11,7 @@ import torch.nn.functional as F
 from torch.utils.data import Dataset, DataLoader, WeightedRandomSampler
 
 from cv_data import sampling_weights
-from data_loader import _spatial_ops, build_quality_transform
+from data_loader import _spatial_ops, build_quality_transform, seed_operations
 
 
 def epoch_seed(seed, epoch):
@@ -21,7 +21,9 @@ def epoch_seed(seed, epoch):
 
 class AlignedQualityPairs(Dataset):
     """One source decode, shared geometry, then independent quality processing."""
-    def __init__(self, config, paths, labels, seed):
+    def __init__(self, config, paths, labels, seed, reference_only=False):
+        self.dataset = getattr(config, 'cv_dataset', None)
+        self.epoch_key = seed
         self.root = Path(config.train_data_path)
         self.rel_paths, self.targets = list(paths), list(labels)
         self.geometry = A.Compose(_spatial_ops(config) + [
@@ -29,38 +31,41 @@ class AlignedQualityPairs(Dataset):
         # training=False suppresses a second geometry draw. Corruptions remain stochastic.
         # Resizing an already-256px image here is a no-op; normalization happens once.
         self.high = build_quality_transform(config, 'high', training=False)
-        self.low = build_quality_transform(config, 'low', training=False)
-        self.set_seed(seed)
-
-    def set_seed(self, seed):
-        for offset, transform in enumerate((self.geometry, self.high, self.low)):
-            transform.set_random_seed((seed + offset) % (2 ** 32))
+        self.low = None if reference_only else build_quality_transform(config, 'low', training=False)
 
     def __len__(self):
         return len(self.rel_paths)
 
     def __getitem__(self, index):
+        # Draw number is assigned before dispatch to workers. Replacement draws
+        # of one source receive fresh transforms regardless of worker scheduling.
+        draw, index = index if isinstance(index, tuple) else (index, index)
+        key = ('train', self.dataset, self.epoch_key, str(self.rel_paths[index]), draw)
+        seed_operations(self.geometry, *key, 'geometry')
         with Image.open(self.root / self.rel_paths[index]) as source:
             pixels = np.array(source.convert('RGB'))
         pixels = self.geometry(image=pixels)['image']
         high = self.high(image=pixels)['image']
+        if self.low is None:
+            return high.unsqueeze(0), self.targets[index]
+        seed_operations(self.low, *key, 'low')
         low = self.low(image=pixels)['image']
         return torch.stack((high, low)), self.targets[index]
 
 
-def seed_pair_worker(worker_id):
-    torch.utils.data.get_worker_info().dataset.set_seed(torch.initial_seed() % (2 ** 32))
+class DrawSampler(WeightedRandomSampler):
+    def __iter__(self):
+        return enumerate(super().__iter__())
 
 
-def pair_loader(config, paths, labels, seed, pairs_per_batch=8):
-    dataset = AlignedQualityPairs(config, paths, labels, seed)
+def pair_loader(config, paths, labels, seed, pairs_per_batch=8, *, reference_only=False):
+    dataset = AlignedQualityPairs(config, paths, labels, seed, reference_only)
     weights = sampling_weights(paths, labels, config.source_group_ids)
-    sampler = WeightedRandomSampler(torch.tensor(weights, dtype=torch.double), len(paths),
+    sampler = DrawSampler(torch.tensor(weights, dtype=torch.double), len(paths),
                                     replacement=True, generator=torch.Generator().manual_seed(seed))
     # A fresh deterministic stream per epoch supports epoch-boundary resume, including workers.
     return DataLoader(dataset, batch_size=pairs_per_batch, sampler=sampler,
                       num_workers=config.num_workers, pin_memory=torch.cuda.is_available(),
-                      worker_init_fn=seed_pair_worker,
                       generator=torch.Generator().manual_seed(seed), drop_last=False)
 
 

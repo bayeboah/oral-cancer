@@ -49,7 +49,7 @@ from quality_statistics import summarize
 from train import run_validation, set_seed
 
 ROOT = Path(__file__).resolve().parent
-VERSION = 'q1_extension_study_v1'
+VERSION = 'q1_extension_study_v2'
 
 
 class MultiStreamNoWaveletContext(MultiStreamWaveletNet):
@@ -81,6 +81,11 @@ class MultiStreamNoWaveletContext(MultiStreamWaveletNet):
 
 
 EXPERIMENTS = {
+    'reference_only': {
+        'architecture': CONTEXT_ARCH,
+        'consistency_coefficient': 0.0,
+        'description': 'Reference-only training, same validation selection and held-out conditions',
+    },
     'mobilenetv3_small': {
         'architecture': 'MobileNetV3Small_RandomInit',
         'consistency_coefficient': 0.1,
@@ -128,7 +133,7 @@ def build_model(experiment):
         return torchvision.models.efficientnet_b0(weights=None, num_classes=2)
     if experiment == 'resnet18':
         return torchvision.models.resnet18(weights=None, num_classes=2)
-    if experiment == 'ablation_no_consistency':
+    if experiment in ('reference_only', 'ablation_no_consistency'):
         return MultiStreamWaveletNetContext(in_channels=3, embed_dim=128, num_classes=2, dropout=0.2)
     if experiment == 'ablation_no_context':
         return MultiStreamWaveletNet(in_channels=3, embed_dim=128, num_classes=2, dropout=0.2)
@@ -196,14 +201,17 @@ def settings_for(config, experiment):
         label_smoothing=0,
         image_size=256,
         interpolation='area',
-        quality_profile='scanner_simulation_v1',
+        quality_profile='independent_streams_v2',
         geometry='shared flips and right-angle rotation',
         validation_seed=config.quality_eval_seed,
         workers=config.num_workers,
         evaluation_scope='inner_validation_only',
         device_precision='bf16_if_supported_else_fp32',
     )
-    if experiment in ('ablation_no_consistency', 'ablation_no_wavelet'):
+    if experiment == 'reference_only':
+        out.update(images_per_pair=1, samples_per_epoch='N reference images',
+                   training_views='reference only', objective='cross_entropy')
+    if experiment in ('reference_only', 'ablation_no_consistency', 'ablation_no_wavelet'):
         out.update(context=dict(CONTEXT_SPEC), embed_dim=128, dropout=0.2)
     elif experiment == 'ablation_no_context':
         out.update(embed_dim=128, dropout=0.2)
@@ -211,7 +219,7 @@ def settings_for(config, experiment):
 
 
 def identity_for(config, experiment, device, amp_dtype):
-    files = ('q1_extension.py', 'quality_pairing.py', 'config.py', 'cv_protocol.py',
+    files = ('q1_extension.py', 'quality_pairing.py', 'config.py', 'cv_protocol.py', 'cv_evaluate.py',
              'cv_data.py', 'alexandria.py', 'data_loader.py', 'data_integrity.py', 'train.py', 'metrics.py',
              'model/__init__.py', 'model/MBC.py', 'model/context_net.py')
     return {
@@ -236,11 +244,29 @@ def identity_for(config, experiment, device, amp_dtype):
 
 def compatible_resume(saved, current):
     s, c = copy.deepcopy(saved), copy.deepcopy(current)
-    s['implementation'].pop('q1_extension.py', None)
-    c['implementation'].pop('q1_extension.py', None)
     s['environment'].pop('gpu', None)
     c['environment'].pop('gpu', None)
     return s == c
+
+
+def checked_fit(directory, config, experiment):
+    completed = check_completed(directory)
+    identity = completed['identity']
+    if (identity['settings'] != settings_for(config, experiment)
+            or any(file_hash(ROOT / name) != digest
+                   for name, digest in identity['implementation'].items())
+            or getattr(config, 'data_provenance', identity['data']) != identity['data']):
+        raise RuntimeError('Incompatible completed fit. Use a fresh results directory.')
+    return completed
+
+
+def training_objective(experiment, outputs, targets):
+    if experiment == 'reference_only':
+        if outputs.shape != (len(targets), 1, 2):
+            raise ValueError('Reference-only training requires one view per source')
+        ce = torch.nn.functional.cross_entropy(outputs[:, 0].float(), targets)
+        return ce, ce, ce.new_zeros(())
+    return pair_objective(outputs, targets, EXPERIMENTS[experiment]['consistency_coefficient'])
 
 
 def train_one(args):
@@ -251,11 +277,12 @@ def train_one(args):
     amp_dtype = torch.bfloat16 if device.type == 'cuda' and torch.cuda.is_bf16_supported() else None
     directory = run_dir(args)
     coefficient = EXPERIMENTS[args.experiment]['consistency_coefficient']
+    reference_only = args.experiment == 'reference_only'
 
     with run_lock(directory):
         if (directory / 'completed.json').exists():
             print(f'Reusing completed {args.experiment}: {directory}', flush=True)
-            return check_completed(directory)
+            return checked_fit(directory, config, args.experiment)
 
         run_path = directory / 'training_run.json'
         if run_path.exists():
@@ -305,7 +332,7 @@ def train_one(args):
         val_loaders = {q: get_internal_loader(config, 'val', quality=q)[0] for q in ('high', 'low')}
         criterion, weights = torch.nn.CrossEntropyLoss(), torch.ones(2, device=device)
         labels = [label_of[p] for p in splits['train']]
-        print(f'{args.experiment}: CE + {coefficient:g} * JSD; {PAIRS_PER_BATCH} pairs/batch; '
+        print(f'{args.experiment}: CE + {coefficient:g} * JSD; {PAIRS_PER_BATCH} sources/batch; '
               f'max {MAX_EPOCHS} epochs, patience {PATIENCE}; {device}, autocast={amp_dtype}.', flush=True)
 
         for epoch in range(state['epoch'] + 1, MAX_EPOCHS + 1):
@@ -313,22 +340,23 @@ def train_one(args):
                 break
             seed = epoch_seed(config.seed, epoch)
             set_seed(seed)
-            loader = pair_loader(config, splits['train'], labels, seed, PAIRS_PER_BATCH)
+            loader = pair_loader(config, splits['train'], labels, seed, PAIRS_PER_BATCH,
+                                 reference_only=reference_only)
             model.train()
             sums, count, all_y, all_p = np.zeros(3), 0, [], []
             for views, targets in loader:
                 views, targets = views.to(device), targets.to(device).long()
                 optimizer.zero_grad(set_to_none=True)
                 with torch.autocast('cuda', dtype=amp_dtype, enabled=amp_dtype is not None):
-                    outputs = model(views.flatten(0, 1)).reshape(len(targets), 2, 2)
-                    loss, ce, js = pair_objective(outputs, targets, coefficient)
+                    outputs = model(views.flatten(0, 1)).reshape(len(targets), views.size(1), 2)
+                    loss, ce, js = training_objective(args.experiment, outputs, targets)
                 if not torch.isfinite(loss):
                     raise RuntimeError('Nonfinite training loss; last committed epoch remains resumable.')
                 loss.backward()
                 optimizer.step()
                 sums += np.array([loss.item(), ce.item(), js.item()]) * len(targets)
                 count += len(targets)
-                all_y.extend(targets.repeat_interleave(2).cpu().tolist())
+                all_y.extend(targets.repeat_interleave(views.size(1)).cpu().tolist())
                 all_p.extend(outputs.detach().float().softmax(-1)[..., 1].flatten().cpu().tolist())
 
             tr = binary_metrics(all_y, all_p)
@@ -344,7 +372,8 @@ def train_one(args):
                 'epoch': epoch, 'lr': optimizer.param_groups[0]['lr'],
                 'train_loss': float(sums[0] / count), 'train_ce': float(sums[1] / count),
                 'train_js': float(sums[2] / count), 'consistency_coefficient': coefficient,
-                'train_pairs': count, 'optimizer_steps': math.ceil(count / PAIRS_PER_BATCH),
+                'train_sources': count, 'train_pairs': 0 if reference_only else count,
+                'optimizer_steps': math.ceil(count / PAIRS_PER_BATCH),
                 **{f'train_{k}': tr[k] for k in METRICS},
                 'val_loss': (val_losses['high'] + val_losses['low']) / 2,
                 **{f'val_{q}_loss': value for q, value in val_losses.items()},
@@ -402,7 +431,7 @@ def train_one(args):
 
 def load_selected(args, config, device):
     d = run_dir(args)
-    completed = check_completed(d)
+    completed = checked_fit(d, config, args.experiment)
     checkpoint = torch.load(config.checkpoint_path, map_location='cpu', weights_only=False)
     if checkpoint['provenance'] != completed['identity'] or checkpoint['epoch'] != completed['best_epoch']:
         raise RuntimeError('Checkpoint provenance/epoch mismatch.')
@@ -553,9 +582,11 @@ def report_experiment(args):
             run = copy.copy(args)
             run.fold, run.seed = fold, seed
             d = run_dir(run)
-            completed = check_completed(d)
+            completed = checked_fit(d, config_for(run), args.experiment)
             out = d / 'assessment'
             record = json.loads((out / 'evaluation.json').read_text(encoding='utf-8'))
+            if record['identity'] != eval_identity(run, completed):
+                raise ValueError(f'Evaluation does not match selected checkpoint: {out}')
             if not record.get('complete') or set(record['entries']) != expected:
                 raise ValueError(f'Incomplete evaluation: {out}')
             for condition, realization in conditions():
@@ -638,7 +669,7 @@ def parse_args(argv=None):
     p.add_argument('--seed', type=int, default=1, choices=list(SEEDS))
     p.add_argument('--task', type=int, default=None,
                    help='Slurm array task ID 1..18 (1-9: alexandria, 10-18: orchid). Overrides dataset/fold/seed.')
-    p.add_argument('--runs', default=str(ROOT / 'q1_extension_runs_v1'))
+    p.add_argument('--runs', default=str(ROOT / 'results_quality_v2/extension'))
     p.add_argument('--manifests', default=str(ROOT / 'cv_manifests_v1'))
     p.add_argument('--data-root', default='')
     p.add_argument('--workers', type=int, default=4)

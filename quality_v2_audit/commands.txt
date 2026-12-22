@@ -1,0 +1,360 @@
+-u context_study.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 1
+-u context_study.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 1
+-u context_study.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 2
+-u context_study.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 2
+-u context_study.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 3
+-u context_study.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 3
+-u context_study.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 1
+-u context_study.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 1
+-u context_study.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 2
+-u context_study.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 2
+-u context_study.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 3
+-u context_study.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 3
+-u context_study.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 1
+-u context_study.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 1
+-u context_study.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 2
+-u context_study.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 2
+-u context_study.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 3
+-u context_study.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 3
+-u context_study.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 1
+-u context_study.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 1
+-u context_study.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 2
+-u context_study.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 2
+-u context_study.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 3
+-u context_study.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 1 --seed 3
+-u context_study.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 1
+-u context_study.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 1
+-u context_study.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 2
+-u context_study.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 2
+-u context_study.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 3
+-u context_study.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 2 --seed 3
+-u context_study.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 1
+-u context_study.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 1
+-u context_study.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 2
+-u context_study.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 2
+-u context_study.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 3
+-u context_study.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --fold 3 --seed 3
+-u context_study.py report --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --allow-cpu --bootstraps 5000
+-u context_study.py benchmark --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u context_study.py report --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --allow-cpu --bootstraps 5000
+-u context_study.py benchmark --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --runs results_quality_v2/context --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py report --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py report --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment reference_only --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py report --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py report --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment shufflenetv2_x0_5 --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py report --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py report --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment mobilenetv3_small --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py report --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py report --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment efficientnet_b0 --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py report --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py report --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment resnet18 --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py report --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py report --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_consistency --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py report --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py report --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_context --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 1 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 2 --seed 3
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 1
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 2
+-u q1_extension.py train --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py evaluate --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --fold 3 --seed 3
+-u q1_extension.py report --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset alexandria --data-root data/alexandria --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100
+-u q1_extension.py report --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --allow-cpu --bootstraps 5000
+-u q1_extension.py benchmark --dataset orchid --data-root data/processed_train --manifests cv_manifests_v1 --workers 4 --experiment ablation_no_wavelet --runs results_quality_v2/extension --allow-cpu --fold 1 --seed 1 --benchmark-repeats 100

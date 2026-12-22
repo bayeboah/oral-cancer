@@ -127,7 +127,7 @@ def summarize(folds, n_boot=5000, seed=2026):
                                        'uncertainty or overlapping CV training-set dependence. Proxy grouping '
                                        'and small group counts limit inference. Prior experiments informed this protocol.',
                          'no_ensemble': 'Metrics are averaged, not probabilities across models.',
-                         'no_causal_claim': 'No control arm: no attribution of improvements to consistency or augmentation.'}}
+                         'no_causal_claim': 'This single-arm report cannot isolate the effect of consistency or augmentation.'}}
 
 
 def report(args):

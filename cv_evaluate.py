@@ -12,7 +12,7 @@ import torch
 from cv_protocol import CONDITIONS, REALIZATIONS, VERSION
 from data_integrity import atomic_json, atomic_output, file_hash, verify_checkpoint_provenance
 from data_loader import (PathImageDataset, _loader, _spatial_ops, _tail,
-                         build_quality_transform, load_or_create_splits)
+                         build_quality_transform, load_or_create_splits, quality_streams)
 from metrics import binary_metrics
 from model import MultiStreamWaveletNet
 
@@ -59,7 +59,7 @@ def transform(config, condition):
             'colour': [A.HueSaturationValue(hue_shift_limit=15, sat_shift_limit=25,
                                             val_shift_limit=15, p=1)],
         }[condition]
-    return A.Compose(_spatial_ops(config) + ops + _tail())
+    return quality_streams(A.Compose(_spatial_ops(config) + ops + _tail()), config, condition)
 
 
 @torch.no_grad()

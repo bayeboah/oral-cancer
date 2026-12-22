@@ -61,7 +61,7 @@ def settings(config, variant):
                 optimizer='adamw', learning_rate=3e-4, weight_decay=1e-4,
                 cosine_horizon=MAX_EPOCHS, min_lr=3e-6, class_weighting='none', label_smoothing=0,
                 image_size=256, interpolation='area', embed_dim=128, dropout=.2,
-                quality_profile='scanner_simulation_v1', geometry='shared flips and right-angle rotation',
+                quality_profile='independent_streams_v2', geometry='shared flips and right-angle rotation',
                 validation_seed=config.quality_eval_seed, workers=config.num_workers,
                 evaluation_scope='inner_validation_only', device_precision='bf16_if_supported_else_fp32')
 

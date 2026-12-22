@@ -421,7 +421,26 @@ def build_quality_transform(config, quality, training=False):
             A.RandomBrightnessContrast(brightness_limit=0.12, contrast_limit=0.12, p=0.5),
             A.HueSaturationValue(hue_shift_limit=5, sat_shift_limit=8, val_shift_limit=5, p=0.5),
         ]
-    return A.Compose(ops + _tail(), seed=config.seed if training else config.quality_eval_seed)
+    pipeline = A.Compose(ops + _tail(), seed=config.seed if training else config.quality_eval_seed)
+    return quality_streams(pipeline, config, quality)
+
+
+def quality_streams(pipeline, config, condition):
+    """Annotate CV transforms for reproducible, per-image evaluation."""
+    if getattr(config, 'cv_dataset', None) in ('alexandria', 'orchid'):
+        pipeline.quality_namespace = (config.cv_dataset, condition)
+    return pipeline
+
+
+def seed_operations(pipeline, *key):
+    """Compose.set_random_seed broadcasts one seed. Split it by operation instead."""
+    prefix = json.dumps(['quality-v2', *key], separators=(',', ':')).encode()
+    seen = Counter()
+    for op in pipeline.transforms:
+        name = type(op).__name__
+        suffix = f':{name}:{seen[name]}'.encode()
+        seen[name] += 1
+        op.set_random_seed(int.from_bytes(hashlib.sha256(prefix + suffix).digest()[:8], 'little'))
 
 
 class PairedQualityDataset(Dataset):
@@ -470,9 +489,14 @@ class PathImageDataset(Dataset):
             image = np.array(im.convert('RGB'))
         if self.fixed_seed is not None:
             # Stable across workers, epochs, models and subsets; independent of training seed.
-            key = f'{self.fixed_seed}:{self.rel_paths[index]}'.encode('utf-8')
-            seed = int.from_bytes(hashlib.sha256(key).digest()[:4], 'little')
-            self.transform.set_random_seed(seed)
+            namespace = getattr(self.transform, 'quality_namespace', None)
+            if namespace:
+                seed_operations(self.transform, 'eval', *namespace, self.fixed_seed,
+                                str(self.rel_paths[index]))
+            else:
+                key = f'{self.fixed_seed}:{self.rel_paths[index]}'.encode('utf-8')
+                seed = int.from_bytes(hashlib.sha256(key).digest()[:4], 'little')
+                self.transform.set_random_seed(seed)
         transformed = self.transform(image=image, mask=tissue_mask(image))
         return transformed['image'], self.labels[index]
 
