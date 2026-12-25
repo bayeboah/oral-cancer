@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "settings": {
+      "version": "context_consistency_training_v1",
+      "architecture": "MultiStreamWaveletNetContextV1",
+      "context": {
+        "position": "after stream fusion, before attention pooling",
+        "downsample_stride": 2,
+        "kernel_size": 3,
+        "dilation": 8,
+        "dropout": 0.1,
+        "residual_scale_init": 0.1,
+        "residual_scale_trainable": true,
+        "upsample": "bilinear to input feature size, align_corners=False"
+      },
+      "initialization": "random",
+      "trainable_scope": "all parameters",
+      "dataset": "orchid",
+      "fold": 2,
+      "seed": 3,
+      "variant": "consistency",
+      "consistency_coefficient": 0.1,
+      "max_epochs": 150,
+      "patience": 20,
+      "min_delta": 0.0,
+      "selection": "mean_reference_low_validation_auc",
+      "early_stopping": true,
+      "pairs_per_batch": 8,
+      "images_per_pair": 2,
+      "samples_per_epoch": "N source pairs = 2N image views",
+      "sampling": "equal class then group within class then source, with replacement",
+      "optimizer": "adamw",
+      "learning_rate": 0.0003,
+      "weight_decay": 0.0001,
+      "cosine_horizon": 150,
+      "min_lr": 3e-06,
+      "class_weighting": "none",
+      "label_smoothing": 0,
+      "image_size": 256,
+      "interpolation": "area",
+      "embed_dim": 128,
+      "dropout": 0.2,
+      "quality_profile": "independent_streams_v2",
+      "geometry": "shared flips and right-angle rotation",
+      "validation_seed": 2026,
+      "workers": 4,
+      "evaluation_scope": "inner_validation_only",
+      "device_precision": "bf16_if_supported_else_fp32"
+    },
+    "data": {
+      "manifest_sha256": "87277c54f32ebe119e71e5110a513e9450c397355230f0c31ab76529e279e0be",
+      "dataset_sha256": "044678aaa37984017edb0e36a68d4e3a5ce8001b02e65b0a50334a8e5ee00176",
+      "class_names": [
+        "Normal",
+        "OSCC"
+      ],
+      "cv_version": "two_dataset_cv_v1",
+      "dataset": "orchid",
+      "fold": 2
+    },
+    "implementation": {
+      "context_training.py": "d6a23a77f77ebfc73e8beb0770109d5b898e63e870f54efb3993a2012273ec20",
+      "quality_pairing.py": "c727b2b868f38052a1d693d74103acc9dde65910907f52791fab3b47d501bb81",
+      "config.py": "b4ff324ae4448c8d612c7172e8a8605dc91048b86a2e121f74b52a4eb1dc7d6e",
+      "cv_protocol.py": "bc8acf1ebee80cf5245aa8813fa83f4a14b4a445fc7a140775e6146a2e797a36",
+      "cv_data.py": "cd703e9da544487a7f845665ac9d76c78bc1e8daca817d4b60aa412104acb155",
+      "alexandria.py": "99723a61272ceecee5c34d9e1becbfaa1d9f709ffff0ff196f4a444ffbe5fcf5",
+      "data_loader.py": "3f3a748656d4fc8588d5785315cfa7e628fda0f0211116b4cf1cc0edd114c853",
+      "data_integrity.py": "9709afe792d33af78745b44f2f2dc2de0ae1d750699e77f2fdbda990719de5be",
+      "train.py": "ea75a1c9295ca23c5f142cf497ba40f540c40a166a00fa935d28268c82c35636",
+      "metrics.py": "90d35c9f10a43d05493c6e67dd77cdf78c4da36983e068696e9be50f9cb6e9ce",
+      "spatial_protocol.py": "fdbdc1964a5f84531c80f73d487292242f5c0faf7952e5b987b2281525618dc2",
+      "detail_protocol.py": "c2d0a016be4c5e8e04a302b52d8c28ff23b3fb34ba09b50df1045942ffc07a7c",
+      "model/__init__.py": "a7daf02a970006eee2e01902c4bbce6a7d2af3c3a333bf86e2a6195281044224",
+      "model/MBC.py": "928f5e5bf881204ed9c528b76a0cf3a8cacf29bbad707e353c2ff2656c8bdd94",
+      "model/context_net.py": "b1fc7b138818d160c79e150455470af30514022f0dd9f574bc01e8fc694c9b28"
+    },
+    "environment": {
+      "python": "3.10.22",
+      "torch": "2.6.0+cu124",
+      "numpy": "2.2.6",
+      "albumentations": "2.0.8",
+      "opencv": "4.13.0",
+      "pillow": "12.1.1",
+      "sklearn": "1.7.2",
+      "device": "cuda",
+      "gpu": "NVIDIA A100-SXM4-80GB MIG 3g.40gb",
+      "amp_dtype": "torch.bfloat16"
+    }
+  },
+  "best_epoch": 24,
+  "epochs_completed": 44,
+  "optimizer_steps": 22044,
+  "stop_reason": "patience",
+  "artifacts": {
+    "best_model.pth": "5d2d43ae704500a4deeb0649d585cbf0b70f4875986454f4b361c38acde91ca5",
+    "best_validation.json": "fa7c340a2ac3eca8da35b38df5c7a3fea3327e1c28afb9cd22975b7d274e0c7e",
+    "training_history.csv": "4d40ac3bce859a596eced201cc44cc446a02328cea9e53ed2aa6b058ba5e7d4d",
+    "validation_high.csv": "5465d3d5f42c85cd939af47b166fda52cdcb660aad2cba4c7cd85925ba51913f",
+    "validation_low.csv": "cfed6f977139eba7b5ba3e265768499c2e154e54535f1b5f23e0eec3f71845d1",
+    "training_run.json": "07dab07b9cc745e930dba9bb8d19895e5f3e4289d23b2110a3cad1964bca046d"
+  }
+}

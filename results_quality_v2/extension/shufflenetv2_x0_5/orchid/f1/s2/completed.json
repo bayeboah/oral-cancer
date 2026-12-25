@@ -1,0 +1,91 @@
+{
+  "identity": {
+    "settings": {
+      "version": "q1_extension_study_v2",
+      "experiment": "shufflenetv2_x0_5",
+      "architecture": "ShuffleNetV2_x0_5_RandomInit",
+      "initialization": "random",
+      "trainable_scope": "all parameters",
+      "dataset": "orchid",
+      "fold": 1,
+      "seed": 2,
+      "consistency_coefficient": 0.1,
+      "max_epochs": 150,
+      "patience": 20,
+      "min_delta": 0.0,
+      "selection": "mean_reference_low_validation_auc",
+      "early_stopping": true,
+      "pairs_per_batch": 8,
+      "images_per_pair": 2,
+      "samples_per_epoch": "N source pairs = 2N image views",
+      "sampling": "equal class then group within class then source, with replacement",
+      "optimizer": "adamw",
+      "learning_rate": 0.0003,
+      "weight_decay": 0.0001,
+      "cosine_horizon": 150,
+      "min_lr": 3e-06,
+      "class_weighting": "none",
+      "label_smoothing": 0,
+      "image_size": 256,
+      "interpolation": "area",
+      "quality_profile": "independent_streams_v2",
+      "geometry": "shared flips and right-angle rotation",
+      "validation_seed": 2026,
+      "workers": 4,
+      "evaluation_scope": "inner_validation_only",
+      "device_precision": "bf16_if_supported_else_fp32"
+    },
+    "data": {
+      "manifest_sha256": "81f8ad2dad8357c0d4e36a365a1f3cf5507cd396321e8d15d962fb7b160534b7",
+      "dataset_sha256": "044678aaa37984017edb0e36a68d4e3a5ce8001b02e65b0a50334a8e5ee00176",
+      "class_names": [
+        "Normal",
+        "OSCC"
+      ],
+      "cv_version": "two_dataset_cv_v1",
+      "dataset": "orchid",
+      "fold": 1
+    },
+    "implementation": {
+      "q1_extension.py": "38a17bb8fabf0674aec64484cd7988edb0239f2111b40406bb855a7a6ac78268",
+      "quality_pairing.py": "c727b2b868f38052a1d693d74103acc9dde65910907f52791fab3b47d501bb81",
+      "config.py": "b4ff324ae4448c8d612c7172e8a8605dc91048b86a2e121f74b52a4eb1dc7d6e",
+      "cv_protocol.py": "bc8acf1ebee80cf5245aa8813fa83f4a14b4a445fc7a140775e6146a2e797a36",
+      "cv_evaluate.py": "97eda7b390c9e14cb9d3e461258ba2eba65f6f8a59c9132c6ca0f3bc4580c7c8",
+      "cv_data.py": "cd703e9da544487a7f845665ac9d76c78bc1e8daca817d4b60aa412104acb155",
+      "alexandria.py": "99723a61272ceecee5c34d9e1becbfaa1d9f709ffff0ff196f4a444ffbe5fcf5",
+      "data_loader.py": "3f3a748656d4fc8588d5785315cfa7e628fda0f0211116b4cf1cc0edd114c853",
+      "data_integrity.py": "9709afe792d33af78745b44f2f2dc2de0ae1d750699e77f2fdbda990719de5be",
+      "train.py": "ea75a1c9295ca23c5f142cf497ba40f540c40a166a00fa935d28268c82c35636",
+      "metrics.py": "90d35c9f10a43d05493c6e67dd77cdf78c4da36983e068696e9be50f9cb6e9ce",
+      "model/__init__.py": "a7daf02a970006eee2e01902c4bbce6a7d2af3c3a333bf86e2a6195281044224",
+      "model/MBC.py": "928f5e5bf881204ed9c528b76a0cf3a8cacf29bbad707e353c2ff2656c8bdd94",
+      "model/context_net.py": "b1fc7b138818d160c79e150455470af30514022f0dd9f574bc01e8fc694c9b28"
+    },
+    "environment": {
+      "python": "3.10.22",
+      "torch": "2.6.0+cu124",
+      "torchvision": "0.21.0+cu124",
+      "numpy": "2.2.6",
+      "albumentations": "2.0.8",
+      "opencv": "4.13.0",
+      "pillow": "12.1.1",
+      "sklearn": "1.7.2",
+      "device": "cuda",
+      "gpu": "NVIDIA A100-SXM4-80GB MIG 3g.40gb",
+      "amp_dtype": "torch.bfloat16"
+    }
+  },
+  "best_epoch": 63,
+  "epochs_completed": 83,
+  "optimizer_steps": 42994,
+  "stop_reason": "patience",
+  "artifacts": {
+    "best_model.pth": "4c8150f0a16cfc6bd49e5b7be07763451205deed69fb1ad33a2dac9490e5a014",
+    "best_validation.json": "8ad3a97671798a9e8cde02f0476d0161879d81b8e3f8341b994719a6fcbdc091",
+    "training_history.csv": "1c10c9a96b9661f9febad953efbc0d5ca1f61db82a28500cd76654d1d5161ac1",
+    "validation_high.csv": "aef0f7c8f157cfaf4c6373b8bdfff222fac6487410bed69630d2c6f44711ad91",
+    "validation_low.csv": "6431aaaed8e4025bcd11b7cf72150512621091f5a9af96b072ae188f22cd59d1",
+    "training_run.json": "27734ec822c34c02c939bf417ac3e74ab0c12e8096fe175b4ad35d9e4f003909"
+  }
+}
