@@ -1,0 +1,548 @@
+{
+  "context/alexandria/f1/s1/best_model.pth": {
+    "checkpoint": "c99b0a7e123fa63a8aca1e7611feee9b381fc246aef08337e00a8da1f2b52d01",
+    "predictions": {
+      "low_light_r0": "d5e6cde074f0468d3e58cb44422296e7d270d1ebd9c258f19e3a5cd4f193fd11",
+      "low_light_r1": "9a0273ea3874e5cce9d3990e988d5e67236e1afd8867d1d70731504589199d83",
+      "low_light_r2": "51c0bbcd7ec24d9212eb5916f61a64ef69ad588b9db16cfc198816016a979fa0",
+      "low_r0": "be567a85ac6079cb358f2b7392577eb7027ee97a243e1419bff6a337cb313216",
+      "reference_r0": "b2a48f4d46d2fd9f2adbe11796a2d2615f6b0fb10197356778a166b178e4b6d2"
+    }
+  },
+  "context/alexandria/f1/s2/best_model.pth": {
+    "checkpoint": "051f7ea9b47eeacbf70fb99ad44b5ccdf37af9f7e2f0021be475b9a902022abd",
+    "predictions": {
+      "low_light_r0": "9be368ba61500787b1049327e002f784718c17958992321c7ca06604b726ec47",
+      "low_light_r1": "aba9f8f5b88b34d48151980bef4bbde906d0e95b6dc864e90c4d7b32e7e50eff",
+      "low_light_r2": "7dd2a70c26c5efbdc7a3a9fbff3eae63443ce54cb49f243cf280f9240bf0a494",
+      "low_r0": "78e655d8835d0bc90417b13cf96a186f3519ff8ae4b50f937ec4462a9c891110",
+      "reference_r0": "99691e2f11a949b030cee59edcd63ed37724f5db17edef6f4e963676e3c90425"
+    }
+  },
+  "context/alexandria/f1/s3/best_model.pth": {
+    "checkpoint": "0e88ffef5bd690b686bd12e7b3482d272cb764c85418648b3907c6c8d347f30e",
+    "predictions": {
+      "low_light_r0": "ea335d61c1eb716ea9b17e02d2242422ca40d04e9f139d3902a7be8e1ec75bb0",
+      "low_light_r1": "857f036c1334c1ef5ed3af2a2910fdbc87fe01a2e086be6b63e7f16273c8cab7",
+      "low_light_r2": "025e802ec2073d99075f7f0945273f8ab360bd986d377bc33848d5ada06a1a19",
+      "low_r0": "e0cb3d331a82ec8f324f9656cc8fdf15ec9b72cc6b5ae23e1896819666fdd307",
+      "reference_r0": "d09a679353e096d1f7b0705f10101f04097633632ab3f3f3407d76172fb0aacb"
+    }
+  },
+  "context/alexandria/f2/s1/best_model.pth": {
+    "checkpoint": "999a2feefe736f339dad571a93e50866db4d6a65f5d93b7dee08795269f64d1b",
+    "predictions": {
+      "low_light_r0": "b8835adbaf4df0544fa9ab8c2b65036d925b621599c1b158c22f5dbf90bcaed6",
+      "low_light_r1": "ac51d1a47615d1cc617c29d156044cac5b6658780fe7bc71bc496d31c5c6d76c",
+      "low_light_r2": "09364f117eb3993b5c4106b33a3d1d048db3a24806c050600b4602d663010c34",
+      "low_r0": "a71f8a2ea14f6d80a9a56f7b48e24efd87af31e4648b3be34f86045f1a9ddde5",
+      "reference_r0": "c04ac7ef48e3405d76197636912dcd2fa809da6b312d97eef4d402a4a8db8a18"
+    }
+  },
+  "context/alexandria/f2/s2/best_model.pth": {
+    "checkpoint": "a652504170ecb3ce102c042a59dfdf30106177a692059978e3c41236ab2e95c6",
+    "predictions": {
+      "low_light_r0": "c34592856c2617e2a3d6e1711fe700380483d7737dde21fb57a13d270f5ce958",
+      "low_light_r1": "10ebebc3551e9e7153391e306f9d7f10bfedd6168971b055fd64be3c125f7127",
+      "low_light_r2": "08b8d1e222a9f9ae9e5b08c9e7600005473ad797507d63b979454cc0ed12dfa5",
+      "low_r0": "e3205057b670f78d742012f4b65d69a69650c1e1cb4f37ab82062264b3b3d5b8",
+      "reference_r0": "7c6e121b4dfa13b4dd730717bc94810dcabec3a46de3d158a90f191b91c1df2c"
+    }
+  },
+  "context/alexandria/f2/s3/best_model.pth": {
+    "checkpoint": "49cc3b6370c8dbd6f19d26efcf1b6005bd1c5326bda24c3d26cf41ae5136fa6d",
+    "predictions": {
+      "low_light_r0": "c1618005f6506a31c095a240e019092f577e69b4180fbbc66577cb23f4e62fdf",
+      "low_light_r1": "5ed72500b585ade862b0de5661f8c9fc533959f0db95595fdce8fbfe16160255",
+      "low_light_r2": "4b6f465ef9ad448a9612cd9bf07b76018e2e7f19fa232201b60fdd0f34be3aa3",
+      "low_r0": "28ed173dc59a79627c4eaf9b2ce343ada97651b1a0ee093780053d81eddeb2c6",
+      "reference_r0": "5ccb6b254901980537082a2284c05b5baf8295e2d4c499b411ae4cda47026bd6"
+    }
+  },
+  "context/alexandria/f3/s1/best_model.pth": {
+    "checkpoint": "ea657a609da2e9b14d16db4a7ed8b23a97d77c6ec1945605641b6d0f1c9a7524",
+    "predictions": {
+      "low_light_r0": "4762088bc894cf63d9d545a49ff1e9ba861c595251e6825b745e2d1960c3a36c",
+      "low_light_r1": "c302bb4edd4bf9616c6bc49641a838f91f6fafa5fefffdd4911b1693879b9283",
+      "low_light_r2": "32cf43182efe20d14d02939f98d223017ddaffc1ca9a6750e0427ae6fd935b2b",
+      "low_r0": "b4a2b91e7ddffab06e43df47484a15e39b75941c10491c4ae4727901a085be52",
+      "reference_r0": "41d220a8101fa4444af7a7bbe7670a1de552baffeda8cf3b80e65a1d1a0ff9c3"
+    }
+  },
+  "context/alexandria/f3/s2/best_model.pth": {
+    "checkpoint": "7bc60302c5409a14f622244077b00a649919eb7a1daecbd2133144bd015bc059",
+    "predictions": {
+      "low_light_r0": "018ed026380a574dac8d3903450818dccaf76d6feeba99656923c98ff9006338",
+      "low_light_r1": "dab7faa2ab6a9957160e3fc6a40fcbecfd6404b7edf1e87e395242af35acc67b",
+      "low_light_r2": "8357a59775bbb2835a40987b0a20e362d043d2c4b9c9f2e537941f0d436950a9",
+      "low_r0": "0b3a4da9f9beb1ffd1ab12099a68876d075e0133af0186bae4831f7bbe7c6d42",
+      "reference_r0": "d318d7338c7e3f6475b451e605d360c71395351461ece4e168da8e1cd8098425"
+    }
+  },
+  "context/alexandria/f3/s3/best_model.pth": {
+    "checkpoint": "3ca1fd08c4938fc26c116927d43706a5da7be9123a402850e622c6e380316c7f",
+    "predictions": {
+      "low_light_r0": "d2657d69a45cf0d692bd3651220a4bda980b4fe1f627e3659bbffc060aedfec4",
+      "low_light_r1": "b51bdb39b00c37fcc9fe13f3806caa2e7490a542d81b53cf3e20f81d9690d1ae",
+      "low_light_r2": "7f9d85feaff9003cbdf8a03d7850fed37714c6296324c0cc5383a38125d1c64f",
+      "low_r0": "fda53699d254e6c7a7e6dcfdf3d9a7d10f7954d3942a5b165cf572881956bde3",
+      "reference_r0": "ee316270c2cc0b201db00dc9544fdc229c37fc282f64051f42ecc37c6a4d873c"
+    }
+  },
+  "context/orchid/f1/s1/best_model.pth": {
+    "checkpoint": "edd74bfd7549003013a7589fe315a8d774d5969933b227c9f59b725ad13ff9e7",
+    "predictions": {
+      "low_light_r0": "51a7e15f86845d66f20938b21780b0f554261cc3d867fb9fc3cf43370b0cfa66",
+      "low_light_r1": "966fda464a869296bf9c2fe9232c0185daa468394110f661d6026b1250aa5322",
+      "low_light_r2": "ab302517492f533aa5fb31266e2c883766e1f69b1ada8fd5b1f0f83ac386a070",
+      "low_r0": "25e5607dcfe2d12cc428081b4b9afadb42f3a3a68bf49b276b0aeabbd670e5b0",
+      "reference_r0": "de6472d116e99465462c320a5913472896b022a0865117f2d8a6523334edc4a4"
+    }
+  },
+  "context/orchid/f1/s2/best_model.pth": {
+    "checkpoint": "f66905ddbb66e3fcae337cf3f3dce535ac500b14f298869f255bc2c1605f1d3b",
+    "predictions": {
+      "low_light_r0": "c6c5ea2ea910bf78e7310eb13f849f1b8596f7b287021ac4c1ba5482b91bf167",
+      "low_light_r1": "2abf88776421672ea3d1353185d2303b21cb86e1d5547ada33e73bcc8d9493fd",
+      "low_light_r2": "6b2c5de58df597537ea446598720b10b8de97f2eaaf6f51e33211b9210a1bf4c",
+      "low_r0": "1c44bf88c653810b002ea8f99f3504f05862cbfe24f8e446dfc220b29558d03d",
+      "reference_r0": "32284fa0f173cc043421be0c9889aeaed55ed501913de5f0f78ee8fabfc91c48"
+    }
+  },
+  "context/orchid/f1/s3/best_model.pth": {
+    "checkpoint": "8dfe40f18d75f0ae4e5e806302a512160164f2ca241bb2c4e68589d66acdf858",
+    "predictions": {
+      "low_light_r0": "9432aa30874eb9cd5e7d08dc91a2ec89fab773aa19846a5dc1697a19358ebf16",
+      "low_light_r1": "2c9b426cb69d6d5242cd496ed7f41a00c7cd33abae2146ed9e0734868c8bba44",
+      "low_light_r2": "e87d5ef12e8d492cd049863cc1c12423bde7b3af03ab4e9f6414328f89497525",
+      "low_r0": "7b910b220edccb0248c2591491bd650ee6aaf34ce40738e2239f7fcad036af88",
+      "reference_r0": "6c65c5a3385454e583421c4aa50dcb45d639fb92b341d28338289f421552cb0e"
+    }
+  },
+  "context/orchid/f2/s1/best_model.pth": {
+    "checkpoint": "1ec88c251530a69dbded71185bc024102c2909eec3c3be0db845691eb3c02dfe",
+    "predictions": {
+      "low_light_r0": "fba1d7d309940d16aa5d9ef36162b00f57f0fcc80bbdde59ed0e59fcdfea68c4",
+      "low_light_r1": "7557da927d36f34c0379fe33d1412450025962bdafbdb18dbaf9244cc6f027a3",
+      "low_light_r2": "c3cf9acf90842da1de2a48f107c9b63df554fb524942aed9c422f7eb0165f138",
+      "low_r0": "b46f169e414c056fa409049327ec699013f7b192997146530c672c73d2e2f04c",
+      "reference_r0": "a918e7a05b64a9413e1bd7e136ea085de3b6e56ca0ac940bf011c1a732f07924"
+    }
+  },
+  "context/orchid/f2/s2/best_model.pth": {
+    "checkpoint": "90070007e0f879ba6f48c8cfbd427aa20657c7b4398ec0a9500881fa87e4d529",
+    "predictions": {
+      "low_light_r0": "0603b91c974227b678026e649fdc0099fd6c5067e1b998935db85ebf46369f51",
+      "low_light_r1": "7e7a670cb03fadcc7feb3fb1619922b41374cf1a68a1a17e80c5916e54b33a66",
+      "low_light_r2": "3deda815eca82a7fe2525797ffe63c6876872e0a4d81b150fdc703450203d624",
+      "low_r0": "180c5ad26de6fef7da31897023f245d68c9bf07ec941bc2e021a2d67e637a097",
+      "reference_r0": "d8cec88d5fbc505c7bf595d040df774515f534c910414ba18b6a5ed2a603e808"
+    }
+  },
+  "context/orchid/f2/s3/best_model.pth": {
+    "checkpoint": "5d2d43ae704500a4deeb0649d585cbf0b70f4875986454f4b361c38acde91ca5",
+    "predictions": {
+      "low_light_r0": "d39ae2c32ba66ec0a438f800a5067fffded79aeaf8926a49d15b59363df3e245",
+      "low_light_r1": "aa6afb18229376f58e74d24e863f516b52585e7f08016e4d06b2db8c58eed582",
+      "low_light_r2": "605691ed60b9f4bf8f04ecd4d460d9e0b7ff6343f63ad288d956ef3e2b52f5b4",
+      "low_r0": "afef5907f631b34af81a88dbdc5ba289030c42f8f1933d9f5c244c4e00962e3c",
+      "reference_r0": "6dd33757ce430854833cf2e5ef7f6b8de11c11492fb14f224b8ecad6d04f05e2"
+    }
+  },
+  "context/orchid/f3/s1/best_model.pth": {
+    "checkpoint": "b2beeebc4bf7594fa04779e08bcbca515e31b043e27bd518e7cffb03a32845ec",
+    "predictions": {
+      "low_light_r0": "23820ab26e7ecdff1615e4563a08a7cec47bf8935524e84d2d8708006e02e972",
+      "low_light_r1": "bab39956d06c64147c995635acab1eb1217e99c2bb86f970f879eff47a5f7225",
+      "low_light_r2": "3296eddffb99ee8ada0605582152b0b99c4e8400276c36274c7866bc09358140",
+      "low_r0": "75914251191e2077a2c1ecf8dd18d75bbe361bc5ce2dc468974c143003d37ed3",
+      "reference_r0": "85555e5a0aec97a0c3682d8213e3a98e17f39a6ade05ce0e8814ba00488dea3e"
+    }
+  },
+  "context/orchid/f3/s2/best_model.pth": {
+    "checkpoint": "6b1c9f055912fcf1fbeafafcc0b91fd82cfb839be9ca6e02ac422d4dfa126d2d",
+    "predictions": {
+      "low_light_r0": "1180614b955b552077e02d8c8dccf509371c3f480fda4da2f205a388a78dbb5d",
+      "low_light_r1": "2c76f7d9ffe7f091a2e7a54f88e0eeda0e00f8d42310ac8a3d8c6325ffc2858f",
+      "low_light_r2": "67e553b3da3b9739e8c6b942dc7675b16d68a2048fc5127f09652f8a5a9e9486",
+      "low_r0": "44f0030007c8d4cf6778dadb972df4b682bf87779d72919893888c68dbc56214",
+      "reference_r0": "5cc9cee7c2b3a2b8c35b1c998538a1b2ec86810980eadc67c28194676ee82ee5"
+    }
+  },
+  "context/orchid/f3/s3/best_model.pth": {
+    "checkpoint": "73c32b651431016fcec1634e22e870ad3e93610f42b2fb3d8e7a8248b22fb1fb",
+    "predictions": {
+      "low_light_r0": "fc88be566caf4a12dc760e13abbffb6f335c8b206f1f5bf98aead9dfea0f745d",
+      "low_light_r1": "a110521a0f55fb720ef1b3e0a71495ce7f2889e6b84611385544e253248ded5f",
+      "low_light_r2": "b53327be406abf8848f8f42e0cab774584728527fdcde1273282a48189265d34",
+      "low_r0": "6d4732c927b04d85e4d759e2ae74a419fc73fe34518e866cae449b2f90a69224",
+      "reference_r0": "4d8568158eadde8fdef6b0beefd9ad219b32eb9a830e18fe46cecce4178400c0"
+    }
+  },
+  "cv_manifests_v1/alexandria/fold1.json": "d9ec92844b7601fdb5ea21de02a48067ceb8a24387c73ea4727a4e5fb9431d16",
+  "cv_manifests_v1/alexandria/fold2.json": "6b3bd2ab90409cb54567518eef0c50ed895a0d30e1add91c3724efe6915232c0",
+  "cv_manifests_v1/alexandria/fold3.json": "bbb4bab5f4048f129876992f1d58352a3ca92b1df40df2aea95ac049e5251066",
+  "cv_manifests_v1/orchid/fold1.json": "a8f6065bec6aca2cd5bb8dc42124cf2ea1633328cfc7947660b49a977de906b2",
+  "cv_manifests_v1/orchid/fold2.json": "3834c8c45f665da412c80389b63259a65ee40678acb4405500d139421871e88f",
+  "cv_manifests_v1/orchid/fold3.json": "b2eb3eb29e0d695fbae583a714dab8731f7cc9eddb1258fff91ab2d4f329cbde",
+  "extension/ablation_no_consistency/alexandria/f1/s1/best_model.pth": {
+    "checkpoint": "d7698e3a2651efba03f3fd4cadc72c28e5462a00ec5ec3ccc4b251136bf5b5b7",
+    "predictions": {
+      "low_light_r0": "526f1c00427b0d40f7ff8a34a9d5d0357ccb9d334045ac3071c94c66532cac92",
+      "low_light_r1": "89032c1815e204c0e2e1a9db213fba1d2497c9b963e8c72b9cf7ceed228ec371",
+      "low_light_r2": "20111e6e76e0ccf29eb7c7c68a9a1aad0d77ab405b31f7299316ad78a8a7dfbf",
+      "low_r0": "4ee7b85a4d67abd160dde512e3c19634017c83694c9d80c5c1e22c37d277b797",
+      "reference_r0": "61fc82c892f7a761ea547eeef5937625edc596d1c1f366cbf6975250e803b0c0"
+    }
+  },
+  "extension/ablation_no_consistency/alexandria/f1/s2/best_model.pth": {
+    "checkpoint": "ae26d9bd5c13597794c3841e6a2bf91f9860659d8cb486f9daab05f8851b5864",
+    "predictions": {
+      "low_light_r0": "61729830243a790421e7a53c6b82cbe3b95bc5bad28c4a5fc6d6406659cffdc4",
+      "low_light_r1": "59cfda4f55a27dd01c9de619bdd9aa6c5cf9b757725624476e800f3ac3c2a362",
+      "low_light_r2": "0c9f53bffe0a87f6fbfa3f155041496aca807a483349a83d8b6bbd7dc03a5ac0",
+      "low_r0": "476ae371ef2b8667d6740bc824872ea51ec62b47437cfc496312a9e2b300a6ec",
+      "reference_r0": "330fffeae96943a407819f993a30dcbe8d84a26ef07d1208bb1b1c16e0257e08"
+    }
+  },
+  "extension/ablation_no_consistency/alexandria/f1/s3/best_model.pth": {
+    "checkpoint": "26c8cbccf9f84cb5dfcb54a7f9658c4b2f27d4b06375f1988994f70ea3a3e5a7",
+    "predictions": {
+      "low_light_r0": "d2ba1ce7a6b80b5a39bfc33c83c25f6435a2fb96c664d5136353e13c40763830",
+      "low_light_r1": "6d413bda289415cebeb0260fe4dd1eae2d72d2bf789d0c28618a27a83bc62d9e",
+      "low_light_r2": "20aaacff161c33e66eb1ce9a9142608abf747288a1504bfcdef9c6cc58228eee",
+      "low_r0": "11ead16c31ac1a3b027faffc9bd12a7b8d292aaa03e26b3732a380b25bd5800e",
+      "reference_r0": "7b0d5bf99d966f6061e125160b6e14e51d117355c1d974fdc16434e181208e8c"
+    }
+  },
+  "extension/ablation_no_consistency/alexandria/f2/s1/best_model.pth": {
+    "checkpoint": "a6155886156fb08c3e14760a9939414d05a3cda0e1393a753b7f25eaf4005045",
+    "predictions": {
+      "low_light_r0": "9fcb245d6cb12cda0e49fd1f2af754228ac6c4b22ce70c521a6aa066f09e9863",
+      "low_light_r1": "3287f03e49f7ce6400ef33cb65bc7afbd0d5d6084cfe96b04f003f1cf4f4325e",
+      "low_light_r2": "4c74902a14a5247730154693918d728e5e22b20d059d8b631a7fd436cbeec748",
+      "low_r0": "3eefce0101e093c4ccfd74531485b7c71b329855bb94ef7f145271e0beadeff0",
+      "reference_r0": "641a6a7c37c162b98db41cef8110027e9243956639c29970257d12c267ff07e5"
+    }
+  },
+  "extension/ablation_no_consistency/alexandria/f2/s2/best_model.pth": {
+    "checkpoint": "63038c9afe01397c770af34ae328d3ae5f53bdaf4bd77b61972125983a51d0cf",
+    "predictions": {
+      "low_light_r0": "aefa5b15765cd4e0d5c570dd0c9900ea64e38b3723d61663e9db17508138b012",
+      "low_light_r1": "8652030e69fb292a90f9467fb51f62dc31a1fef3022b077a73000efc1695a940",
+      "low_light_r2": "f42739ec10eb5b862c910ebb436a24f2db5148400ddeed34510bcc49f812677c",
+      "low_r0": "738c0d9712eca34519155ae034817c1b78933e6fa81692c002dac6c017b8bba3",
+      "reference_r0": "e5b6fa5c247662f63974dcbe8713c2298a2981bc1e35856d917aa61caca2647f"
+    }
+  },
+  "extension/ablation_no_consistency/alexandria/f2/s3/best_model.pth": {
+    "checkpoint": "b4140926d7517a66a5061910baeb55ce95c6dd6d55fde1a94c038083df37ba5b",
+    "predictions": {
+      "low_light_r0": "43b5063535cf015c9b2b7662a5ea39282824191c602fe3d092e084cc925956c2",
+      "low_light_r1": "8f9ac6a8be170fd0684ac7efec9c2c8190e72aab03fa893423bfa0cb1d8cfb32",
+      "low_light_r2": "269b7474196100637bafad628561e656002613c7480190a3663e2af33ec44adc",
+      "low_r0": "9686f5f0b01f115e6318088aead66ec79a1d6f82cc94e769a15d3360dcce8610",
+      "reference_r0": "7a9d27d4293e7b823f5f6946b5f354682334a590c8818e815ce78c399e69e606"
+    }
+  },
+  "extension/ablation_no_consistency/alexandria/f3/s1/best_model.pth": {
+    "checkpoint": "3858fb0ff4eda7029cfe70e540f59ef2e14546510f42bd6d1e9ec2035c2c59b3",
+    "predictions": {
+      "low_light_r0": "176f5b9e69eca934fb10ce8fe6d8d2cd284ecdb2d83debf0ebd0b5c795a69327",
+      "low_light_r1": "edbad9961c3d4c61377d5720bed718d1d75287a206a86db23c0fc4e6632ea6f5",
+      "low_light_r2": "a586c5fb5d428a5b2ccf0260059c3db8bd7d9bd9646a0f9da087dfdb2fa97e8c",
+      "low_r0": "0d03441179b5be396bfb68654cd07792d5347f1a9f1f17576bfd8cfbe6e365d6",
+      "reference_r0": "463cd593e5f3e0618502d882214e3e57f0548446b3a1ea1757d8e6c7c991e984"
+    }
+  },
+  "extension/ablation_no_consistency/alexandria/f3/s2/best_model.pth": {
+    "checkpoint": "d8de3dfbdb949c47e3572da499033018236c6cb01a2480fa1f49ff58945afa33",
+    "predictions": {
+      "low_light_r0": "9b3873e2d86418977c2079601c4345e43b20c39e78ab2ed451386b7fefd45420",
+      "low_light_r1": "32a8b95056f4e7ea76a9da24957aa9a80e517d4431e2e7439e0e24a91cf77750",
+      "low_light_r2": "808977cdfa9f6c35c8b00f1cb247c7aad729ae3ac901871dd800d8f1aee80e9f",
+      "low_r0": "65d54d7d357663938a0b4eb2f99298473dd550d816506a29d859b2a779cd09ee",
+      "reference_r0": "ace429ba6509c3de4cebc9a5882e149b919037fdedb9eb2fa4d21b353acc9492"
+    }
+  },
+  "extension/ablation_no_consistency/alexandria/f3/s3/best_model.pth": {
+    "checkpoint": "607860d8400fa3d4b99d184e126386208acf387e280c5041e5255fb426b7e767",
+    "predictions": {
+      "low_light_r0": "25987e35e25d4ff5f7f4fd27cc7e9dd4b8af706d10ce1b574208a2ec999951b1",
+      "low_light_r1": "8baa7c40a5d039134ea62d915d3992d9b7aada324ac294c8817576e958c44e24",
+      "low_light_r2": "706d3d9e7ec5c352a05dd616885706cb9d7b37dd11a4f06caceaa15908d1881f",
+      "low_r0": "9ee1b88057a2214f3d86d4a6ae35b1ad870416a2cb8f6cd71906729acd9e7fcb",
+      "reference_r0": "3ebe9d6c0b00c685dc9bea0bea49cacd027e02a7b8a81ca7f826767f93043b40"
+    }
+  },
+  "extension/ablation_no_consistency/orchid/f1/s1/best_model.pth": {
+    "checkpoint": "8ce29531a764ca121638937803450730ef6c1cad634b0109a170822c5c7cec7c",
+    "predictions": {
+      "low_light_r0": "85aa0fca9a0ddb36d4abb95db5b74de5005cf2bd9c22f291b39a1c227390cd49",
+      "low_light_r1": "725e3c552d8e8d94ef8cbf6d50aa2593db3b062dd0c70117daf6c0b27dcd5de1",
+      "low_light_r2": "db390a2198a3571c4a732e55e83ef9d41247f5fbbc95b0c4f77c5116f1a9141c",
+      "low_r0": "c903729d5c60bf510bd2e15aa0805e7f5c048909f200df49216d76969ec1ec20",
+      "reference_r0": "8faaa85b78024a10f80d8d76eda0c7caef7431250180f4e8436fdac7df284d2c"
+    }
+  },
+  "extension/ablation_no_consistency/orchid/f1/s2/best_model.pth": {
+    "checkpoint": "74a5a47fcac44637cf290097c87024a2ce822c996b0d80569d55891138c6fe09",
+    "predictions": {
+      "low_light_r0": "68ee3231500619b49c85d6246725449b556c0bc00514c3917adc54fb30ebe698",
+      "low_light_r1": "9521f81369c3b9c07cf5c3def49401689118fddf3acf786733fb69ea599268ff",
+      "low_light_r2": "fb9af4dde5806af6f211a485c5b09b5381d7e6447eb5e737b7a9937d76ec5593",
+      "low_r0": "547bce44c80dc915e8be4836d3d7e6d268b08eecc6123ac912f23e261f4308cc",
+      "reference_r0": "e77cd62be0926f3dc3e5ba3f345711a82f7e137a64e8d5c32480f34642d5c501"
+    }
+  },
+  "extension/ablation_no_consistency/orchid/f1/s3/best_model.pth": {
+    "checkpoint": "14f157eff872a6da8302928cb5a362a8d543d5d686a6085df89e1344431edcc0",
+    "predictions": {
+      "low_light_r0": "60e8f18bdaf2f6c81246ed8371ef39cf9905122db0504abf6ab14dc6ef6c5a7d",
+      "low_light_r1": "a445155b5677c8013ec752647a706b4177109b38a04642299cbe0a00066ac03d",
+      "low_light_r2": "fda062766c0eaaa6958583e1f8b6341693ce3513c78638a129b7d2ac20716710",
+      "low_r0": "ab5786d83a8aacdb2770ff0ea1a1e1023e770ce39f5e202a2c4af19be877eaaf",
+      "reference_r0": "876bf19c98a1bb4f2fd110dc82da54735248f0a6eddc9c71ae738566d8e56a59"
+    }
+  },
+  "extension/ablation_no_consistency/orchid/f2/s1/best_model.pth": {
+    "checkpoint": "b68a3e2a96462737e5f0b36b45137eb65133ec0adfb81a1143da5d3a68e602ac",
+    "predictions": {
+      "low_light_r0": "73657a4862d09a6e14240428a2003dfd1657ce92da1be266d9e41672e996d9ea",
+      "low_light_r1": "38253e981888b7b3be13519bcbc406122459596577c46967a9600bbbdb6b0a8e",
+      "low_light_r2": "b38cc4e94474c292ce300178b1438d4e4e33247c8592dd4fc93d876f95823607",
+      "low_r0": "a2391f6f9f3b52c0db01d6ba86cedf85312a1c5b3dbcd406c32081f165f02eaf",
+      "reference_r0": "3cd73da6b4197349623e9d2065c5da444a24d0aabf7b2d99bf1979bc29ea5129"
+    }
+  },
+  "extension/ablation_no_consistency/orchid/f2/s2/best_model.pth": {
+    "checkpoint": "93bc24b80f2394e1c4e75d1191d24e914402915346631713075a560a64204e56",
+    "predictions": {
+      "low_light_r0": "98738d3b4d3ef2f7556cef64ace913bfc9447a36b2c34acf2e5a904159e001c7",
+      "low_light_r1": "d78165eaa9b77793f45781f95929ec428e689f1e078d075a222227df6cb5cbb9",
+      "low_light_r2": "16f878731d145059d55386a1ebb734921a8448187eb791d74dc51dc0465b8126",
+      "low_r0": "f6dcafc8392691b774ce9d66804075d3cec652a02119de4b21574de5610f09e7",
+      "reference_r0": "b283af44093e7a160b8259ba56b3234b3d1ea332117419e87aac446abe4a7bbe"
+    }
+  },
+  "extension/ablation_no_consistency/orchid/f2/s3/best_model.pth": {
+    "checkpoint": "c9ddeeab0793d7ff47de83b0cee489214bc07fcf7da2903e58b6e61c5f62e100",
+    "predictions": {
+      "low_light_r0": "b1c5336724afe415bb5aaa207982da1cd3f2b3d2fab4668f272d4733b305c361",
+      "low_light_r1": "db77890d4d0060085215e4a265f41d57c067bbec30063a43db3a3f8828e8ab07",
+      "low_light_r2": "3b184904ac6b658c31ce65dcbaf2febfd05fe0866cce79d8eee44835c12531f9",
+      "low_r0": "6a2bba0ed04841b8b2a2923e0486b303d031febfa06dc7860ab7643eddecd19b",
+      "reference_r0": "82f7e5ddb8574ad10b324d1fdd3f5e818fda3633927c6f340d5bafc94729e3cb"
+    }
+  },
+  "extension/ablation_no_consistency/orchid/f3/s1/best_model.pth": {
+    "checkpoint": "e1f01b0fff96512f5853451a5005c1eb00064a10c85f324f80da7f202c9ceda5",
+    "predictions": {
+      "low_light_r0": "0d148ea6854d5c42c81ab629efdd0cf8231db1db2f443e70987daf2875960c16",
+      "low_light_r1": "84e4e32b7da643457d11998f725220a40bb39e55b10c6cf583d53a87b174271e",
+      "low_light_r2": "8b60cee6ee7935fde5803908a71c4f65199e4f89c27d9f0a9fc58049e82634bc",
+      "low_r0": "ec6fc9a13d13bcf3ab76792a337a852ce97e83e1f133abe3f400973a6b7c7a6c",
+      "reference_r0": "5105ec2d5835bcf6272d9cd4b497bbdde6cf89219dd4123d4476855776dc1fb2"
+    }
+  },
+  "extension/ablation_no_consistency/orchid/f3/s2/best_model.pth": {
+    "checkpoint": "0dd63ca7b6e188196eaf54d778a0faa13bc1633a67144f68abbc2f4559fed840",
+    "predictions": {
+      "low_light_r0": "f346a4d6d4bca5b316c56375f6a672e7e873d76775e4e93b087ef72ce9517296",
+      "low_light_r1": "e19afc7b4ec390ac338b81e41422f34f28030326f3e24d985755ea3bfa5fdf35",
+      "low_light_r2": "8498df54e136e35a735ca755aa92effe311a69c71123c25ea8f586464ae5a994",
+      "low_r0": "14f1e0ae8101fa225c7483b0b91c26d19122133dd4ff623ac4df28e77fcedcb3",
+      "reference_r0": "1e7a16bed16d6d7799d7ae8849f22cb96faa21d33c5edbd1faa37cf238a4a7d0"
+    }
+  },
+  "extension/ablation_no_consistency/orchid/f3/s3/best_model.pth": {
+    "checkpoint": "92532d427d3e0532bc5800bccbfc282703ef4eb8148a0ab8577bc3b0ac7419d0",
+    "predictions": {
+      "low_light_r0": "25a37dd6f9ac9927afea43fbf4a80d566d2c03e09e8aee96d50113e5c0675f84",
+      "low_light_r1": "a5f62d496ab6f22b5f802e567f639c7ba7fbeb11e2206cdb313703934ae42f8f",
+      "low_light_r2": "140054c9287e3bd53415b6588bfa1235e9f14e82381de93d607edf80ad6b1a68",
+      "low_r0": "1dfe72446035bfb33c85b4a11743b283f59dc41831cbf8a2045daeed42d94737",
+      "reference_r0": "ef09dbe88d1e654ed80f52df2cd8d84f51e7eede37d63704be8cad032dc7388b"
+    }
+  },
+  "extension/reference_only/alexandria/f1/s1/best_model.pth": {
+    "checkpoint": "3869fe3e5be331f02c2bac95e0adc46870044ec5d9c46241c2a29d4738831e17",
+    "predictions": {
+      "low_light_r0": "c4088a16df49cb3f044dab9ca3034dc6937d18518b828c9dbf3d1d8da979f4cb",
+      "low_light_r1": "5107a27f466ed30bf028e7285eded02254e964d4d7e5665506af45350fc03547",
+      "low_light_r2": "5ec3c8978b663e7052906bf76c9402af96c3a0d61e7173f7713bb254599ee19c",
+      "low_r0": "de888846c2546b8ffad7bdcd8d5439c4bc24fe75e8ee1678b8a547064fca99c1",
+      "reference_r0": "d000d0778abf4e96d284a7d001615c4e9af702f824e43803fb8f6bfa521a3b9e"
+    }
+  },
+  "extension/reference_only/alexandria/f1/s2/best_model.pth": {
+    "checkpoint": "f9df01d39e925e00e7a39b7105fa643d8b92324212ab9ff08e76089f16022815",
+    "predictions": {
+      "low_light_r0": "eff5f3462cacc75cd27dce2a26517aa064f918fe19cb6a396e8a44aa0cf753aa",
+      "low_light_r1": "cf5c808b776d4e40b2354826d7642b32254b256552ba7f6fd9e5403371e96010",
+      "low_light_r2": "a4b5b5486b02ddd44e44f3ded77ea843a203c081162ca661dfb3fda2cfb5c242",
+      "low_r0": "e173b49e4794d08c9913c7d0d54f4aa5ab9658f78b32cf85f5b1082a403bed6b",
+      "reference_r0": "d22e258a2f06320c7a27d2c4081f891b9be909805e530585311cd0df8ccda1fc"
+    }
+  },
+  "extension/reference_only/alexandria/f1/s3/best_model.pth": {
+    "checkpoint": "6c9be8386c3bad58ff06a9408b02b86ab412da3ee78c122c5b14b7335dc0a1b4",
+    "predictions": {
+      "low_light_r0": "b6962d39efa9465fa1cfc49059fbc1a8d7cb6927917b6382a13d7590b005d6be",
+      "low_light_r1": "5045092fed6cc85b3c276fab822f1614f7b076cb0c5adca95f3d8801808200e7",
+      "low_light_r2": "59a490af36f754b86c402ea27f9370f06bb9db2fcd6258466391934cf77f8576",
+      "low_r0": "883bf1f48fcac7b11177d4976c47e96e5e108b120c75124f658efa28f714012c",
+      "reference_r0": "889cd186dd3e6dbd74ca574c6489b583b65a398cf29475ba5ac9c192965deb68"
+    }
+  },
+  "extension/reference_only/alexandria/f2/s1/best_model.pth": {
+    "checkpoint": "7addcb227bb06b9f05a3b770f028c7f51c06bed6141a17ea6d9188972c86bfc8",
+    "predictions": {
+      "low_light_r0": "7463d1e6c8ead439e9041cbf30bf0d45cdc754496b5540b4e9cd893f5b54394a",
+      "low_light_r1": "5fb9d109bb33b59aaaa81126dd6008cb8995938e40b9242411d776ea1b74809d",
+      "low_light_r2": "f0d5dc74b39752bb0a4c1794607720268e768dde33f331285914e5695b6be570",
+      "low_r0": "968fdc5932662ac6d2a11d809e4406667023513630ed98bb49afc60106619ce2",
+      "reference_r0": "655ea564a3dbd343ba35497acdf57b31767b2f5c3f78eb38bf50f66022f1db2f"
+    }
+  },
+  "extension/reference_only/alexandria/f2/s2/best_model.pth": {
+    "checkpoint": "fa020504b9df17574192236a95aa95da843764404183e31d07b66156796125f5",
+    "predictions": {
+      "low_light_r0": "26ef2150096a26db71c42525aa152f3a3c5ba0e1c53c16819881a3310bc877ce",
+      "low_light_r1": "a604d98de7e0ac9899ae77a870a4e4c66360ae6d68f3e15141cc9e311b9f0c0c",
+      "low_light_r2": "dee33a5374f5014e61cb4907347ea22be56fede8c85f5b0c6a794d7cad44e7be",
+      "low_r0": "e59023fa6382fda4ed75047fb477cb52f510f968fd2f94fe53585a83c2ca78da",
+      "reference_r0": "e530f3d5bcc9b2030497b6aa7bd3ed79d232707756eb250bc244e35b53940812"
+    }
+  },
+  "extension/reference_only/alexandria/f2/s3/best_model.pth": {
+    "checkpoint": "0474a8aa4582528b4bb94f1ec419471d637bef6d87e1eddc5e7ff92ca775d98f",
+    "predictions": {
+      "low_light_r0": "44fdb6eb0b3f786e6a397c0ffa6c071017a9681055e901d077429d026682975a",
+      "low_light_r1": "a786e1d96c02ec935f0bd1e336956a4cee5c8a05d935786a91f7a7547e174bac",
+      "low_light_r2": "5a097cdde7ea3423de16279a9eed210f27975c6fd2c327b4cb7f1e4cf350ac6e",
+      "low_r0": "84fcb5008335bf81a7766cb874aa78d23e4c59587c41107af8f73a87f619b61f",
+      "reference_r0": "7bb1aed9892c29a44e39c414faa4fce428880e47cafaaad8b933b284aeb6b330"
+    }
+  },
+  "extension/reference_only/alexandria/f3/s1/best_model.pth": {
+    "checkpoint": "04dd47e06762b56f1608d3f1eebb986fc25fbf9cc9f518e32f51888f586335ee",
+    "predictions": {
+      "low_light_r0": "e968beb7a3170c771408e30f5f96c5564608d18f6967e9a721cffea8e0903c25",
+      "low_light_r1": "40a6bad573b809eec08d8f18d6846af54a8114d6d4da0dde31bb307b0d0f3f0a",
+      "low_light_r2": "9ebd20be2dbad3da6c2ae6430698d2215fb9bcc553f2f4f1356124a9459dd4c0",
+      "low_r0": "531ab777d2b24628574cd1ed4dbda7159e602e8782612b97a7ae66ad328cbc2d",
+      "reference_r0": "a329a96be8d091bf7281a405cf1d7f6b48a76a267765faa766233b61646c5055"
+    }
+  },
+  "extension/reference_only/alexandria/f3/s2/best_model.pth": {
+    "checkpoint": "e9c41564b03b1e93c44de2a36e4ae2ff6d3ce67b47ef8310cb2048d046df7053",
+    "predictions": {
+      "low_light_r0": "7d52861e2886737d56d1bbd0bfc052aac641897123d52c60fd3a7c25d51c6715",
+      "low_light_r1": "92ebcf88473bb921530656ff7d6afebec24dcb41788097b8c01cc57ee2684985",
+      "low_light_r2": "37778f58b196a79cfa5a57d9f58775c7a29fd6b0e888e70ed1b9e1877d052832",
+      "low_r0": "5816ce5bd26eb9ec392ffccd720133cda7888ab0fd15e89c1422c3af49bc6502",
+      "reference_r0": "2bd12a49d31339e52a27a51e0d628b127a12acf91b1e9126c40b5d2b40e475f4"
+    }
+  },
+  "extension/reference_only/alexandria/f3/s3/best_model.pth": {
+    "checkpoint": "b375d750fd36003394162724207774693963ba3fe883ca3a70f887e4ec9a1edf",
+    "predictions": {
+      "low_light_r0": "4920d51b61fd6d6277bbfee54fc7f5ea5edcff9bd3e330e48d94c03dbc7f38d2",
+      "low_light_r1": "fd792d825e1bec336d52409e557abc1ace6c1ce93f8be0d5d3e5d2328b0e5c77",
+      "low_light_r2": "505a1ad89c5c2c553bd02bb85a847c5b0291e1cb6e1be8ec330bcbeb35a02433",
+      "low_r0": "f3d92dddd37db26cdfa1fb12edc6c6bf2fceb2683e474e1496cd83173c0c1a6c",
+      "reference_r0": "ac4b462e15415b31fedfff3ec87accaaa1626755a0f2c5f89dc50672fc67d7aa"
+    }
+  },
+  "extension/reference_only/orchid/f1/s1/best_model.pth": {
+    "checkpoint": "0790de408209d1938eea1cc944f4203c5225f124b31526b9b7bf962d033c86d7",
+    "predictions": {
+      "low_light_r0": "601d5b5957ac04baa4f9de63c0254be25186ab3b87c5245ba729ebc242c321ba",
+      "low_light_r1": "584fcc285ec601ab31ce3210330e50188af25139ec6c38ca8a3d974df607b769",
+      "low_light_r2": "aa9d4f83f54c69f8c7b97651f18cf80ada1a6ddd33ff3caef601fe8dfd10f1ee",
+      "low_r0": "0b8bc2f8082da9b4f23c3e1a743880168209a5ffca25eb20ce9f9cb319eabe96",
+      "reference_r0": "8686eecb2e30c1f4d8112f7c17fa88e6275907472b3ebfbba9c9a7a429154858"
+    }
+  },
+  "extension/reference_only/orchid/f1/s2/best_model.pth": {
+    "checkpoint": "83f268a82ffd559f2fd3843c7c6274b03b76c1065def7c4d632583a84528a033",
+    "predictions": {
+      "low_light_r0": "66f33b524c6de0b828d3730df924eca57f3804beff85bc9769416a3d6c89180f",
+      "low_light_r1": "2b216d3b2b3e0b1864361a2a48e5fee71ba01a5538f0a5190ac5ee95718a2f0d",
+      "low_light_r2": "d7277e15c8f0fbbb5a69096953a01c31e5150b1b844a00af33f2a4ff7689e719",
+      "low_r0": "4ad99fe0f96a5d09b542ea58c89c899c1468c433a822a311ec0ee89cb983ff43",
+      "reference_r0": "da3331aa1518aaac6e1077d4e651b2c4bdf6b300b57128c3a50192dfac54152f"
+    }
+  },
+  "extension/reference_only/orchid/f1/s3/best_model.pth": {
+    "checkpoint": "a50c4025b11747864e3ec6dc309c033da54151adadd6e9d072e66297462c1ef6",
+    "predictions": {
+      "low_light_r0": "d98f857fa0a76e0bbb9a1ebffc0a01c574d5a7495d1ef0bc6e4f5ddb5e1f1ae6",
+      "low_light_r1": "75489663e6f33bc1192ead51d4cabcac9bdce35752a1c490fc1aa014adc1895a",
+      "low_light_r2": "a75e77e7952a1caf566ef1f3ee0a07120af7f6f0170829889ba95f6bdad0fc73",
+      "low_r0": "dd091662d9d04557038b9e95dda079f609bec80d48aba1aa7cd898cdf600bcde",
+      "reference_r0": "2147d78ba707e195285ebd4d4bea716b6467e82e209550ca2dc41d932cd6e210"
+    }
+  },
+  "extension/reference_only/orchid/f2/s1/best_model.pth": {
+    "checkpoint": "8d623c79cb22f27a44a4cf4087f15a49b9bffe012a9dcf71160d2dfc5305c9ca",
+    "predictions": {
+      "low_light_r0": "ad398a25071d4461cbb278c22e8c29e12d281223673172645c9b08185c892742",
+      "low_light_r1": "8f1f0f0093afc1f0e26a0f90ae227ded9885b8fc82b975bfd9420d4635f590a1",
+      "low_light_r2": "168813eecc3d6f09bb922964bc59ccd352debf219195fd37b1dba72cf17ebded",
+      "low_r0": "feb8545ace6f2af71200fba475846299741ed851dc18ab084f87fd370c0157c2",
+      "reference_r0": "c5e48951f59dd2b914af48cf6812ceddbf7222622d53fca7972650530351bc6b"
+    }
+  },
+  "extension/reference_only/orchid/f2/s2/best_model.pth": {
+    "checkpoint": "b80b4fb673b04e52ed22675c9c1bf4940463873d51f0168625eb739985695ffd",
+    "predictions": {
+      "low_light_r0": "a5cc51014f1363c31395f11a7b35085a372452d81d9d33663b930ad840ddb817",
+      "low_light_r1": "372715808ab1b2a7534effea2111b5582381a01620009e0c3c7843e95708b424",
+      "low_light_r2": "029aaae1ff03e8686f391fb9e1852d20e09f5daf542a7296d8d7f1e27d64f319",
+      "low_r0": "0468c0415be2e238e4790c91bffc53aa2ed41a2a47160c3c48036dd425b74782",
+      "reference_r0": "fba25f321caba4e333ccb660a6631be8009e3d3d7a6f1c06ad5e0fc000c61d48"
+    }
+  },
+  "extension/reference_only/orchid/f2/s3/best_model.pth": {
+    "checkpoint": "215b3d2fbd645bc9b477321ad5180020411a9ab1682085e446e2a48589de87e3",
+    "predictions": {
+      "low_light_r0": "78358eb7d639d163dfd86c71a77cc7b89fffa500d7e95b551f535e6604533359",
+      "low_light_r1": "20fa251ef549d6a121227d8204a4ce4677db5dc2803c813fdcf052c439342256",
+      "low_light_r2": "dab82861c70d8bf9a0ca10b632ac997d636e3362595def4f62c97b7bba29ee57",
+      "low_r0": "064743c3fdb5562a62134d3e45be1f9364fbb7edb53b7d6835a854dc2056bf21",
+      "reference_r0": "615423c44600c2c4983231b451660e563a3da718d008c25a5f49632e85c3b2f2"
+    }
+  },
+  "extension/reference_only/orchid/f3/s1/best_model.pth": {
+    "checkpoint": "6609aae2445d7f5365ee2714dc8d053f273be4c4270fbc51d6a270f095ff6fc5",
+    "predictions": {
+      "low_light_r0": "7842f9a9cf8c9fccfe662f4dfe0bc3dc1cf69d8de0ff9e0fb464792ef652f919",
+      "low_light_r1": "9696387d93c6b84a34867dc0741b00f9fe9a8554121c13a40fd4b9afa07fc09a",
+      "low_light_r2": "a590c2830b8c2b1fe393809b8476a19ab20f95eff8640076787490d8729b515e",
+      "low_r0": "55aa9f7e3fc2c35758e08feb1cdf291dc1c77e427e098a2d9848ac8e77f1537d",
+      "reference_r0": "3a7281559d25b94941dc04e66d907c4adbba690822d674ab8d60d3d41cc99a7d"
+    }
+  },
+  "extension/reference_only/orchid/f3/s2/best_model.pth": {
+    "checkpoint": "12cf375b3b1c995ea23e2d1c248785a85575e6e20ac3145a70a2fdab5247d9fe",
+    "predictions": {
+      "low_light_r0": "b5ba10ca5c6ce2800fa5680fa161d2086734300e6bb440495c921588e69b30b9",
+      "low_light_r1": "f8c7ab4d8382002fac90775e306403511a4666499fdd1ea21199c42681c1872b",
+      "low_light_r2": "e6f475eb70da85242097780c50360c6e23541da4f3e27c1ac0dd1075fb4ef2cc",
+      "low_r0": "85982c58169c0898e0c522bf292f9e9d0609c529029ab62d975c7e19d7e610f8",
+      "reference_r0": "c92e340b31fb88a8b439870b2818cfb93ecc7afcffc4f3af3a50ec9d4f136297"
+    }
+  },
+  "extension/reference_only/orchid/f3/s3/best_model.pth": {
+    "checkpoint": "59c88eee4d136236a8a002e54c8e93db056a17888e2c858b1b80f5b9b1bd8674",
+    "predictions": {
+      "low_light_r0": "146760cf6b20b42df8853eb12a62a1b218c301053a64035ee980eba2bfcc12e1",
+      "low_light_r1": "146760cf6b20b42df8853eb12a62a1b218c301053a64035ee980eba2bfcc12e1",
+      "low_light_r2": "146760cf6b20b42df8853eb12a62a1b218c301053a64035ee980eba2bfcc12e1",
+      "low_r0": "fc364342d298d7b14829654c453625813047ddb352c2c8e21b5dae9135db53e3",
+      "reference_r0": "fef654e78d312a7cbac2df1a85b242ae31a54808ac1aac6afc83fb9528af69c6"
+    }
+  }
+}
