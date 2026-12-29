@@ -1,147 +1,58 @@
-# MultiStreamWaveletNet for OSCC classification
+# Image-quality robustness in oral cancer histopathology
 
-A lightweight multistream wavelet network for oral squamous cell carcinoma
-(OSCC) classification under simulated image degradation. The project studies
-computationally economical classification on reference and degraded histopathology
-images, motivated by resource-constrained pathology settings.
+Research code and results for **Image-Quality Robustness and Failure Conditions of a Multistream Wavelet Network for Oral Squamous Cell Carcinoma Histopathology Classification**.
 
-The current model has **377,383 trainable parameters**. It combines Haar wavelet,
-multiscale convolutional, and spatial-context streams with a deeper residual
-context branch. Each fitted model accepts both image-quality conditions.
+How much discrimination does paired training preserve when image quality deteriorates? Which changes cause classification to fail even when the model still ranks malignant fields above normal fields?
 
-## Study status
+[Study results](results/performance.csv) · [Low-light failures](results/low_light_failures.csv) · [Reproduction guide](docs/reproduction.md) · [Manuscript evidence map](docs/evidence.md) · [Figures](figures)
 
-Use [Alexandria on Kelvin2](ALEXANDRIA.md) for the new training run.
-Alexandria replaces Rahman in the active arrays. ORCHID is evaluated separately.
-The earlier Rahman and ORCHID results belong to their original code revision.
-The new partitions use proxy groups. Patient independence remains unverified.
+## Main result
 
-## Repository layout
+We evaluated Alexandria and ORCHID separately. Each of nine configurations used three grouped folds and three training seeds per dataset. Each held-out field had one reference view and three draws under each of nine simulated degradations.
 
-```text
-.
-├── .github/workflows/       # CPU regression workflow
-├── docs/                   # Current guide, reproducibility, protocol history
-├── model/                  # Base network and current context architecture
-├── requirements/           # Dependencies matching the observed environment
-├── scripts/slurm/          # Cluster training/evaluation scripts
-├── tests/                  # Synthetic model, resume, and statistics checks
-├── cv_manifests_v1/         # Curated folds; source paths and content hashes
-├── cv_preparation/         # Group maps and grouping evidence
-├── context_study.py         # Current training/evaluation entry point
-├── context_training.py      # Paired training and checkpoint selection
-├── context_assessment.py    # Quality assessment and CPU benchmark
-├── context_statistics.py    # Group-bootstrap summaries
-├── data/                   # Local datasets, excluded from Git
-├── context_study_runs_v1/   # Local checkpoints/results, excluded from Git
-├── logs/                   # Local execution logs, excluded from Git
-├── research/               # Local papers and notes, excluded from Git
-└── manuscript_mbec_20261120/ # Local manuscript artifacts, excluded from Git
-```
+| Dataset | Training | Reference AUC | Main degraded AUC | AUC change |
+|---|---|---:|---:|---:|
+| Alexandria | Reference only | 0.9816 | 0.8832 | −0.0984 |
+| Alexandria | Paired | 0.9784 | 0.9628 | −0.0156 |
+| Alexandria | Paired + JS | 0.9689 | 0.9487 | −0.0202 |
+| ORCHID | Reference only | 0.9723 | 0.7656 | −0.2066 |
+| ORCHID | Paired | 0.9753 | 0.9657 | −0.0096 |
+| ORCHID | Paired + JS | 0.9729 | 0.9612 | −0.0117 |
 
-The Python modules retain their existing root paths because completed runs verify
-their exact source bytes. Some older-named modules remain shared dependencies.
-See [reproducibility](docs/reproducibility.md) before changing research code.
+Changes use unrounded estimates. Both paired strategies lost less AUC than reference-only supervision under the main training profile. Jensen–Shannon (JS) regularisation provided no clear additional retention benefit. Under simulated low light some fitted models assigned every field to a single class at the 0.5 threshold.
 
-## Installation
+![Discrimination and balanced accuracy across the ten image conditions](figures/Fig2.png)
 
-Use Python 3.10 in a dedicated environment. The completed studies recorded
-Python 3.10.20 and PyTorch 2.11.0 with CUDA 13.0. The setup files reflect the
-observed package versions; they are not a complete transitive environment lock.
+## Verify the archived results
+
+Use Python 3.10 or later from the repository root. This check needs only the standard library and the files in this repository.
 
 ```bash
-python -m venv .venv
+git clone --depth 1 https://github.com/bayeboah/oral-cancer.git
+cd oral-cancer
+python analysis/check_release.py
 ```
 
-Activate it with `.venv\Scripts\Activate.ps1` on PowerShell or
-`source .venv/bin/activate` on Linux/macOS.
+The check covers the six split manifests, training source fingerprints, 162 fits, 4,536 prediction files containing 7,430,724 records, two distributed checkpoints and selected report totals. The [reproduction guide](docs/reproduction.md) distinguishes saved-prediction analysis from training and checkpoint replay.
 
-For CPU checks:
+## Repository guide
 
-```bash
-python -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -r requirements.txt
-```
-
-For CUDA training, install the corresponding PyTorch build for the machine first.
-The recorded training build can be installed using:
-
-```bash
-python -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu130
-python -m pip install -r requirements.txt
-```
-
-Keep the existing `torch_env` unchanged when resuming completed study artifacts:
-resume checks include the recorded runtime environment.
-
-## Dataset setup
-
-Dataset images are obtained separately. Preserve the source filenames expected by
-the manifests. Default locations are:
-
-| Dataset | Local directory |
+| Directory | Contents |
 |---|---|
-| Alexandria | `data/alexandria/` |
-| ORCHID | `data/processed_train/` |
+| [training](training) | Model, training objectives, comparators, frozen partitions, tests and Kelvin2 launchers |
+| [analysis](analysis) | Group bootstrap, calibration, subgroup, acquisition and stability analyses |
+| [results/quality](results/quality) | Fit histories, validation outputs, held-out predictions, summaries and two example checkpoints |
+| [results/lighting](results/lighting) | Completed 54-checkpoint lighting, resampling, masking and replay report |
+| [figures](figures) | Four main figures and two supplementary attribution figures |
+| [docs](docs) | Data sources, experiment identifiers, commands and table-to-file mapping |
 
-See [dataset instructions](docs/datasets.md) for scope and grouping information.
-Do not regenerate partitions to resume an existing run.
+## Data and interpretation
 
-## Run the current pipeline
+- [Alexandria, version 1](https://doi.org/10.17632/7m9zkcx539.1), Salma Bahaa. The archive contained 1,778 JPEG files, versus 1,714 in the catalogue. Four redundant fields were removed, leaving 1,774 fields in 81 proxy groups.
+- [ORCHID training archive](https://doi.org/10.5281/zenodo.12636426), Chaudhary et al. See the [dataset article](https://doi.org/10.1038/s41597-024-03836-6). Excluding oral submucous fibrosis and redundant copies left 8,055 fields in 42 proxy groups.
 
-Run commands from the repository root. Inspect the recipe without training:
+The source archives remain with their providers. Figures S1 and S2 show selected examples from these datasets. Respect the original terms of use and cite the data providers.
 
-```bash
-python context_study.py show --dataset alexandria
-python context_study.py show --dataset orchid
-```
+The groups approximate related fields. Patient independence could not be verified. Original dimensions strongly predicted ORCHID labels. Simulated perturbations do not establish performance on clinical devices. This repository supports research use and provides no clinical diagnostic recommendation.
 
-Train, evaluate, summarize, and benchmark a dataset:
-
-```bash
-python context_study.py all --dataset alexandria --workers 0
-python context_study.py all --dataset orchid --workers 0
-```
-
-`all` resumes compatible saved work. It does not train a separate model for each
-quality condition. CUDA is required by default; `--allow-cpu` explicitly permits
-CPU execution. Do not launch concurrent jobs for the same fold and seed.
-
-Individual stages:
-
-```bash
-python context_study.py evaluate --dataset alexandria --fold 1 --seed 1 --workers 0
-python context_study.py report --dataset alexandria
-python context_study.py benchmark --dataset alexandria --fold 1 --seed 1
-```
-
-Substitute `orchid` to use that dataset. Local final summaries are in
-`context_study_runs_v1/<dataset>/summary/report.md`.
-
-For Slurm, see [cluster instructions](docs/cluster.md).
-
-## Verification
-
-Tests use synthetic inputs and do not require the research datasets or a GPU:
-
-```bash
-python -m unittest discover -s tests -p "test_*.py" -v
-```
-
-After all nine proposed fits, verify the new run identities with
-
-```bash
-python scripts/verify_runs.py --dataset alexandria --runs results_alexandria_v1/context
-```
-
-## Documentation and reuse
-
-- [Current pipeline](docs/current_pipeline.md)
-- [Reproducibility and source hashes](docs/reproducibility.md)
-- [Protocol records](docs/protocols/README.md)
-- [Contribution guidance](CONTRIBUTING.md)
-- [Changes](CHANGELOG.md)
-
-The manuscript is a draft, with no publication DOI assigned here. A project license
-has not been selected; this layout does not grant a new reuse license. Dataset
-rights remain with their respective providers.
+For citation, use the [repository](https://github.com/bayeboah/oral-cancer) with the exact revision used. Historical training outputs are preserved at [a815bde](https://github.com/bayeboah/oral-cancer/commit/a815bde) and the extended evaluation at [0f06acf](https://github.com/bayeboah/oral-cancer/commit/0f06acf).

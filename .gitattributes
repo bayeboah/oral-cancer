@@ -3,7 +3,7 @@
 *.py -text
 *.json -text
 *.csv -text
-cv_preparation/** -text
+training/cv_preparation/** -text
 *.md text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf

@@ -1,0 +1,7 @@
+dataset,arm,fits,median_sensitivity,all_normal,all_oscc
+alexandria,paired,9,0.46623794,0,0
+alexandria,paired_js,9,0.15042118,0,0
+alexandria,reference_only,9,0.03249097,4,0
+orchid,paired,9,0.42814010,0,1
+orchid,paired_js,9,0.05691425,1,1
+orchid,reference_only,9,1.00000000,0,6
